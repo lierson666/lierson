@@ -1,0 +1,48 @@
+{
+  "series": "Branding, conceito\ne direção criativa",
+  "format": "story",
+  "slides": [
+    {
+      "layout": "monument",
+      "theme": "light",
+      "rule": true,
+      "size": 138,
+      "title": "Conceito\nnão é\n[[decoração.]]",
+      "body": "É a ideia que organiza nome,\ncardápio, ambiente, atendimento,\npreço e comunicação.",
+      "photos": [
+        {
+          "id": "0B7gARvGLawHKUTlNYjRWNnh1NXM",
+          "box": [
+            0,
+            50,
+            100,
+            38
+          ],
+          "focus": [
+            45,
+            90
+          ],
+          "light": 1.25,
+          "cut": [
+            [
+              0,
+              34
+            ],
+            [
+              100,
+              0
+            ],
+            [
+              100,
+              100
+            ],
+            [
+              0,
+              100
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

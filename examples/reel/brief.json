@@ -1,0 +1,35 @@
+{
+  "series": "Branding, conceito\ne direção criativa",
+  "format": "reel",
+  "slides": [
+    {
+      "layout": "monument",
+      "theme": "light",
+      "rule": true,
+      "size": 94,
+      "title": "Conceito é o que\nfaz o público\ncerto sentir:\n[[‘esse lugar\né pra mim.’]]",
+      "body": "Ele orienta expectativa,\nconstrói desejo e\nfortalece identidade.",
+      "photos": [
+        {
+          "id": "1enVJB9hIz4uxoJB0H8uc8lcMLrS4LyUM",
+          "mode": "sky",
+          "channel": "blue",
+          "box": [
+            26,
+            42,
+            84,
+            46
+          ],
+          "focus": [
+            50,
+            58
+          ],
+          "levels": [
+            25,
+            205
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,248 @@
+{
+  "series": "Branding, conceito\ne direção criativa",
+  "format": "feed",
+  "slides": [
+    {
+      "layout": "monument",
+      "theme": "light",
+      "rule": "accent",
+      "accentBar": true,
+      "size": 94,
+      "title": "Se o público não\nentende o seu\nconceito, ele vai\nachar que seu\nrestaurante é\n[[só mais um.]]",
+      "body": "O conceito muda a forma\ncomo as pessoas enxergam\nvalor.",
+      "photos": [
+        {
+          "id": "flickr:7380888370",
+          "box": [
+            43,
+            47,
+            100,
+            53
+          ],
+          "focus": [
+            0,
+            50
+          ],
+          "contrast": 1.15,
+          "cut": [
+            [
+              0,
+              69
+            ],
+            [
+              28.5,
+              0
+            ],
+            [
+              100,
+              0
+            ],
+            [
+              100,
+              100
+            ],
+            [
+              0,
+              100
+            ]
+          ]
+        },
+        {
+          "id": "0B7gARvGLawHKWVlYTlNqNDdoc3c",
+          "box": [
+            0,
+            74,
+            43,
+            26
+          ],
+          "focus": [
+            47,
+            84
+          ],
+          "zoom": 1.9,
+          "light": 1.3
+        }
+      ]
+    },
+    {
+      "layout": "monument",
+      "theme": "light",
+      "rule": true,
+      "size": 120,
+      "title": "Conceito não é\n[[decoração.]]",
+      "body": "É a ideia que organiza nome,\ncardápio, ambiente, atendimento,\npreço e comunicação.",
+      "photos": [
+        {
+          "id": "0B7gARvGLawHKUTlNYjRWNnh1NXM",
+          "box": [
+            0,
+            44,
+            100,
+            56
+          ],
+          "focus": [
+            45,
+            90
+          ],
+          "light": 1.25,
+          "cut": [
+            [
+              0,
+              38
+            ],
+            [
+              100,
+              0
+            ],
+            [
+              100,
+              100
+            ],
+            [
+              0,
+              100
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "layout": "monument",
+      "theme": "light",
+      "rule": true,
+      "size": 106,
+      "title": "Sem conceito\nclaro, o público\nte compara\n[[só por preço.]]",
+      "body": "Quando ele não entende\no valor simbólico, ele reduz\ntudo a prato, porção\ne promoção.",
+      "photos": [
+        {
+          "id": "flickr:5877888447",
+          "mode": "sky",
+          "box": [
+            45,
+            44,
+            92,
+            56
+          ],
+          "focus": [
+            20,
+            40
+          ],
+          "levels": [
+            0,
+            215
+          ]
+        },
+        {
+          "id": "1znRvMOdz9MEovvB9XU56pdd07-IADaAE",
+          "box": [
+            0,
+            74,
+            45,
+            26
+          ],
+          "focus": [
+            60,
+            62
+          ]
+        }
+      ]
+    },
+    {
+      "layout": "monument",
+      "theme": "dark",
+      "rule": true,
+      "size": 106,
+      "title": "Com conceito,\no mesmo prato\npassa a dizer\n[[outra coisa.]]",
+      "body": "O contexto muda a leitura.\nE a leitura muda a percepção\nde valor.",
+      "photos": [
+        {
+          "id": "0B7gARvGLawHKa1BuUFA4RDBNY2c",
+          "box": [
+            0,
+            52,
+            100,
+            44
+          ],
+          "focus": [
+            52,
+            100
+          ],
+          "contrast": 1.3,
+          "zoom": 1.15,
+          "mode": "fade"
+        }
+      ]
+    },
+    {
+      "layout": "monument",
+      "theme": "light",
+      "rule": true,
+      "size": 94,
+      "title": "Conceito é o que\nfaz o público\ncerto sentir:\n[[‘esse lugar\né pra mim.’]]",
+      "body": "Ele orienta expectativa,\nconstrói desejo e\nfortalece identidade.",
+      "photos": [
+        {
+          "id": "1enVJB9hIz4uxoJB0H8uc8lcMLrS4LyUM",
+          "mode": "sky",
+          "channel": "blue",
+          "box": [
+            38,
+            44,
+            72,
+            56
+          ],
+          "focus": [
+            50,
+            58
+          ],
+          "levels": [
+            25,
+            205
+          ]
+        }
+      ]
+    },
+    {
+      "layout": "monument",
+      "theme": "light",
+      "rule": "accent",
+      "accentBar": true,
+      "size": 106,
+      "title": "Se isso te fez\npensar em um\nrestaurante,\n[[compartilha.]]",
+      "body": "Manda pra quem ainda\nacha que conceito é firula.",
+      "photos": [
+        {
+          "id": "flickr:494477960",
+          "mode": "sky",
+          "box": [
+            0,
+            24,
+            100,
+            76
+          ],
+          "focus": [
+            50,
+            20
+          ],
+          "levels": [
+            15,
+            215
+          ]
+        },
+        {
+          "id": "15Ad2dq6jkT50JS4n5RicoSHkVU-MJ5KF",
+          "box": [
+            40,
+            66,
+            60,
+            34
+          ],
+          "focus": [
+            60,
+            40
+          ]
+        }
+      ]
+    }
+  ]
+}

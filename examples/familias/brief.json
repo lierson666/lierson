@@ -1,0 +1,88 @@
+{
+  "series": "Famílias compositivas",
+  "format": "feed",
+  "slides": [
+    {
+      "layout": "reflection",
+      "theme": "light",
+      "title": "Toda casa acende uma ideia antes de acender o fogo.",
+      "photoSourceId": "0B7gARvGLawHKaTgxS2Q0ZjE4dzQ",
+      "focus": [
+        78,
+        40
+      ]
+    },
+    {
+      "layout": "data",
+      "theme": "dark",
+      "figure": "*12*",
+      "title": "colunas sustentam cada página deste sistema.",
+      "body": "A grade é rigorosa para que a composição possa ser livre.",
+      "source": "KV Lierson, templates/base.css",
+      "photoSourceId": "1W36UVLiQ4td_7QGuJ920bF6bBpTPyrj6",
+      "focus": [
+        50,
+        55
+      ]
+    },
+    {
+      "layout": "case",
+      "theme": "light",
+      "title": "Tradi",
+      "items": [
+        [
+          "Casa",
+          "Hamburgueria em São Paulo"
+        ],
+        [
+          "Prêmio",
+          "Veja São Paulo Comer & Beber 2016/2017, melhor hambúrguer"
+        ]
+      ],
+      "photoSourceId": "16NXta0EoFN9VLcmTIOAjSXF6jJgtaPdo",
+      "focus": [
+        50,
+        35
+      ]
+    },
+    {
+      "layout": "collage",
+      "theme": "dark",
+      "title": "O ofício\nmora no\n[[gesto.]]",
+      "photos": [
+        {
+          "id": "16PRaAKzZb6C3scIVgIC1QaX50tsO6iXC",
+          "focus": [
+            40,
+            40
+          ]
+        },
+        {
+          "id": "0B7gARvGLawHKTS16ekZ0czJaNVU",
+          "focus": [
+            40,
+            50
+          ]
+        },
+        {
+          "id": "13k6DahnMcuXENpDwCgFysEo22-lGq9bx",
+          "focus": [
+            40,
+            60
+          ]
+        }
+      ]
+    },
+    {
+      "layout": "cta",
+      "theme": "light",
+      "title": "Compartilha com\nquem ainda acha que\nmarca é [[só um logo.]]",
+      "rule": true,
+      "photoSourceId": "15Ad2dq6jkT50JS4n5RicoSHkVU-MJ5KF",
+      "focus": [
+        70,
+        40
+      ]
+    }
+  ]
+}
