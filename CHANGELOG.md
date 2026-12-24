@@ -1,0 +1,17 @@
+# Histórico da marca
+
+## 0.5.0 — 2026-12-24
+Direção de arte definida por Lierson a partir de seis referências enviadas.
+
+- Laranja oficial verificado: `#E4572E`, token `--accent` de mattenhauer.com.
+- Família `monument`: título em bloco, tarja em itálico, papel de concreto e imagem que sobe da base.
+- Tipografia: uma família só, Rethink Sans. Serifadas, slab e monoespaçada foram testadas e recusadas.
+- Assinatura manuscrita em SVG, extraída do arquivo Illustrator original.
+- Dez outras famílias compositivas, com feed, Stories e Reels.
+- QA automático de texto, autoria, composição, contraste, paleta e fotos repetidas.
+- Catálogo de 733 fotos, 603 com descrição.
+- Fotos de arquitetura com licença CC BY 2.0 e créditos registrados.
+- `templates/feed.css` deu lugar a `base.css` e `layouts.css`. Os layouts da v0.4 continuam válidos.
+
+## 0.4.0
+Pacote inicial: regras de autoria, uma imagem por slide e laranja pendente de verificação.

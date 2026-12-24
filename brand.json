@@ -1,0 +1,93 @@
+{
+  "version": "0.5.0",
+  "status": "em aprovação",
+  "brand": "Lierson",
+  "territory": [
+    "São Paulo",
+    "sofisticação",
+    "provocação"
+  ],
+  "colors": {
+    "ink": "#080808",
+    "paper": "#F4F3EF",
+    "concrete": "#9A9A98",
+    "warmGray": "#D5D2CB",
+    "accent": "#E4572E"
+  },
+  "typography": {
+    "status": "definida por Lierson em 2026-12-24: bold, sem serifa, uma família só",
+    "family": "'Rethink Sans', Helvetica, Arial, sans-serif",
+    "rationale": "Fonte aberta mais próxima da grotesca da referência de Lierson, com itálico verdadeiro e acentuação completa em português.",
+    "rejected": [
+      "slab (Rokkitt)",
+      "serifadas",
+      "monoespaçadas"
+    ],
+    "license": "SIL Open Font License 1.1 (assets/fonts/OFL-RethinkSans.txt)",
+    "studies": "docs/typography/estudos.png"
+  },
+  "signature": {
+    "requiredEverySlide": true,
+    "light": "assets/signature/signature-white.svg",
+    "dark": "assets/signature/signature-black.svg",
+    "source": "assets/signature/original.ai",
+    "preserveAspectRatio": true,
+    "lightPng": "assets/signature/signature-white.png",
+    "darkPng": "assets/signature/signature-black.png"
+  },
+  "formats": {
+    "feed": [
+      1080,
+      1350
+    ],
+    "story": [
+      1080,
+      1920
+    ],
+    "reel": [
+      1080,
+      1920
+    ]
+  },
+  "carousel": {
+    "defaultSlides": 6,
+    "first": "gancho",
+    "last": "CTA compartilhar",
+    "visualNarrative": {
+      "requiredEverySlide": true,
+      "uniqueSourceEverySlide": true,
+      "reframingCountsAsNewImage": false,
+      "mood": [
+        "poético",
+        "contemplativo",
+        "sofisticado"
+      ],
+      "missingImagePolicy": "block final render"
+    }
+  },
+  "attribution": {
+    "handle": "@lierson",
+    "handlePosition": "top-left",
+    "name": "LIERSON MATTENHAUER JR",
+    "descriptor": "CHEF E DIREÇÃO CRIATIVA E INOVAÇÃO PARA RESTAURANTES",
+    "requiredEveryPiece": true,
+    "defaultPosition": "footer-left",
+    "handwrittenSignaturePosition": "footer-right"
+  },
+  "accentPolicy": {
+    "role": "cor de ruptura laranja",
+    "source": "https://mattenhauer.com/",
+    "status": "verified",
+    "verifiedHex": "#E4572E",
+    "verificationEvidence": "Token --accent em :root (linha 19) de https://mattenhauer.com/css/bento.css?v=2026091301; aplicado em .fire, .site-nav a:hover, .panel__kicker, .awards__year, .pillar b::before, .poster__cta e .wa-cta. --accent-hi #FF6A3D existe só como variação de brilho e não é o tom institucional.",
+    "rule": "extrair a cor de destaque do CSS/computed styles do site; não aproximar nem inventar",
+    "usage": "pontual, hierarquia, contraste e ritmo; não usar como fundo padrão nem em toda página",
+    "verifiedAt": "2026-12-24",
+    "maxShare": 0.12,
+    "verifiedRgb": [
+      228,
+      87,
+      46
+    ]
+  }
+}
