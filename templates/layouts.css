@@ -1,0 +1,86 @@
+/* Famílias compositivas. --size é o corpo do título; a grade pode ser redesenhada
+   por slide com "grid": {"photo": "...", "text": "..."}. */
+
+/* Monumento: família principal. Título em bloco, texto de apoio e a imagem que sobe da base.
+   Fotos livres na tela: "sky" se funde ao papel; sem modo, é um plano de corte seco. */
+.monument{--size:104px;--body:40px}
+.monument .free{position:absolute;z-index:0}
+.monument.light .sky{mix-blend-mode:multiply}
+.monument .sky{mask-image:linear-gradient(to right,transparent,#000 9%),linear-gradient(to bottom,transparent,#000 6%);mask-composite:intersect}
+.monument.dark .sky{mix-blend-mode:screen}
+.monument .ground{position:absolute;inset:auto 0 0;height:25%;z-index:1;background:linear-gradient(to top,var(--ink) 34%,transparent)}
+.monument h1{white-space:pre}
+.monument .fade{mask-image:linear-gradient(to bottom,transparent,#000 22%)}
+/* Vertical: o preto precisa alcançar o rodapé, que fica acima da interface do aplicativo. */
+:is(.story,.reel).monument .ground{height:37%;background:linear-gradient(to top,var(--ink) 74%,transparent)}
+.monument .text{grid-area:1/1/13/13}
+.monument footer{color:var(--paper)}
+.monument footer::before{content:"";grid-column:1/9;grid-row:1;border-top:2px solid currentColor;margin-bottom:20px}
+.monument .credit{grid-row:2}
+.monument .signature{grid-row:1/3}
+
+/* Fotografia com intervenção tipográfica: sangria total. */
+.cover{--size:104px}
+.cover .text{grid-area:1/1/13/13}
+
+/* Ensaio editorial: foto que escapa pela margem, título e corpo em colunas distintas. */
+.essay{--size:92px;--body:40px}
+.essay .photo{grid-area:1/4/8/13;margin-right:calc(-1 * var(--m))}
+.essay .text{grid-area:8/1/13/13;padding-top:28px;display:grid;grid-template-columns:subgrid;align-content:end;gap:30px var(--gap)}
+.essay h1{grid-column:1/13}
+.essay p{grid-column:4/13}
+
+/* Manifesto tipográfico: a frase ocupa a página, a foto é uma faixa. */
+.statement{--size:134px;--body:42px}
+.statement .text{grid-area:1/1/8/13;justify-content:space-between}
+.statement .photo{grid-area:8/1/13/13;margin:28px calc(-1 * var(--m)) 0}
+
+/* Fotografia protagonista: sangria total e legenda contida. */
+.photo-lead{--size:72px;--body:38px}
+.photo-lead .text{grid-area:8/1/13/9;justify-content:flex-end;gap:20px}
+
+/* Provocação: coluna fotográfica estreita contra o bloco de texto. */
+.provocation{--size:92px;--body:38px}
+.provocation .photo{grid-area:1/10/13/13;margin-right:calc(-1 * var(--m))}
+.provocation .text{grid-area:1/1/13/10;justify-content:space-between}
+
+/* Reflexão: sem caixa alta, com muito ar. */
+.reflection{--size:72px;--body:36px}
+.reflection .photo{grid-area:1/1/7/6}
+.reflection .text{grid-area:8/4/13/13;justify-content:flex-end}
+.reflection h1{font-weight:600;text-transform:none;line-height:1.04;letter-spacing:-.03em}
+
+/* Dados e argumentos: um número, uma leitura, a fonte. */
+.data{--size:46px;--body:36px}
+.data .photo{grid-area:7/7/13/13;margin-right:calc(-1 * var(--m))}
+.data .text{grid-area:1/1/13/13;justify-content:space-between}
+.data .figure{font-weight:800;font-size:calc(400px * var(--fit));line-height:.76;letter-spacing:-.05em}
+.data .reading{width:calc(50% - var(--gap));display:flex;flex-direction:column;gap:22px}
+.data .source{font-size:20px;line-height:1.4}
+
+/* Estudo de caso: foto larga e ficha em linhas. */
+.case{--size:88px;--body:34px}
+.case .photo{grid-area:1/1/7/13;margin-inline:calc(-1 * var(--m))}
+.case .text{grid-area:7/1/13/13;justify-content:flex-end;padding-top:32px}
+.case dl{display:grid;grid-template-columns:3fr 9fr}
+.case dt,.case dd{border-top:2px solid currentColor;padding:14px 0 18px;line-height:1.25;font-size:calc(30px * var(--fit))}
+.case dt{font-weight:700;font-size:calc(24px * var(--fit));padding-top:17px}
+.case dd{font-weight:500}
+
+/* Colagem editorial: três fotos distintas em escalas opostas. */
+.collage{--size:88px;--body:36px}
+.collage .photo:nth-of-type(1){grid-area:1/1/8/8;margin-left:calc(-1 * var(--m))}
+.collage .photo:nth-of-type(2){grid-area:3/8/6/13}
+.collage .photo:nth-of-type(3){grid-area:6/10/11/13;margin-right:calc(-1 * var(--m))}
+.collage .text{grid-area:8/1/13/10;justify-content:flex-end}
+
+/* Encerramento: o pedido de compartilhamento é a peça. */
+.cta{--size:80px;--body:40px}
+.cta .photo{grid-area:1/1/8/10;margin-left:calc(-1 * var(--m))}
+.cta .text{grid-area:8/1/13/13;justify-content:flex-end}
+
+/* Vertical: mesma grade, outra respiração. Nada é esticado. */
+:is(.story,.reel).cover{--size:120px}
+:is(.story,.reel) .handle{font-size:34px}
+:is(.story,.reel) .credit{font-size:19px}
+:is(.story,.reel) .credit strong{font-size:22px}

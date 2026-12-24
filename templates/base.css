@@ -1,0 +1,49 @@
+/* Base comum: autoria, grade modular de 12 colunas × 12 linhas, tipografia e tarja. */
+@font-face{font-family:"Rethink Sans";src:url("@fonts/rethink-sans-latin-wght-normal.woff2") format("woff2");font-weight:400 800}
+@font-face{font-family:"Rethink Sans";src:url("@fonts/rethink-sans-latin-wght-italic.woff2") format("woff2");font-weight:400 800;font-style:italic}
+
+
+*{box-sizing:border-box;margin:0;padding:0}
+.slide{
+  --m:56px; --gap:20px; --fit:1;
+  position:relative;isolation:isolate;overflow:hidden;width:var(--w);height:var(--h);
+  padding:var(--safe-top) var(--m) var(--safe-bottom);
+  display:grid;grid-template-columns:repeat(12,minmax(0,1fr));grid-template-rows:auto minmax(0,1fr) auto;column-gap:var(--gap);
+  background:var(--bg);color:var(--fg);font-family:var(--font);font-kerning:normal;-webkit-font-smoothing:antialiased;
+}
+.dark{--bg:var(--ink);--fg:var(--paper)}
+/* O papel é concreto de verdade: assets/textures/concreto.jpg, no tom oficial. */
+.light{--bg:var(--paper) url("@concrete") center/cover;--fg:var(--ink)}
+.feed{--w:1080px;--h:1350px;--safe-top:50px;--safe-bottom:44px}
+/* Stories e Reels: faixas da interface livres no topo e na base. */
+.story,.reel{--w:1080px;--h:1920px;--safe-top:270px;--safe-bottom:340px}
+
+header,footer{grid-column:1/-1;display:grid;grid-template-columns:subgrid;position:relative;z-index:3}
+header{align-items:center;padding-bottom:24px;border-bottom:2px solid currentColor;margin-bottom:62px}
+.handle{grid-column:1/4;font-weight:800;font-size:29px;letter-spacing:-.01em;line-height:1.2}
+.label,.pagination{font-size:18px;line-height:1.25;letter-spacing:.13em;text-transform:uppercase;font-weight:500}
+.label{grid-column:4/10;white-space:pre-line}
+.pagination{grid-column:10/13;text-align:right;font-weight:700;font-size:20px}
+footer{align-items:end;padding-top:40px}
+.credit{grid-column:1/9;font-size:16.5px;line-height:1.4;letter-spacing:.09em;font-weight:500}
+.credit strong{display:block;font-weight:800;font-size:19px}
+.signature{grid-column:9/13;justify-self:end;width:236px;height:auto;display:block}
+
+main{grid-column:1/-1;display:grid;grid-template-columns:subgrid;grid-template-rows:repeat(12,minmax(0,1fr));min-height:0;position:relative;z-index:2}
+.text{display:flex;flex-direction:column;gap:34px;min-width:0;min-height:0}
+.text>*{flex:none}
+.photo{position:relative;overflow:hidden;min-width:0;min-height:0}
+.photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:var(--fx,50%) var(--fy,50%);transform:scale(var(--zoom,1));transform-origin:var(--fx,50%) var(--fy,50%);filter:grayscale(1) contrast(var(--contrast,1.06)) brightness(var(--light,1))}
+/* Sangria total: a foto é irmã de main e ocupa a tela inteira. */
+.bleed{position:absolute;inset:0;z-index:0}
+
+h1{font-weight:800;font-size:calc(var(--size) * var(--fit));line-height:.99;letter-spacing:-.022em;text-transform:uppercase;white-space:pre-line}
+p{font-weight:500;font-size:calc(var(--body,40px) * var(--fit));line-height:1.18;letter-spacing:-.015em;text-wrap:pretty;white-space:pre-line}
+em{font-style:normal;color:var(--accent)}
+/* Tarja: o gesto da marca. Uma por linha, itálico vazado, alinhada à margem óptica. */
+.bar{display:block;font-style:italic;white-space:nowrap;margin-top:.1em}
+.bar span{display:table;line-height:1.06;padding:.04em .15em .085em .11em;margin-left:-.05em;background:var(--fg);color:var(--ink)}
+.light .bar span{color:var(--paper)}
+.slide .bar.hot span{background:var(--accent);color:var(--ink)}
+.rule{width:62px;height:3px;background:currentColor;margin:6px 0 -4px}
+.rule.hot{background:var(--accent)}

@@ -1,0 +1,4 @@
+pillow>=11
+pillow-heif>=0.20
+numpy>=2
+playwright>=1.50
