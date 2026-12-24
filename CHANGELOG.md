@@ -1,5 +1,9 @@
 # Histórico da marca
 
+## 0.5.4 — 2026-12-24
+- A comida da foto é a comida do texto. Sem ela no acervo, busca-se foto real em banco de imagens. Foto de banco pago não entra no repositório.
+- Foto de comida pode ser em cor (`color`), alternando com preto e branco. O QA reprova duas seguidas.
+
 ## 0.5.3 — 2026-12-24
 - O topo de toda peça leva `lierson.com.br` ao lado do `@lierson`. O QA reprova a peça sem o endereço.
 

@@ -64,7 +64,7 @@ Em Stories e Reels, 270 px no topo e 340 px na base ficam livres para a interfac
 Não repita o mesmo layout em sequência sem motivo. Alterne claro e escuro, escala e silêncio.
 
 ## Fotografia
-Preto e branco, com contraste ajustado por foto. A galeria de Lierson vem primeiro. Arquitetura paulistana entra quando o acervo não tem, só com licença aberta verificada na origem e crédito na legenda (`photography/licensed/credits.json`). A sequência é um ensaio: varie plano, assunto, luz e lugar. A imagem conversa com o texto, não o ilustra. Ao escolher, escreva em uma frase por que aquela foto está ali. Se a frase for "porque fala de comida", escolha outra.
+Preto e branco, com contraste ajustado por foto. Comida pode aparecer em cor, alternando com o preto e branco para dar ritmo: a cor é o momento de fome da sequência. A galeria de Lierson vem primeiro. Comida que o acervo não tem vem de banco de imagens, sempre a comida certa e sempre foto real. Arquitetura paulistana entra quando o acervo não tem, só com licença aberta verificada na origem e crédito na legenda (`photography/licensed/credits.json`). A sequência é um ensaio: varie plano, assunto, luz e lugar. A imagem conversa com o texto, não o ilustra. Ao escolher, escreva em uma frase por que aquela foto está ali. Se a frase for "porque fala de comida", escolha outra.
 
 ## O que não fazemos
 Cards de SaaS, degradês decorativos, sombras, emojis, ícones sem função, formas aleatórias, 3D, cantos arredondados, texturas falsas, foto artificial e aparência de template.

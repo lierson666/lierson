@@ -35,6 +35,8 @@ main{grid-column:1/-1;display:grid;grid-template-columns:subgrid;grid-template-r
 .text>*{flex:none}
 .photo{position:relative;overflow:hidden;min-width:0;min-height:0}
 .photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:var(--fx,50%) var(--fy,50%);transform:scale(var(--zoom,1));transform-origin:var(--fx,50%) var(--fy,50%);filter:grayscale(1) contrast(var(--contrast,1.06)) brightness(var(--light,1))}
+/* Só comida pode ficar em cor; gente, lugar e arquitetura seguem em preto e branco. */
+.photo.color img{filter:contrast(var(--contrast,1.06)) brightness(var(--light,1))}
 /* Sangria total: a foto é irmã de main e ocupa a tela inteira. */
 .bleed{position:absolute;inset:0;z-index:0}
 

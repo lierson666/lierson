@@ -43,7 +43,7 @@ def slide_photos(slide):
         return slide["photos"]
     return [{k: slide[v] for k, v in
              {"path": "photo", "id": "photoSourceId", "focus": "focus", "zoom": "zoom", "light": "light",
-              "contrast": "contrast", "mode": "mode", "box": "box", "cut": "cut", "levels": "levels", "channel": "channel"}.items() if v in slide}]
+              "contrast": "contrast", "mode": "mode", "box": "box", "cut": "cut", "levels": "levels", "channel": "channel", "color": "color"}.items() if v in slide}]
 
 
 def load_photos(doc, brief_dir):
@@ -107,7 +107,7 @@ def figure(data, item, grid=""):
         style += f"left:{left}%;top:{top}%;width:{width}%;height:{height}%;"
     if "cut" in item:
         style += "clip-path:polygon(" + ",".join(f"{px}% {py}%" for px, py in item["cut"]) + ");"
-    return f'<figure class="photo {item.get("mode", "")}" style="{style}"><img alt="{html.escape(item.get("alt", ""))}" src="{data}"></figure>'
+    return f'<figure class="photo {item.get("mode", "")}{" color" if item.get("color") else ""}" style="{style}"><img alt="{html.escape(item.get("alt", ""))}" src="{data}"></figure>'
 
 
 def markup(doc, index, slide, images, brand, css):
@@ -171,7 +171,7 @@ def render(brief, output, scale=1):
             raise BriefError(f"Slide {i}: layout ou tema desconhecido")
     if not str(doc.get("topic", "")).strip():
         raise BriefError("Informe em topic o tema do post: ele fica no topo de todos os slides")
-    problems = qa.check_copy(doc)
+    problems = qa.check_copy(doc) + qa.check_color(doc)
     images = load_photos(doc, brief.parent)
     css, size = stylesheet(), FORMATS[fmt]
     output.mkdir(parents=True, exist_ok=True)

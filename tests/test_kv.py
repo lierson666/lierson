@@ -63,6 +63,17 @@ class Copy(unittest.TestCase):
             self.assertIn(expected, text)
 
 
+class FoodColor(unittest.TestCase):
+    def test_color_alternates_with_black_and_white(self):
+        slides = [{"photos": [{"color": True}]}, {"photos": [{}]}, {"photos": [{"color": True}]}]
+        self.assertEqual([], qa.check_color({"slides": slides}))
+        self.assertIn("seguidas", " ".join(qa.check_color({"slides": slides + [{"photos": [{"color": True}]}]})))
+
+    def test_color_photo_keeps_its_color(self):
+        self.assertIn("photo  color", render.figure("x", {"color": True}))
+        self.assertNotIn("color", render.figure("x", {}))
+
+
 class Markup(unittest.TestCase):
     def test_bar_has_one_strip_per_line(self):
         self.assertEqual('A<i class="bar"><span>b</span><span>c</span></i>', render.rich("A\n[[b\nc]]"))

@@ -25,7 +25,7 @@ Depois de sincronizar, siga o `.claude/skills/kv-lierson/SKILL.md` do repositór
 1. **Sincronize.** `git pull --ff-only`. Se falhar, avise e pare: não produza com um KV desatualizado.
 2. **Leia** `CLAUDE.md`, `brandbook/direction.md` e `examples/conceito/brief.json`.
 3. **Escreva.** Defina a tese em uma frase. Carrossel tem seis slides, salvo pedido contrário: gancho, contexto, desenvolvimento, argumento, conclusão, compartilhamento. Texto marcado como literal entra sem alteração.
-4. **Escolha as fotos.** `python scripts/photos.py search <termos>` pesquisa o catálogo. Prefira `favoritas`. Abra cada foto candidata antes de decidir. Uma por slide, todas de cenas diferentes.
+4. **Escolha as fotos.** `python scripts/photos.py search <termos>` pesquisa o catálogo. Prefira `favoritas`. Abra cada foto candidata antes de decidir. Uma por slide, todas de cenas diferentes. A comida da foto é a comida do texto: se o acervo não tiver, siga `photography/guidelines.md`.
 5. **Dirija.** Escolha layout, tema, recorte (`focus`) e luz de cada slide. Componha cada slide em `monument`, misturando a galeria de Lierson com concreto paulistano, e quebre as linhas do título à mão. Varie corte, escala e lado: seis versões do mesmo cartaz é erro. Decida onde o laranja entra e onde fica de fora.
 6. **Renderize.** Salve em `output/<assunto>/brief.json` e rode `python scripts/render.py output/<assunto>/brief.json output/<assunto>`.
 7. **Revise.** Corrija tudo que o QA reprovar. Depois abra `preview.png` e cada PNG e passe pela revisão de `brandbook/direction.md`. Refaça até passar.
@@ -41,6 +41,7 @@ Em cada slide:
 - `accentBar`: `true` deixa a tarja laranja. No máximo dois slides por carrossel
 - `photoSourceId`: ID do catálogo. Para foto fora dele, some `photo` com o caminho do arquivo
 - `focus`: `[x, y]` em porcentagem, o ponto da foto que não pode ser cortado
+- `color`: `true` mantém a foto em cor. Só para comida, alternando com preto e branco, nunca em dois slides seguidos
 - `zoom`, `light`, `contrast`: ajustes da foto (1, 1 e 1.06 por padrão)
 - `size`: corpo do título em px, quando o padrão do layout não servir
 - `rule`: `true` acrescenta o filete entre título e texto; `"accent"` o deixa laranja

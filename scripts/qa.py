@@ -37,6 +37,15 @@ def check_copy(doc):
     return out
 
 
+def check_color(doc):
+    """Foto em cor é só para comida e alterna com preto e branco: nunca em dois slides seguidos nem na peça toda."""
+    colored = [any(p.get("color") for p in s.get("photos", [s])) for s in doc["slides"]]
+    out = [f"Slides {i} e {i + 1}: duas fotos em cor seguidas" for i in range(1, len(colored)) if colored[i - 1] and colored[i]]
+    for i, s in enumerate(doc["slides"], 1):
+        out += [f"Slide {i}: foto em cor não funde com o papel, tire mode sky" for p in s.get("photos", [s]) if p.get("color") and p.get("mode") == "sky"]
+    return out
+
+
 # ---------- fotografias ----------
 
 def _gray(image, side):
@@ -223,7 +232,13 @@ def check_slide(page, png, brand, size, scale):
     if c < 4.5:
         out.append(f"contraste {c:.1f}:1 sob a assinatura")
 
-    accent, foreign = accent_share(np.asarray(shot), brand["colors"]["accent"])
+    # A foto de comida em cor fica fora da conta da paleta; todo o resto do slide continua nela.
+    colored = page.evaluate("[...document.querySelectorAll('.photo.color')].map(e => {const b = e.getBoundingClientRect(); return [b.left, b.top, b.right, b.bottom]})")
+    palette = np.asarray(shot).copy()
+    for box in colored:
+        x0, y0, x1, y1 = (int(max(0, v) * scale) for v in box)
+        palette[y0:y1 + 1, x0:x1 + 1] = 0
+    accent, foreign = accent_share(palette, brand["colors"]["accent"])
     if foreign > .0005:
         out.append(f"{foreign:.2%} de cor fora da paleta")
     if accent > MAX_ACCENT:

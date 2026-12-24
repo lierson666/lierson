@@ -12,11 +12,13 @@ Este repositório é a única fonte oficial da marca. Antes de criar qualquer pe
 ## Fotografia
 - Uma foto diferente por slide, da capa ao encerramento. Recorte, espelhamento ou tratamento da mesma foto não conta como foto nova.
 - A galeria de Lierson vem primeiro. Só fotos autorizadas, com o ID de origem no briefing. Foto licenciada leva crédito na legenda. Faltou foto, a peça não é finalizada: peça outra.
+- **A comida da foto é a comida do texto.** Se o post fala de brisket e o acervo não tem brisket, busque uma foto real de brisket em banco de imagens. Nunca passe uma comida por outra. Veja `photography/guidelines.md`.
+- **Foto de comida pode ser em cor** (`color: true`), alternando com preto e branco: nunca em dois slides seguidos. Gente, lugar e arquitetura ficam sempre em preto e branco.
 - Nunca gerar por IA a imagem de Lierson nem fotos que finjam ser documentais.
 - Não descrever no catálogo uma imagem que não foi vista. Não afirmar a identidade de alguém só pelo rosto.
 
 ## Cor
-Base em preto, papel, concreto e cinza quente. O laranja `#E4572E` é a única ruptura: uma tarja, um número ou um filete. Slides sem laranja são desejáveis. Proibidos fundo laranja, degradê decorativo e outros tons.
+Base em preto, papel, concreto e cinza quente. O laranja `#E4572E` é a única ruptura: uma tarja, um número ou um filete. Slides sem laranja são desejáveis. Proibidos fundo laranja, degradê decorativo e outros tons. A única exceção de cor é a foto de comida.
 
 ## Forma
 Uma família só, Rethink Sans: título em 800 e caixa alta, com a última ideia na tarja em itálico; texto em 500. Família padrão: `monument`. Nunca usar serifa, slab ou monoespaçada: Lierson recusou.
