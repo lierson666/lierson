@@ -2,7 +2,7 @@
 
 **São Paulo. Sofisticação. Provocação.**
 
-Sistema de marca e produção editorial de Lierson Mattenhauer Jr. Versão 0.5.1.
+Sistema de marca e produção editorial de Lierson Mattenhauer Jr. Versão 0.5.2.
 
 ![Primeiro carrossel](previews/conceito.png)
 

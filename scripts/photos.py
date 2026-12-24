@@ -1,5 +1,6 @@
 """Catálogo fotográfico: vincula as pastas do Drive, indexa, pesquisa e resolve imagens.
 
+  python scripts/photos.py link                      (procura as pastas no Drive)
   python scripts/photos.py link favoritas "/caminho/da/pasta"
   python scripts/photos.py index favoritas
   python scripts/photos.py search fumaça retrato
@@ -7,6 +8,7 @@
 import argparse
 import hashlib
 import json
+import os
 import subprocess
 import unicodedata
 from pathlib import Path
@@ -89,6 +91,34 @@ def index(source, subfolder=""):
     print(f"{added} fotos novas, {len(catalog['photos'])} no catálogo")
 
 
+def drive_roots():
+    home = Path.home()
+    yield from (home / "Library/CloudStorage").glob("GoogleDrive-*")
+    yield from (p for p in (home / "Google Drive", *(Path(f"{d}:/") for d in "GHIJ" if os.name == "nt")) if p.is_dir())
+
+
+def holds(folder, source):
+    """Confirma pelo catálogo que a pasta é a do acervo, não só uma de mesmo nome."""
+    entries = [e for e in read(INDEX, {"photos": []})["photos"] if e["source"] == source][:20]
+    return any((folder / e["path"]).exists() for e in entries)
+
+
+def autolink(depth=4):
+    names = {s["name"]: s["key"] for s in read(ROOT / "photography/sources.json", {})["sources"]}
+    found = {k: v for k, v in read(LOCAL, {}).items() if Path(v).is_dir()}
+    for root in drive_roots():
+        for base, folders, _ in os.walk(root, followlinks=True):
+            for name in folders:
+                key = names.get(unicodedata.normalize("NFC", name))
+                if key and key not in found and holds(Path(base) / name, key):
+                    found[key] = str(Path(base) / name)
+            if len(Path(base).relative_to(root).parts) >= depth or {"favoritas", "burgers"} <= found.keys():
+                folders.clear()
+    write(LOCAL, found)
+    for key in ("favoritas", "burgers"):
+        print(f"{key}: {found.get(key, 'NÃO ENCONTRADA. Veja photography/guidelines.md')}")
+
+
 def plain(text):
     return unicodedata.normalize("NFKD", text).encode("ascii", "ignore").decode().lower()
 
@@ -103,11 +133,15 @@ def search(terms):
 if __name__ == "__main__":
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sub = p.add_subparsers(dest="cmd", required=True)
-    c = sub.add_parser("link"); c.add_argument("source"); c.add_argument("folder", type=Path)
+    c = sub.add_parser("link"); c.add_argument("source", nargs="?"); c.add_argument("folder", type=Path, nargs="?")
     c = sub.add_parser("index"); c.add_argument("source"); c.add_argument("--subfolder", default="")
     c = sub.add_parser("search"); c.add_argument("terms", nargs="+")
     a = p.parse_args()
-    if a.cmd == "link":
+    if a.cmd == "link" and not a.source:
+        autolink()
+    elif a.cmd == "link":
+        if not a.folder:
+            p.error("Informe também o caminho da pasta")
         if not a.folder.is_dir():
             p.error(f"Pasta não encontrada: {a.folder}")
         write(LOCAL, {**read(LOCAL, {}), a.source: str(a.folder.resolve())})

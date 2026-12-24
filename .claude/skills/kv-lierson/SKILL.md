@@ -4,7 +4,23 @@ description: Cria carrosséis, posts, Stories e capas de Reels da marca pessoal 
 ---
 # KV Lierson
 
-O pedido pode ser uma frase. Não peça ao social media que repita regras da marca. Trabalhe na raiz do repositório, com o Python de `.venv` (`.venv/bin/python`).
+O pedido pode ser uma frase. Não peça ao social media que repita regras da marca. Trabalhe na raiz do repositório, com o Python de `.venv` (`.venv/bin/python`; no Windows, `.venv\Scripts\python.exe`).
+
+## Onde está o KV
+A fonte oficial é https://github.com/lierson666/lierson. O repositório é a pasta atual, se ela tiver o `brand.json` de Lierson, ou `~/lierson`.
+
+Se não existir neste computador, instale:
+
+```bash
+git clone https://github.com/lierson666/lierson.git ~/lierson
+python3 ~/lierson/scripts/setup.py
+```
+
+O instalador prepara o Python, o navegador de renderização e procura as fotos no Google Drive para computador. Se faltar Git, Python ou o acesso às fotos, diga exatamente o que falta e como resolver. Sem as fotos de Lierson, não troque por imagens geradas: use as de `photography/licensed` ou peça o acesso.
+
+Depois de sincronizar, siga o `.claude/skills/kv-lierson/SKILL.md` do repositório se ele for diferente deste texto. Rode o instalador de novo quando `requirements.txt` mudar.
+
+## Produção
 
 1. **Sincronize.** `git pull --ff-only`. Se falhar, avise e pare: não produza com um KV desatualizado.
 2. **Leia** `CLAUDE.md`, `brandbook/direction.md` e `examples/conceito/brief.json`.

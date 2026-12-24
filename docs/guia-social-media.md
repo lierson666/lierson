@@ -3,22 +3,17 @@
 Você escreve o tema. O sistema devolve a peça.
 
 ## Uma vez só
-1. Instale o [Claude Code](https://claude.com/claude-code), o Git, o Python 3.12 ou mais novo e o Google Drive para computador.
-2. Peça a Lierson acesso ao repositório e às pastas de fotos.
-3. No terminal:
+1. Instale o [Claude Code](https://claude.com/claude-code), o Git, o Python 3.10 ou mais novo e o [Google Drive para computador](https://www.google.com/drive/download/).
+2. Peça a Lierson acesso às pastas de fotos. No Drive, clique com o botão direito em cada uma e escolha **Organizar > Adicionar atalho > Meu Drive**.
+3. Cole no Claude Code o [prompt de instalação](prompt-designer.md). Ou rode você mesmo:
 
 ```bash
 git clone https://github.com/lierson666/lierson.git ~/lierson
-cd ~/lierson
-python3 -m venv .venv
-.venv/bin/pip install -r requirements.txt
-.venv/bin/playwright install chromium
+python3 ~/lierson/scripts/setup.py
 ```
 
-4. Ligue as pastas de fotos, como em `photography/guidelines.md`.
-
 ## Todo dia
-Abra o Claude Code na pasta `~/lierson` e escreva:
+Abra o Claude Code e escreva:
 
 > /kv-lierson Crie um carrossel sobre por que restaurantes sem conceito competem apenas por preço.
 

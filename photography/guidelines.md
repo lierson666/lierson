@@ -3,7 +3,7 @@
 Os originais ficam no Drive. O repositório guarda só o catálogo (`photo-index.json`) e a origem de cada pasta (`sources.json`).
 
 ## Ligar as pastas ao computador
-O Google Drive para computador precisa estar instalado e as pastas, visíveis nele. Vincule uma vez por máquina:
+O Google Drive para computador precisa estar instalado e as pastas, visíveis nele. `photos.py link`, sem mais nada, procura as pastas sozinho. Se não achar, vincule à mão:
 
 ```bash
 .venv/bin/python scripts/photos.py link favoritas "/caminho/FOTOS QUE EU MAI GOSTO"

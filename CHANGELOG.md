@@ -1,5 +1,10 @@
 # Histórico da marca
 
+## 0.5.2 — 2026-12-24
+- Instalação em um passo: `scripts/setup.py` prepara o computador, instala a skill e encontra as fotos no Drive.
+- A skill funciona de qualquer pasta e baixa o KV do GitHub quando ele não está no computador.
+- Prompt de instalação para o designer em `docs/prompt-designer.md`.
+
 ## 0.5.1 — 2026-12-24
 - Crédito oficial: `CHEF, DIREÇÃO CRIATIVA E INOVAÇÃO PARA RESTAURANTES`.
 - O topo leva só `@lierson`, o tema do post e a paginação. No briefing, `topic` substitui `series` e é obrigatório.
