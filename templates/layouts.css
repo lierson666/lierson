@@ -13,6 +13,7 @@
 .monument .fade{mask-image:linear-gradient(to bottom,transparent,#000 22%)}
 /* Vertical: o preto precisa alcançar o rodapé, que fica acima da interface do aplicativo. */
 :is(.story,.reel).monument .ground{height:37%;background:linear-gradient(to top,var(--ink) 74%,transparent)}
+.slide.monument:has(>.cta) .ground{height:33%;background:linear-gradient(to top,var(--ink) 75%,transparent)}
 .monument .text{grid-area:1/1/13/13}
 .monument footer{color:var(--paper)}
 .monument footer::before{content:"";grid-column:1/9;grid-row:1;border-top:2px solid currentColor;margin-bottom:20px}

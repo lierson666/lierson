@@ -136,6 +136,9 @@ def markup(doc, index, slide, images, brand, css):
         text = f"{title}{rule}{body}"
     size = f"--size:{slide['size']}px;" if "size" in slide else ""
     signature = uri((ROOT / "assets/signature" / f"signature-{'black' if theme == 'light' and layout != 'monument' else 'white'}.svg").read_bytes(), "image/svg+xml")
+    # Stories e Reels: chamada da aula à esquerda; a direita fica livre para a figurinha de link.
+    cta = slide.get("cta") if fmt != "feed" else None
+    call = f'<aside class="cta"><p>{html.escape(cta["text"])}</p><strong>{html.escape(cta["name"])}</strong></aside>' if cta else ""
     number = f"{index:02d} / {total:02d}"
     pagination = f"<em>{number}</em>" if slide.get("accentPagination") else number
     return (
@@ -143,7 +146,7 @@ def markup(doc, index, slide, images, brand, css):
         f'<article class="slide {fmt} {theme} {CSS_CLASS.get(layout, layout)}" style="{size}">{backdrop}'
         f'<header><span class="handle">{html.escape(who["handle"])}</span><span class="site">{html.escape(who["site"])}</span><span class="label">{html.escape(doc["topic"])}</span>'
         f'<span class="pagination">{pagination if total > 1 else ""}</span></header>'
-        f'<main>{inside}<div class="text" style="{area("text")}{"justify-content:" + slide["align"] + ";" if "align" in slide else ""}">{text}</div></main>'
+        f'<main>{inside}<div class="text" style="{area("text")}{"justify-content:" + slide["align"] + ";" if "align" in slide else ""}">{text}</div></main>{call}'
         f'<footer><div class="credit"><strong>{html.escape(who["name"])}</strong>{html.escape(who["descriptor"])}</div>'
         f'<img class="signature" alt="Assinatura de Lierson Mattenhauer Jr" src="{signature}"></footer></article></body></html>')
 

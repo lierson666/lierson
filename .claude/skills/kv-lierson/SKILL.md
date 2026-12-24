@@ -42,6 +42,7 @@ Em cada slide:
 - `photoSourceId`: ID do catálogo. Para foto fora dele, some `photo` com o caminho do arquivo
 - `focus`: `[x, y]` em porcentagem, o ponto da foto que não pode ser cortado
 - `color`: `true` mantém a foto em cor. Só para comida, alternando com preto e branco, nunca em dois slides seguidos
+- `cta`: `{"text": "O rub do brisket está aqui:", "name": "BBQ Americano"}`, só em `story` e `reel`. Chama para a aula do portal; a direita fica livre para a figurinha de link
 - `zoom`, `light`, `contrast`: ajustes da foto (1, 1 e 1.06 por padrão)
 - `size`: corpo do título em px, quando o padrão do layout não servir
 - `rule`: `true` acrescenta o filete entre título e texto; `"accent"` o deixa laranja

@@ -30,6 +30,12 @@ footer{align-items:end;padding-top:40px}
 .credit strong{display:block;font-weight:800;font-size:19px}
 .signature{grid-column:9/13;justify-self:end;width:236px;height:auto;display:block}
 
+/* Chamada da aula nos verticais: à direita dela cabe a figurinha de link do Instagram. */
+.slide:has(>.cta){--safe-bottom:250px;grid-template-rows:auto minmax(0,1fr) auto auto}
+.cta{grid-column:1/9;position:relative;z-index:3;padding-top:28px}
+.monument .cta{color:var(--paper)}
+.cta p{font-size:28px;margin-bottom:10px}
+.cta strong{font-weight:800;font-style:italic;font-size:42px;line-height:1.24;letter-spacing:-.02em;background:var(--accent);color:var(--ink);padding:.02em .18em .08em .14em;margin-left:-.05em;box-decoration-break:clone;-webkit-box-decoration-break:clone}
 main{grid-column:1/-1;display:grid;grid-template-columns:subgrid;grid-template-rows:repeat(12,minmax(0,1fr));min-height:0;position:relative;z-index:2}
 .text{display:flex;flex-direction:column;gap:34px;min-width:0;min-height:0}
 .text>*{flex:none}

@@ -156,6 +156,12 @@ class Rendering(unittest.TestCase):
                          "photos": [{"path": "0.png", "id": "id0", "box": [0, 60, 100, 40]}]}])
         self.assertLess(json.loads((self.dir / "out/report.json").read_text())["slides"][0]["typeScale"], 1)
 
+    def test_call_to_lesson_only_on_vertical(self):
+        cta = {"text": "Está aqui:", "name": "Aula <1>"}
+        for fmt, expected in (("story", True), ("feed", False)):
+            self.run_brief([self.slide(0, cta=cta)], fmt)
+            self.assertEqual(expected, "Aula &lt;1&gt;" in (self.dir / "out/01.html").read_text(encoding="utf-8"))
+
     def test_text_is_escaped(self):
         self.run_brief([self.slide(0, title="<b>a</b>")])
         self.assertIn("&lt;b&gt;a", (self.dir / "out/01.html").read_text(encoding="utf-8"))

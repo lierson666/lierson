@@ -1,5 +1,8 @@
 # Histórico da marca
 
+## 0.5.5 — 2026-12-24
+- Stories e Reels aceitam `cta`: a chamada da aula, à esquerda, com a direita livre para a figurinha de link do Instagram.
+
 ## 0.5.4 — 2026-12-24
 - A comida da foto é a comida do texto. Sem ela no acervo, busca-se foto real em banco de imagens. Foto de banco pago não entra no repositório.
 - Foto de comida pode ser em cor (`color`), alternando com preto e branco. O QA reprova duas seguidas.
