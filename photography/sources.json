@@ -1,0 +1,45 @@
+{
+  "access": "Leitura autorizada por Lierson. Não alterar, mover nem recompartilhar os originais.",
+  "sources": [
+    {
+      "key": "favoritas",
+      "priority": 1,
+      "name": "FOTOS QUE EU MAI GOSTO",
+      "url": "https://drive.google.com/drive/folders/1e8dT1DBgh36fUHiyCKB6y4QodOixfb1P",
+      "status": "catalogada e descrita por inteiro"
+    },
+    {
+      "key": "complementar",
+      "priority": 2,
+      "name": "FOTOS",
+      "url": "https://drive.google.com/drive/folders/1fpjcvL8iQuUA40gjE2n_W3gL9EmG2fAU",
+      "status": "acesso confirmado, não catalogada: a pasta não está sincronizada no computador usado",
+      "subfolders": [
+        "AÇOES",
+        "BACKUP",
+        "COMIDA",
+        "DRINKS",
+        "E-COMMERCE",
+        "ESTABELECIMENTO",
+        "EVENTOS",
+        "FOTOS - XEPA CONVIDA TOMATE",
+        "IDEIA 4",
+        "PESSOAS"
+      ]
+    },
+    {
+      "key": "burgers",
+      "priority": 3,
+      "name": "BURGERS",
+      "url": "https://drive.google.com/drive/folders/0B7gARvGLawHKWkhWNzFzbXY5aDQ?resourcekey=0-J76VA3bEh6oM1PW2orNi2A",
+      "status": "2015 a 2018 descritas; 2019/Coca, 2019/Panama e 2019/Tradi Express indexadas sem descrição; 2019/Tradi Novos, 2020 e BURGERS-BAKCUP pendentes; arquivos RAW (.arw) não entram"
+    },
+    {
+      "key": "licenciadas",
+      "priority": 4,
+      "name": "Arquitetura de São Paulo",
+      "url": "photography/licensed/credits.json",
+      "status": "fotos CC BY 2.0 verificadas na página de origem; crédito obrigatório"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+[
+  {
+    "id": "flickr:7380888370",
+    "file": "masp.jpg",
+    "title": "MASP",
+    "author": "Ndecam",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "source": "https://www.flickr.com/photos/37035967@N07/7380888370",
+    "changes": "recorte, preto e branco, contraste e fusão com o fundo"
+  },
+  {
+    "id": "flickr:5877888447",
+    "file": "sesc-pompeia.jpg",
+    "title": "Sesc Pompeia, Lina Bo Bardi",
+    "author": "Arte Fora do Museu",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "source": "https://www.flickr.com/photos/60766051@N07/5877888447",
+    "changes": "recorte, preto e branco, contraste e fusão com o fundo"
+  },
+  {
+    "id": "flickr:494477960",
+    "file": "mube.jpg",
+    "title": "paulo mendes da rocha, sao paulo april 2006",
+    "author": "seier+seier",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "source": "https://www.flickr.com/photos/94852245@N00/494477960",
+    "changes": "recorte, preto e branco, contraste e fusão com o fundo"
+  },
+  {
+    "id": "flickr:699528054",
+    "file": "../../assets/textures/concreto.jpg",
+    "title": "paulo mendes da rocha, sao paulo april 2006",
+    "author": "seier+seier",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "source": "https://www.flickr.com/photos/94852245@N00/699528054",
+    "changes": "recorte, redução de contraste, tom do papel oficial e grão"
+  }
+]
