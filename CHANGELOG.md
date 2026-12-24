@@ -1,5 +1,9 @@
 # Histórico da marca
 
+## 0.5.1 — 2026-12-24
+- Crédito oficial: `CHEF, DIREÇÃO CRIATIVA E INOVAÇÃO PARA RESTAURANTES`.
+- O topo leva só `@lierson`, o tema do post e a paginação. No briefing, `topic` substitui `series` e é obrigatório.
+
 ## 0.5.0 — 2026-12-24
 Direção de arte definida por Lierson a partir de seis referências enviadas.
 

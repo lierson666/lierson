@@ -40,6 +40,13 @@ class Identity(unittest.TestCase):
         self.assertEqual(self.brand["accentPolicy"]["maxShare"], qa.MAX_ACCENT)
 
 
+class Attribution(unittest.TestCase):
+    def test_official_credit(self):
+        who = Identity.brand["attribution"]
+        self.assertEqual(("@lierson", "LIERSON MATTENHAUER JR", "CHEF, DIREÇÃO CRIATIVA E INOVAÇÃO PARA RESTAURANTES"),
+                         (who["handle"], who["name"], who["descriptor"]))
+
+
 class Copy(unittest.TestCase):
     def check(self, *slides):
         return " ".join(qa.check_copy({"slides": [{"title": "Um", "layout": "cover"}, *slides]}))
@@ -92,9 +99,9 @@ class Rendering(unittest.TestCase):
         for n in range(16):
             ImageEnhance.Brightness(scene(10 + n)).enhance(.12).save(self.dir / f"{n}.png")
 
-    def run_brief(self, slides, fmt="feed"):
+    def run_brief(self, slides, fmt="feed", topic="Teste"):
         path = self.dir / "brief.json"
-        path.write_text(json.dumps({"series": "Teste", "format": fmt, "slides": slides}), encoding="utf-8")
+        path.write_text(json.dumps({"topic": topic, "format": fmt, "slides": slides}), encoding="utf-8")
         return render.render(path, self.dir / "out")
 
     def slide(self, n, layout="cover", **kw):
@@ -117,6 +124,10 @@ class Rendering(unittest.TestCase):
         for second in (self.slide(0), self.slide(0, photoSourceId="outro")):
             with self.assertRaises(render.BriefError):
                 self.run_brief([self.slide(0), second])
+
+    def test_missing_topic_is_refused(self):
+        with self.assertRaises(render.BriefError):
+            self.run_brief([self.slide(0)], topic=" ")
 
     def test_missing_source_is_refused(self):
         with self.assertRaises(render.BriefError):

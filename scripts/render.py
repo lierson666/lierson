@@ -141,7 +141,7 @@ def markup(doc, index, slide, images, brand, css):
     return (
         f'<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><title>Lierson {number}</title><style>{css}</style></head><body>'
         f'<article class="slide {fmt} {theme} {CSS_CLASS.get(layout, layout)}" style="{size}">{backdrop}'
-        f'<header><span class="handle">{html.escape(who["handle"])}</span><span class="label">{html.escape(doc.get("series", ""))}</span>'
+        f'<header><span class="handle">{html.escape(who["handle"])}</span><span class="label">{html.escape(doc["topic"])}</span>'
         f'<span class="pagination">{pagination if total > 1 else ""}</span></header>'
         f'<main>{inside}<div class="text" style="{area("text")}{"justify-content:" + slide["align"] + ";" if "align" in slide else ""}">{text}</div></main>'
         f'<footer><div class="credit"><strong>{html.escape(who["name"])}</strong>{html.escape(who["descriptor"])}</div>'
@@ -169,6 +169,8 @@ def render(brief, output, scale=1):
     for i, s in enumerate(doc["slides"], 1):
         if s.get("layout") not in LAYOUTS or s.get("theme", "dark") not in ("dark", "light"):
             raise BriefError(f"Slide {i}: layout ou tema desconhecido")
+    if not str(doc.get("topic", "")).strip():
+        raise BriefError("Informe em topic o tema do post: ele fica no topo de todos os slides")
     problems = qa.check_copy(doc)
     images = load_photos(doc, brief.parent)
     css, size = stylesheet(), FORMATS[fmt]

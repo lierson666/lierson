@@ -16,7 +16,7 @@ O pedido pode ser uma frase. Não peça ao social media que repita regras da mar
 8. **Entregue** a prévia, os PNGs, os HTMLs editáveis, a legenda sugerida (com os créditos de `photography/licensed/credits.json` quando houver) e uma linha por slide explicando a foto. Diga o que não conseguiu fazer. Não publique em redes.
 
 ## Campos do briefing
-Na raiz: `series`, `format` (`feed`, `story`, `reel`) e `slides`.
+Na raiz: `topic` (obrigatório: o tema do post em até 30 caracteres, fica no topo de todos os slides), `format` (`feed`, `story`, `reel`) e `slides`.
 
 Em cada slide:
 - `layout`: `monument` (padrão), `cover`, `essay`, `statement`, `photo`, `provocation`, `reflection`, `data`, `case`, `collage`, `cta`

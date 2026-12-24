@@ -5,8 +5,8 @@ Este repositório é a única fonte oficial da marca. Antes de criar qualquer pe
 **A identidade permanece. A imagem muda.**
 
 ## Autoria, em toda peça e em cada slide
-1. `@lierson`, em caixa baixa, no canto superior esquerdo.
-2. `LIERSON MATTENHAUER JR` / `CHEF E DIREÇÃO CRIATIVA E INOVAÇÃO PARA RESTAURANTES` no rodapé esquerdo. Pode quebrar linha, nunca mudar as palavras.
+1. `@lierson`, em caixa baixa, no canto superior esquerdo, sozinho. Ao lado, o tema do post (`topic`), igual em todos os slides.
+2. `LIERSON MATTENHAUER JR` / `CHEF, DIREÇÃO CRIATIVA E INOVAÇÃO PARA RESTAURANTES` no rodapé esquerdo. Pode quebrar linha, nunca mudar as palavras.
 3. Assinatura manuscrita original no rodapé direito, de `assets/signature/`. Nunca redesenhar, distorcer, colorir, aplicar efeito ou trocar por fonte. Nunca usar ® sem confirmação de registro.
 
 ## Fotografia

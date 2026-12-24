@@ -2,7 +2,7 @@
 
 **São Paulo. Sofisticação. Provocação.**
 
-Sistema de marca e produção editorial de Lierson Mattenhauer Jr. Versão 0.5.0.
+Sistema de marca e produção editorial de Lierson Mattenhauer Jr. Versão 0.5.1.
 
 ![Primeiro carrossel](previews/conceito.png)
 
@@ -30,7 +30,7 @@ O laranja vem do site oficial e só aparece como ruptura.
 | Assinatura e crédito | Rethink Sans, espacejada |
 
 ## Autoria
-Toda peça leva `@lierson` no alto à esquerda, o crédito institucional no rodapé esquerdo e a assinatura manuscrita original no rodapé direito. O QA reprova a peça que não tiver os três.
+Toda peça leva `@lierson` no alto à esquerda, o tema do post ao lado, o crédito institucional no rodapé esquerdo e a assinatura manuscrita original no rodapé direito. O QA reprova a peça que não tiver os três.
 
 ## Famílias e formatos
 ![Outras famílias](previews/familias.png)

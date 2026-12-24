@@ -23,7 +23,7 @@ Uma família só: **Rethink Sans**. Definida por Lierson: bold, sem serifa.
 
 - **800, caixa alta**: títulos. A tarja usa o itálico verdadeiro da mesma família.
 - **500**: texto de apoio, em caixa alta e baixa.
-- **800 e 500, com espacejamento aberto**: assinatura, série, paginação e crédito.
+- **800 e 500, com espacejamento aberto**: assinatura, tema, paginação e crédito.
 
 A hierarquia vem de peso, escala e caixa, nunca de trocar de fonte. Serifadas, slabs e monoespaçadas foram testadas e recusadas. Licença SIL OFL 1.1; os estudos estão em `docs/typography/`.
 
@@ -42,7 +42,7 @@ A base escurece até o preto para receber crédito e assinatura. É o único deg
 A colagem é assumida: não montamos pessoas dentro de lugares como se fosse uma foto real.
 
 ## Grade
-Doze colunas por doze linhas, margem de 56 px, calha de 20 px. Cabeçalho e rodapé são fixos; o miolo é livre. A foto pode escapar pela margem, o texto nunca. Cada slide pode redesenhar a própria grade no briefing.
+Doze colunas por doze linhas, margem de 56 px, calha de 20 px. Cabeçalho e rodapé são fixos; o miolo é livre. No topo: `@lierson`, tema do post, paginação. A foto pode escapar pela margem, o texto nunca. Cada slide pode redesenhar a própria grade no briefing.
 
 Em Stories e Reels, 270 px no topo e 340 px na base ficam livres para a interface do aplicativo. É uma margem de projeto conservadora: confira na plataforma antes de publicar.
 
