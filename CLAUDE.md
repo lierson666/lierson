@@ -1,0 +1,33 @@
+# LIERSON: regras obrigatórias
+
+Este repositório é a única fonte oficial da marca. Antes de criar qualquer peça, rode `git pull --ff-only` e leia `brand.json` e `brandbook/direction.md`. Para produzir, use a skill `/kv-lierson`.
+
+**A identidade permanece. A imagem muda.**
+
+## Autoria, em toda peça e em cada slide
+1. `@lierson`, em caixa baixa, no canto superior esquerdo.
+2. `LIERSON MATTENHAUER JR` / `CHEF E DIREÇÃO CRIATIVA E INOVAÇÃO PARA RESTAURANTES` no rodapé esquerdo. Pode quebrar linha, nunca mudar as palavras.
+3. Assinatura manuscrita original no rodapé direito, de `assets/signature/`. Nunca redesenhar, distorcer, colorir, aplicar efeito ou trocar por fonte. Nunca usar ® sem confirmação de registro.
+
+## Fotografia
+- Uma foto diferente por slide, da capa ao encerramento. Recorte, espelhamento ou tratamento da mesma foto não conta como foto nova.
+- A galeria de Lierson vem primeiro. Só fotos autorizadas, com o ID de origem no briefing. Foto licenciada leva crédito na legenda. Faltou foto, a peça não é finalizada: peça outra.
+- Nunca gerar por IA a imagem de Lierson nem fotos que finjam ser documentais.
+- Não descrever no catálogo uma imagem que não foi vista. Não afirmar a identidade de alguém só pelo rosto.
+
+## Cor
+Base em preto, papel, concreto e cinza quente. O laranja `#E4572E` é a única ruptura: uma tarja, um número ou um filete. Slides sem laranja são desejáveis. Proibidos fundo laranja, degradê decorativo e outros tons.
+
+## Forma
+Uma família só, Rethink Sans: título em 800 e caixa alta, com a última ideia na tarja em itálico; texto em 500. Família padrão: `monument`. Nunca usar serifa, slab ou monoespaçada: Lierson recusou.
+
+## Texto
+Português brasileiro, adulto, autoral e direto. Sem linguagem de coach, sem emoji, sem clickbait enganoso. Não inventar dados, histórias ou resultados; todo dado leva fonte. Texto indicado como literal não se altera. O último slide pede compartilhamento de forma contextual.
+
+## Entrega
+- Renderize com `scripts/render.py`. Reprovado no QA não se entrega.
+- O QA automático não julga gosto: abra `preview.png` e cada PNG e revise narrativa, recorte, ritmo e português.
+- Não declare teste ou renderização que não aconteceu. Não publique em redes sociais.
+
+## Mudanças na marca
+Só com aprovação de Lierson. Edite `brand.json`, rode `scripts/tokens.py`, atualize brandbook, este arquivo, a skill e os templates afetados, rode os testes, registre no `CHANGELOG.md`, suba a versão, faça commit e publique. Nunca force push. Nunca criar uma versão paralela do KV.

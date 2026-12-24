@@ -1,0 +1,44 @@
+---
+name: kv-lierson
+description: Cria carrosséis, posts, Stories e capas de Reels da marca pessoal Lierson a partir de um tema ou texto bruto. Use sempre que pedirem uma peça de Lierson ou do KV Lierson.
+---
+# KV Lierson
+
+O pedido pode ser uma frase. Não peça ao social media que repita regras da marca. Trabalhe na raiz do repositório, com o Python de `.venv` (`.venv/bin/python`).
+
+1. **Sincronize.** `git pull --ff-only`. Se falhar, avise e pare: não produza com um KV desatualizado.
+2. **Leia** `CLAUDE.md`, `brandbook/direction.md` e `examples/conceito/brief.json`.
+3. **Escreva.** Defina a tese em uma frase. Carrossel tem seis slides, salvo pedido contrário: gancho, contexto, desenvolvimento, argumento, conclusão, compartilhamento. Texto marcado como literal entra sem alteração.
+4. **Escolha as fotos.** `python scripts/photos.py search <termos>` pesquisa o catálogo. Prefira `favoritas`. Abra cada foto candidata antes de decidir. Uma por slide, todas de cenas diferentes.
+5. **Dirija.** Escolha layout, tema, recorte (`focus`) e luz de cada slide. Componha cada slide em `monument`, misturando a galeria de Lierson com concreto paulistano, e quebre as linhas do título à mão. Varie corte, escala e lado: seis versões do mesmo cartaz é erro. Decida onde o laranja entra e onde fica de fora.
+6. **Renderize.** Salve em `output/<assunto>/brief.json` e rode `python scripts/render.py output/<assunto>/brief.json output/<assunto>`.
+7. **Revise.** Corrija tudo que o QA reprovar. Depois abra `preview.png` e cada PNG e passe pela revisão de `brandbook/direction.md`. Refaça até passar.
+8. **Entregue** a prévia, os PNGs, os HTMLs editáveis, a legenda sugerida (com os créditos de `photography/licensed/credits.json` quando houver) e uma linha por slide explicando a foto. Diga o que não conseguiu fazer. Não publique em redes.
+
+## Campos do briefing
+Na raiz: `series`, `format` (`feed`, `story`, `reel`) e `slides`.
+
+Em cada slide:
+- `layout`: `monument` (padrão), `cover`, `essay`, `statement`, `photo`, `provocation`, `reflection`, `data`, `case`, `collage`, `cta`
+- `theme`: `dark` ou `light`
+- `title`, `body`: `[[trecho]]` vira tarja, `*trecho*` fica laranja e `\n` quebra a linha
+- `accentBar`: `true` deixa a tarja laranja. No máximo dois slides por carrossel
+- `photoSourceId`: ID do catálogo. Para foto fora dele, some `photo` com o caminho do arquivo
+- `focus`: `[x, y]` em porcentagem, o ponto da foto que não pode ser cortado
+- `zoom`, `light`, `contrast`: ajustes da foto (1, 1 e 1.06 por padrão)
+- `size`: corpo do título em px, quando o padrão do layout não servir
+- `rule`: `true` acrescenta o filete entre título e texto; `"accent"` o deixa laranja
+- `accentPagination`: `true` leva o laranja à numeração
+- `grid`: `{"photo": "1/1/8/13", "text": "8/1/13/9"}` redesenha a grade do slide
+- `figure` e `source`: número e fonte, em `data`
+- `items`: pares `["rótulo", "texto"]`, em `case`
+- `photos`: três objetos `{"id", "focus", "light"}`, em `collage`; de um a três, em `monument`
+
+Em `monument`, cada foto aceita também:
+- `box`: `[esquerda, topo, largura, altura]` em porcentagem da tela
+- `mode`: `"sky"` funde o céu ao papel; `"fade"` suaviza a borda de cima; sem modo, corte seco
+- `levels`: `[preto, branco]` de 0 a 255. Baixe o branco até o céu desaparecer
+- `channel`: canal usado na fusão, `blue` por padrão
+- `cut`: polígono de corte, em porcentagem da caixa
+
+`--scale 2` exporta em 2160 px de largura.
