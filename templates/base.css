@@ -19,11 +19,12 @@
 .story,.reel{--w:1080px;--h:1920px;--safe-top:270px;--safe-bottom:340px}
 
 header,footer{grid-column:1/-1;display:grid;grid-template-columns:subgrid;position:relative;z-index:3}
-header{align-items:center;padding-bottom:24px;border-bottom:2px solid currentColor;margin-bottom:62px}
-.handle{grid-column:1/4;font-weight:800;font-size:29px;letter-spacing:-.01em;line-height:1.2}
+header{align-items:baseline;padding-bottom:24px;border-bottom:2px solid currentColor;margin-bottom:62px}
+.handle{grid-column:1/3;font-weight:800;font-size:29px;letter-spacing:-.01em;line-height:1.2}
+.site{grid-column:3/6;font-weight:500;font-size:21px;line-height:1.25;white-space:nowrap}
 .label,.pagination{font-size:18px;line-height:1.25;letter-spacing:.13em;text-transform:uppercase;font-weight:500}
-.label{grid-column:4/10;white-space:pre-line}
-.pagination{grid-column:10/13;text-align:right;font-weight:700;font-size:20px}
+.label{grid-column:6/11;white-space:pre-line}
+.pagination{grid-column:11/13;text-align:right;font-weight:700;font-size:20px}
 footer{align-items:end;padding-top:40px}
 .credit{grid-column:1/9;font-size:16.5px;line-height:1.4;letter-spacing:.09em;font-weight:500}
 .credit strong{display:block;font-weight:800;font-size:19px}

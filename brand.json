@@ -1,5 +1,5 @@
 {
-  "version": "0.5.2",
+  "version": "0.5.3",
   "status": "em aprovação",
   "brand": "Lierson",
   "territory": [
@@ -68,7 +68,8 @@
   "attribution": {
     "handle": "@lierson",
     "handlePosition": "top-left",
-    "header": "@lierson à esquerda, tema do post ao centro, paginação à direita",
+    "site": "lierson.com.br",
+    "header": "@lierson à esquerda, lierson.com.br ao lado, tema do post ao centro, paginação à direita",
     "name": "LIERSON MATTENHAUER JR",
     "descriptor": "CHEF, DIREÇÃO CRIATIVA E INOVAÇÃO PARA RESTAURANTES",
     "requiredEveryPiece": true,

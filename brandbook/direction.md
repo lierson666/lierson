@@ -42,7 +42,7 @@ A base escurece até o preto para receber crédito e assinatura. É o único deg
 A colagem é assumida: não montamos pessoas dentro de lugares como se fosse uma foto real.
 
 ## Grade
-Doze colunas por doze linhas, margem de 56 px, calha de 20 px. Cabeçalho e rodapé são fixos; o miolo é livre. No topo: `@lierson`, tema do post, paginação. A foto pode escapar pela margem, o texto nunca. Cada slide pode redesenhar a própria grade no briefing.
+Doze colunas por doze linhas, margem de 56 px, calha de 20 px. Cabeçalho e rodapé são fixos; o miolo é livre. No topo: `@lierson`, `lierson.com.br`, tema do post, paginação. A foto pode escapar pela margem, o texto nunca. Cada slide pode redesenhar a própria grade no briefing.
 
 Em Stories e Reels, 270 px no topo e 340 px na base ficam livres para a interface do aplicativo. É uma margem de projeto conservadora: confira na plataforma antes de publicar.
 

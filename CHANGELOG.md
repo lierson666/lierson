@@ -1,5 +1,8 @@
 # Histórico da marca
 
+## 0.5.3 — 2026-12-24
+- O topo de toda peça leva `lierson.com.br` ao lado do `@lierson`. O QA reprova a peça sem o endereço.
+
 ## 0.5.2 — 2026-12-24
 - Instalação em um passo: `scripts/setup.py` prepara o computador, instala a skill e encontra as fotos no Drive.
 - A skill funciona de qualquer pasta e baixa o KV do GitHub quando ele não está no computador.

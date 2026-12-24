@@ -122,7 +122,7 @@ DOM_JS = """() => {
       inMain: !!n.parentElement.closest('main'), rects: [...r.getClientRects()].map(b => clip(n, b))});
   }
   const sig = q('.signature');
-  return {handle: q('.handle').textContent, handleBox: box(q('.handle')), credit: q('.credit').innerText.replace(/\\s+/g, ' ').trim(),
+  return {handle: q('.handle').textContent, handleBox: box(q('.handle')), site: q('.site').textContent, siteBox: box(q('.site')), labelBox: box(q('.label')), credit: q('.credit').innerText.replace(/\\s+/g, ' ').trim(),
     creditBox: box(q('.credit')), sigBox: box(sig), sigSrc: sig.src, sigRatio: sig.naturalWidth / sig.naturalHeight,
     dark: q('.slide').matches('.dark,.monument'), photos: [...document.querySelectorAll('.photo')].map(e => ({box: box(e), bleed: e.matches('.bleed,.free')})),
     broken: [...document.images].filter(i => !i.naturalWidth).length, fonts: [...document.fonts].filter(f => f.status === 'error').length, texts};
@@ -184,6 +184,9 @@ def check_slide(page, png, brand, size, scale):
 
     if d["handle"] != who["handle"] or d["handleBox"][0] > w * .15 or d["handleBox"][1] > h * .2:
         out.append("@lierson ausente ou fora do canto superior esquerdo")
+    s, a = d["siteBox"], d["handleBox"]
+    if d["site"] != who["site"] or s[0] < a[2] or s[2] > d["labelBox"][0] or s[1] >= a[3] or s[3] <= a[1]:
+        out.append(f'{who["site"]} ausente ou fora do lugar, ao lado do @lierson')
     if d["credit"] != f'{who["name"]} {who["descriptor"]}' or d["creditBox"][0] > w * .15 or d["creditBox"][3] < h * .75:
         out.append("crédito institucional incorreto ou fora do rodapé esquerdo")
     official = "white" if d["dark"] else "black"

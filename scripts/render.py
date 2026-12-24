@@ -141,7 +141,7 @@ def markup(doc, index, slide, images, brand, css):
     return (
         f'<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><title>Lierson {number}</title><style>{css}</style></head><body>'
         f'<article class="slide {fmt} {theme} {CSS_CLASS.get(layout, layout)}" style="{size}">{backdrop}'
-        f'<header><span class="handle">{html.escape(who["handle"])}</span><span class="label">{html.escape(doc["topic"])}</span>'
+        f'<header><span class="handle">{html.escape(who["handle"])}</span><span class="site">{html.escape(who["site"])}</span><span class="label">{html.escape(doc["topic"])}</span>'
         f'<span class="pagination">{pagination if total > 1 else ""}</span></header>'
         f'<main>{inside}<div class="text" style="{area("text")}{"justify-content:" + slide["align"] + ";" if "align" in slide else ""}">{text}</div></main>'
         f'<footer><div class="credit"><strong>{html.escape(who["name"])}</strong>{html.escape(who["descriptor"])}</div>'

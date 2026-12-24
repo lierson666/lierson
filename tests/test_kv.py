@@ -43,6 +43,7 @@ class Identity(unittest.TestCase):
 class Attribution(unittest.TestCase):
     def test_official_credit(self):
         who = Identity.brand["attribution"]
+        self.assertEqual("lierson.com.br", who["site"])
         self.assertEqual(("@lierson", "LIERSON MATTENHAUER JR", "CHEF, DIREÇÃO CRIATIVA E INOVAÇÃO PARA RESTAURANTES"),
                          (who["handle"], who["name"], who["descriptor"]))
 
