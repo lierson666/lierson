@@ -1,5 +1,9 @@
 # Histórico da marca
 
+## 0.8.7 — 2026-12-25
+- Ritmo em camadas: voz, som, imagem e texto ao mesmo tempo, sem buraco entre as frases. Substitui a regra da vírgula sonora só no silêncio.
+- A ficha de receita não abre mais pausa na narração.
+
 ## 0.8.6 — 2026-12-25
 - Vírgula sonora: som ou meme curto na pausa entre as frases, em todo vídeo com fala.
 
