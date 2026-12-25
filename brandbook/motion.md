@@ -44,6 +44,15 @@ A legenda na tela é a última etapa da edição, depois da voz e dos cortes. V�
 - **Imagem filmada:** sem tarja. Peso 800, 64 px, cor papel, com sombra preta suave para ler sobre fundo claro.
 - Fala de meme também ganha legenda quando a piada depende das palavras.
 
+## Vírgula sonora
+Todo vídeo com fala leva vírgulas sonoras: um som ou meme curto na pausa entre duas frases, como quem pisca para a plateia.
+
+- Uma a cada 5 a 10 segundos. O som comenta a frase que acabou: erro, vitória, susto, deboche.
+- Só no silêncio, nunca em cima da fala nem no meio da frase. Se a pausa for curta, aumente a pausa; não corte a voz.
+- De 0,7 a 2,5 segundos, começo seco e saída suave, um pouco abaixo da voz. Meme falado pode chegar a 4.
+- Não repita o mesmo som no mesmo vídeo.
+- No storyboard: `{"path": "...", "scene": "...", "after": "última palavra", "wait": 0.15, "volume": 0.5}`.
+
 ## Capa de vídeo
 Todo vídeo tem uma capa feita para ele. Ela precisa parar o dedo de quem não segue Lierson, no Explorar. Quadro qualquer do vídeo não serve.
 

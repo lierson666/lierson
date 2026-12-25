@@ -1,5 +1,8 @@
 # Histórico da marca
 
+## 0.8.6 — 2026-12-25
+- Vírgula sonora: som ou meme curto na pausa entre as frases, em todo vídeo com fala.
+
 ## 0.8.5 — 2026-12-25
 - Ficha de receita (`ficha`): nome, foto, ingredientes e passos, parada na tela para pausar e tirar print.
 - `after`: o elemento entra quando a palavra termina.
