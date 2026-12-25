@@ -1,5 +1,9 @@
 # Histórico da marca
 
+## 0.8.3 — 2026-12-25
+- Todo vídeo ganha uma capa própria, de impacto, dentro do KV.
+- A composição e a escala mudam a cada capa, para o feed não ficar igual.
+
 ## 0.8.2 — 2026-12-25
 - Midjourney, recorte e montagem viram o caminho padrão para assets, inserts e montagens. O agente opera o Chrome.
 - Montagem em stop motion para peças recortadas.

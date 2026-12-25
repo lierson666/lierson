@@ -44,6 +44,31 @@ A legenda na tela é a última etapa da edição, depois da voz e dos cortes. V�
 - **Imagem filmada:** sem tarja. Peso 800, 64 px, cor papel, com sombra preta suave para ler sobre fundo claro.
 - Fala de meme também ganha legenda quando a piada depende das palavras.
 
+## Capa de vídeo
+Todo vídeo tem uma capa feita para ele. Ela precisa parar o dedo de quem não segue Lierson, no Explorar. Quadro qualquer do vídeo não serve.
+
+**O que nunca muda:** Rethink Sans 800, preto, papel, concreto, uma única ruptura em laranja, `@lierson`, site e tema no alto, nome e assinatura embaixo.
+
+**O que sempre muda:** a composição e a escala. Nenhuma capa repete a composição das 5 anteriores.
+
+| Composição | Ideia |
+|---|---|
+| `rosto-gigante` | Personagem ou Lierson enorme, com objetos em volta |
+| `comida-inteira` | A comida ocupa tudo, muito de perto; a letra corta por cima |
+| `letra-gigante` | Uma palavra ocupa quase a página; a imagem aparece pequena ou dentro dela |
+| `diagonal` | A página rasgada em dois lados que se enfrentam |
+| `objeto-no-vazio` | Um objeto pequeno e muito vazio em volta |
+| `colagem` | Recortes sobrepostos, como lambe-lambe |
+| `grade` | A mesma coisa repetida, com uma diferente |
+| `corte-seco` | Foto cortada em faixas deslocadas |
+
+- De 2 a 4 palavras, que provocam. Não repetir o título do primeiro segundo do vídeo.
+- Tem que ler com 130 px de largura. Confira nesse tamanho.
+- 1080 × 1920, com tudo que importa entre y 240 e 1680, que é o recorte do feed.
+- A comida da capa é a comida do vídeo, em cor. A capa não promete o que o vídeo não entrega.
+- Rosto de Lierson: foto real ou personagem oficial. Nunca gerado por IA.
+- A capa entra nos dois primeiros quadros do vídeo, que é de onde o Instagram a tira.
+
 ## Texto para gravar
 Todo vídeo enviado para aprovação sem a voz leva junto a narração escrita, com o começo e o fim de cada frase. Lierson grava vendo o vídeo. No máximo 3,2 palavras por segundo, e nunca em cima de um meme falado.
 
