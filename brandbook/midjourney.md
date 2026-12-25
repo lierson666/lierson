@@ -17,6 +17,17 @@ Modelo:
 
 Style Reference: usar imagens aprovadas e autorizadas. Códigos --sref e --p somente se reais e aprovados; não inventar. Conferir parâmetros do modelo ativo. 9:16 para Reel, 4:5 para feed, 1:1 para insert, 16:9 para plano horizontal.
 
+## Ilustração: brutalismo + Bauhaus
+Lierson recusa ilustração genérica. **É proibido desenhar cena, comida, objeto ou ícone em código** (SVG, CSS, formas vetoriais simples): o resultado parece banco de ícone. O código compõe texto, molduras, filetes e diagramas do KV; ilustração é foto real ou arte do Midjourney.
+
+Quando a ideia pedir ilustração:
+1. `python scripts/midjourney.py "assunto em inglês" --preset bauhaus` para uma cena, ou `--preset pecas` para objetos separados que serão montados aqui.
+2. Lierson gera, escolhe e baixa. Até a arte chegar, a cena usa foto real ou só tipografia; nunca um desenho provisório.
+3. `python scripts/recorte.py` separa as peças com transparência.
+4. A montagem segue a grade do KV: massa pesada, círculo, barra, arco e diagonal, com laranja em um só ponto. As peças entram uma a uma, na palavra falada.
+
+Para comparar variações da mesma coisa, use as mesmas peças em todas: gere uma folha só e monte cada versão.
+
 ## Presets
 - Metáfora editorial: objeto isolado, ideia visual única, contraste e espaço negativo.
 - Colagem analógica: papel recortado, offset, fotocópia, tinta.

@@ -3,6 +3,8 @@ import argparse,json
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
 PRESETS={
+'bauhaus':'brutalist Bauhaus photomontage, coarse black and white halftone photographs cut by hand with scissors, hard geometric circles, bars and quarter arcs, heavy raw concrete mass, misregistered offset ink, strict asymmetric grid',
+'pecas':'brutalist Bauhaus paper cut-outs, coarse black and white halftone photographs cut by hand with scissors, visible white cut edge, misregistered offset ink, every piece fully separated with wide empty space around it, nothing overlapping, nothing cropped, top view, flat plain white seamless background, no shadow',
 'metafora':'conceptual editorial still life, one visual metaphor, intentional negative space',
 'colagem':'analog cut-paper collage, offset ink, restrained photocopy grain',
 'textura':'close-up concrete and paper material, subtle analog print texture',

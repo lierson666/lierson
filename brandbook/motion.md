@@ -27,7 +27,7 @@ O Reel que nasce de carrossel entrega o assunto inteiro, em 60 a 90 segundos. Fr
 4. uma prova conferida na publicação original, com a fonte escrita na tela (`source`);
 5. um teste ou passo que a pessoa aplica hoje.
 
-Não achou prova confiável? Corte a afirmação. Desenho que explica um estudo é identificado como ilustração.
+Não achou prova confiável? Corte a afirmação. Ilustração que explica um estudo é identificada como ilustração e segue o estilo brutalismo + Bauhaus de brandbook/midjourney.md, nunca desenho em código.
 
 ### Cadência
 O conteúdo é o protagonista; o personagem apresenta. Fora do gancho e do fechamento, ele fica pequeno, no canto de baixo, e a tela é de molduras, pontos e diagramas. A cada 2 a 4 segundos entra uma informação nova.

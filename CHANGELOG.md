@@ -1,5 +1,9 @@
 # Histórico da marca
 
+## 0.8.1 — 2026-12-25
+- Ilustração em brutalismo + Bauhaus, gerada no Midjourney (`bauhaus` e `pecas`), recortada e montada aqui (`scripts/recorte.py`).
+- Proibido desenhar ilustração em código.
+
 ## 0.8.0 — 2026-12-25
 - Molduras do KV (`frame`) para foto, meme e vídeo: passe-partout, etiqueta e entrada fluida.
 - Pontos numerados (`points`) e fonte na tela (`source`).

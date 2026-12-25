@@ -10,12 +10,13 @@ from pathlib import Path
 from unittest import mock
 
 import numpy as np
-from PIL import Image
+from PIL import Image, ImageDraw
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 import inserts  # noqa: E402
 import lipsync  # noqa: E402
+import recorte  # noqa: E402
 import reel  # noqa: E402
 
 POSES = json.loads((ROOT / "motion/poses.json").read_text(encoding="utf-8"))
@@ -197,6 +198,29 @@ class Images(unittest.TestCase):
         self.assertIn("antes da primeira imagem", " ".join(b["why"] for b in reel.uncovered(late, 12.0)))
         self.assertIn("equilíbrio", self.why(*[("photo", False)] * 4))
         self.assertIn("b-roll em vídeo", self.why(*[("photo", i % 2 == 0) for i in range(8)], end=40.0))
+
+
+class Cut(unittest.TestCase):
+    def sheet(self):
+        img = Image.new("RGB", (900, 600), (250, 250, 248))
+        d = ImageDraw.Draw(img)
+        d.ellipse((60, 100, 300, 340), fill=(20, 20, 20))
+        d.ellipse((140, 180, 220, 260), fill=(250, 250, 248))      # branco de dentro
+        d.rectangle((500, 200, 800, 260), fill=(228, 87, 46))
+        d.point((450, 500), fill=(0, 0, 0))                        # sujeira
+        return img
+
+    def test_separates_pieces_and_keeps_inner_white(self):
+        parts = recorte.pieces(recorte.cutout(self.sheet()))
+        self.assertEqual(2, len(parts))
+        ring = max(parts, key=lambda p: p.height)
+        self.assertEqual(255, ring.getpixel((ring.width // 2, ring.height // 2))[3])
+        self.assertEqual(0, ring.getpixel((1, 1))[3])
+
+    def test_refuses_busy_background(self):
+        noise = Image.fromarray(np.random.default_rng(1).integers(0, 255, (300, 300, 3), dtype=np.uint8))
+        with self.assertRaises(recorte.CutError):
+            recorte.cutout(noise)
 
 
 class Calm(unittest.TestCase):

@@ -35,6 +35,9 @@ Português brasileiro, adulto, autoral e direto. Sem linguagem de coach, sem emo
 ## Mudanças na marca
 Só com aprovação de Lierson. Edite `brand.json`, rode `scripts/tokens.py`, atualize brandbook, este arquivo, a skill e os templates afetados, rode os testes, registre no `CHANGELOG.md`, suba a versão, faça commit e publique. Nunca force push. Nunca criar uma versão paralela do KV.
 
+## Ilustração
+Nunca desenhar cena, comida, objeto ou ícone em SVG, CSS ou formas em código: Lierson recusa arte genérica. Ilustração é foto real ou arte do Midjourney em brutalismo + Bauhaus, recortada com `scripts/recorte.py` e montada na grade. Ver brandbook/midjourney.md.
+
 ## Motion — obrigatório
 Tudo que é dito ou escrito no vídeo tem insert ou b-roll que ilustra. Metade das imagens em cor, metade em preto e branco, e sempre com movimento e vídeo de verdade. O humor é sarcástico, malandro e sábio. Regras e storyboard em brandbook/motion.md; o gerador é `scripts/reel.py`.
 
