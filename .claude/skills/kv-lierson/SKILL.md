@@ -67,7 +67,7 @@ Reel narrado: escreva `storyboard.json` e rode `scripts/reel.py`. Toda fala leva
 Ao pedir vídeo, motion, ou converter carrossel em Reel, leia brandbook/motion.md. Todo motion com off de Lierson exige o rosto oficial falando. Gere roteiro da voz, marque as cenas e legendas e use scripts/motion.py com o áudio real, sprites e timing.json. Sem voz, não invente: entregue roteiro e marque vídeo pendente. RMS é prévia, não lip-sync fonético. Se pedir carrossel, entregue também roteiro de adaptação para Reel, salvo instrução contrária. Use HyperFrames local e FFmpeg, revise o MP4.
 
 ## Inserts conceituais
-Leia brandbook/midjourney.md. Prepare prompts via scripts/midjourney.py, gere manualmente no Chrome ou via conector oficialmente autorizado, importe e anime no HyperFrames.
+Leia brandbook/midjourney.md. Prepare prompts via scripts/midjourney.py, gere no Chrome na conta de Lierson, importe e anime no HyperFrames.
 
 ## Máquina de conteúdo 2027
 Para lotes de gravação, roteiros, carrosséis, motions e testes, ler brandbook/content-production.md e consultar contentProduction.calendar em brand.json. Trabalhar na fila oficial do Drive, preservar fontes e status, usar a narração original e registrar resultados reais; nenhum post automático.

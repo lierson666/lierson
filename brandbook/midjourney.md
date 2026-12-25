@@ -22,9 +22,11 @@ Lierson recusa ilustração genérica. **É proibido desenhar cena, comida, obje
 
 Quando a ideia pedir ilustração:
 1. `python scripts/midjourney.py "assunto em inglês" --preset bauhaus` para uma cena, ou `--preset pecas` para objetos separados que serão montados aqui.
-2. Lierson gera, escolhe e baixa. Até a arte chegar, a cena usa foto real ou só tipografia; nunca um desenho provisório.
-3. `python scripts/recorte.py` separa as peças com transparência.
-4. A montagem segue a grade do KV: massa pesada, círculo, barra, arco e diagonal, com laranja em um só ponto. As peças entram uma a uma, na palavra falada.
+2. O agente gera no Chrome, na conta de Lierson, com poucas gerações por peça, e escolhe a variação de fundo mais liso e peças mais separadas. Limpar antes as referências que sobraram na barra de criação. Se aparecer login, CAPTCHA, termo novo ou cobrança, parar e chamar Lierson. Até a arte chegar, a cena usa foto real ou só tipografia; nunca um desenho provisório.
+3. `python scripts/recorte.py` separa as peças com transparência. Se o recorte morder peças claras, usar `--tolerancia 11`.
+4. A montagem segue a grade do KV: massa pesada, círculo, barra, arco e diagonal, com laranja em um só ponto. As peças entram uma a uma, na palavra falada. Em vídeo, a montagem é stop motion: cada recorte cai no lugar a 15 quadros por segundo, com borda branca de tesoura e sombra curta, e pronta continua com um respiro leve de papel. A animação do próprio Midjourney também pode ser usada.
+
+Este é o caminho padrão para todo asset, imagem, insert ou montagem que não exista no acervo.
 
 Para comparar variações da mesma coisa, use as mesmas peças em todas: gere uma folha só e monte cada versão.
 

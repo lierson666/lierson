@@ -1,5 +1,9 @@
 # Histórico da marca
 
+## 0.8.2 — 2026-12-25
+- Midjourney, recorte e montagem viram o caminho padrão para assets, inserts e montagens. O agente opera o Chrome.
+- Montagem em stop motion para peças recortadas.
+
 ## 0.8.1 — 2026-12-25
 - Ilustração em brutalismo + Bauhaus, gerada no Midjourney (`bauhaus` e `pecas`), recortada e montada aqui (`scripts/recorte.py`).
 - Proibido desenhar ilustração em código.
