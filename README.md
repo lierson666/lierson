@@ -2,7 +2,7 @@
 
 **São Paulo. Sofisticação. Provocação.**
 
-Sistema de marca e produção editorial de Lierson Mattenhauer Jr. Versão 0.6.0.
+Sistema de marca e produção editorial de Lierson Mattenhauer Jr. Versão 0.6.1.
 
 ![Primeiro carrossel](previews/conceito.png)
 
@@ -77,3 +77,6 @@ Todo motion narrado da marca usa o personagem oficial. [Guia de motion](brandboo
 
 ## Midjourney
 [Guia de prompts e integração](brandbook/midjourney.md). Geração no Chrome pelo operador; importação e animação locais.
+
+## Calendário editorial 2027
+[Calendário oficial — Motion e Reels](https://docs.google.com/spreadsheets/d/1oES_GEuISScm0G3O9zc3i6PAk2goDGdj/edit) · [Guia de produção e audiência](brandbook/content-production.md). A planilha no Drive é a fila ativa; a anterior é histórica.

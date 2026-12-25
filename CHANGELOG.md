@@ -1,5 +1,9 @@
 # Histórico da marca
 
+## 0.6.1 — 2026-12-25
+- Calendário 2027 com motions, fila de gravação, roteiros de janeiro e testes A/B referenciado no KV.
+- Fluxo editorial, métricas reais e promoção aprovada de Reels de teste.
+
 ## 0.6.0 — 2026-12-25
 - Midjourney: presets de prompts, fluxo manual pelo Chrome e conexão autorizada opcional.
 - Personagem Lierson obrigatório em motion com off; 135 sprites do acervo oficial, catálogo e extrator.
