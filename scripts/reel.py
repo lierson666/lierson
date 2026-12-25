@@ -385,8 +385,8 @@ class Stage:
     def ficha(self, s, e):
         """Receita para pausar e tirar print: foto, o que precisa e como faz. Cobre a cena e fica parada até o corte."""
         at = when(s, e)
-        if s["end"] - at < 2:
-            raise StoryError(f"Cena {s['id']}: a ficha fica só {s['end'] - at:.1f} s na tela. São 2 segundos, no mínimo, para dar tempo de pausar.")
+        if s["end"] - at < 1.4:
+            raise StoryError(f"Cena {s['id']}: a ficha fica só {s['end'] - at:.1f} s na tela. É 1,4 segundo, no mínimo, para dar tempo de pausar.")
         if not 1 <= len(e["needs"]) <= 6 or not 1 <= len(e["steps"]) <= 4:
             raise StoryError(f"Cena {s['id']}: a ficha leva até 6 ingredientes e até 4 passos.")
         ident, name, (fx, fy) = self.uid("ficha"), self.picture(e), e.get("focus", [50, 50])
