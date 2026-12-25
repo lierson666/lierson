@@ -80,6 +80,14 @@ Teste: tire a legenda, o tema do alto e o contexto. Se sobrar a pergunta "não r
 ## Texto para gravar
 Todo vídeo enviado para aprovação sem a voz leva junto a narração escrita, com o começo e o fim de cada frase. Lierson grava vendo o vídeo. No máximo 3,2 palavras por segundo, e nunca em cima de um meme falado.
 
+## Ficha de receita
+Vídeo que promete receita entrega a receita. Para cada prato falado, uma `ficha` na tela, feita para pausar e tirar print: nome, foto do prato, o que precisa e como faz. A fala continua curta e com humor; a ficha carrega o conteúdo.
+
+- `{"type": "ficha", "after": "videogame", "mark": "2/6", "title": "Taco de pernil", "id": "...", "path": "...", "needs": [...], "steps": [...], "focus": [50, 62]}`. Entra quando a palavra de `after` termina e cobre a cena até o corte.
+- Fica parada na tela por 2 segundos ou mais; o motor recusa menos. Abra uma pausa na narração depois de cada prato (2,7 segundos funcionam).
+- Até 6 ingredientes e 4 passos, os mesmos do carrossel e da legenda. Medida que não estiver confirmada fica de fora.
+- O personagem encolhe para o canto de baixo, sem cobrir texto: `"moves": [{"after": "videogame", "spot": [715, 1172, 370]}]`.
+
 ## Toda fala tem imagem
 Tudo que é dito ou escrito na tela ganha um insert ou b-roll que ilustra a ideia. `scripts/reel.py` recusa o vídeo com voz quando:
 

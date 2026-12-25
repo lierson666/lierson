@@ -1,5 +1,9 @@
 # Histórico da marca
 
+## 0.8.5 — 2026-12-25
+- Ficha de receita (`ficha`): nome, foto, ingredientes e passos, parada na tela para pausar e tirar print.
+- `after`: o elemento entra quando a palavra termina.
+
 ## 0.8.4 — 2026-12-25
 - A capa de vídeo precisa se explicar sozinha: assunto, provocação e recompensa, com teste de um segundo.
 

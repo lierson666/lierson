@@ -29,8 +29,8 @@ STUDIO = Path.home() / "RAIZ-STUDIO/engine/node_modules"
 SPOTS = {"canto": [-40, 874, 620], "direita": [330, 874, 620], "centro": [190, 805, 700], "medio": [125, 695, 830],
          "grande": [30, 511, 1045], "gigante": [-90, 360, 1220], "pequeno": [-30, 1045, 420]}
 VIDEO = (".mp4", ".mov", ".webm", ".gif")
-KINDS = ("title", "text", "rule", "photo", "strike", "diagram", "tag", "echo", "insert", "broll", "frame", "points", "source", "number", "signature")
-IMAGES = ("photo", "insert", "broll", "frame")   # o que conta como ilustração
+KINDS = ("title", "text", "rule", "photo", "strike", "diagram", "tag", "echo", "insert", "broll", "frame", "points", "source", "number", "signature", "ficha")
+IMAGES = ("photo", "insert", "broll", "frame", "ficha")   # o que conta como ilustração
 HOLD = 6.0                              # segundos que a mesma imagem sustenta a fala
 FOOTAGE = 20.0                          # um b-roll em vídeo, no mínimo, a cada tantos segundos
 
@@ -76,12 +76,15 @@ def schedule(story, timing):
 
 
 def when(scene, item, default=0.0):
-    """Hora de entrada do elemento: na palavra "on" (on: "preço#2" é a segunda vez) ou "at" segundos após o corte."""
-    if "on" in item:
-        word, _, nth = item["on"].partition("#")
+    """Hora de entrada do elemento: na palavra "on" (on: "preço#2" é a segunda vez), quando a palavra "after" termina ou "at" segundos após o corte."""
+    key = "on" if "on" in item else "after"
+    if key in item:
+        word, _, nth = item[key].partition("#")
         hits = [w for w in scene["words"] if lipsync.plain(w["word"]) == lipsync.plain(word)]
         if len(hits) < int(nth or 1):
-            raise StoryError(f"Cena {scene['id']}: a palavra “{item['on']}” não está na fala.")
+            raise StoryError(f"Cena {scene['id']}: a palavra “{item[key]}” não está na fala.")
+        if key == "after":
+            return snap(hits[int(nth or 1) - 1]["end"] + TICK + item.get("wait", 0))
         return max(scene["start"], snap(hits[int(nth or 1) - 1]["start"] - TICK / 2))
     return snap(scene["start"] + item.get("at", default))
 
@@ -378,6 +381,20 @@ class Stage:
             self.flow(f"#{row}", when(s, item), 0.5, {"x": -46, "opacity": 0}, {"x": 0, "opacity": 1})
             rows.append(f'<li id="{row}"><b>{esc(item.get("mark", k))}</b><span>{esc(item["text"])}</span></li>')
         return f'<ol class="el points" id="{ident}" style="left:{e.get("x", 56)}px;top:{e["y"]}px;width:{e.get("w", 968)}px;--size:{e.get("size", 50)}px;--gap:{e.get("gap", 26)}px">{"".join(rows)}</ol>'
+
+    def ficha(self, s, e):
+        """Receita para pausar e tirar print: foto, o que precisa e como faz. Cobre a cena e fica parada até o corte."""
+        at = when(s, e)
+        if s["end"] - at < 2:
+            raise StoryError(f"Cena {s['id']}: a ficha fica só {s['end'] - at:.1f} s na tela. São 2 segundos, no mínimo, para dar tempo de pausar.")
+        if not 1 <= len(e["needs"]) <= 6 or not 1 <= len(e["steps"]) <= 4:
+            raise StoryError(f"Cena {s['id']}: a ficha leva até 6 ingredientes e até 4 passos.")
+        ident, name, (fx, fy) = self.uid("ficha"), self.picture(e), e.get("focus", [50, 50])
+        self.flow(f"#{ident}", at, 0.33, {"clipPath": "inset(100% 0 0 0)"}, {"clipPath": "inset(0% 0 0 0)"})
+        needs, steps = ("".join(f"<li>{esc(t)}</li>" for t in e[k]) for k in ("needs", "steps"))
+        return (f'<div class="el ficha" id="{ident}"><div class="nome"><b>{esc(e["title"])}</b>{f"<i>{esc(e['mark'])}</i>" if e.get("mark") else ""}</div>'
+                f'<img src="{name}" alt="" style="object-position:{fx}% {fy}%"><div class="cols"><div><h3>Precisa</h3><ul>{needs}</ul></div>'
+                f'<div><h3>Faz</h3><ol>{steps}</ol></div></div><p class="print">Pausa e printa</p></div>')
 
     def source(self, s, e):
         ident = self.uid("source")

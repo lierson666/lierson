@@ -158,6 +158,19 @@ class Reel(unittest.TestCase):
         with self.assertRaisesRegex(reel.StoryError, "origem"):
             self.build(doc)
 
+    def test_recipe_card_waits_and_stays(self):
+        doc = story()
+        card = {"type": "ficha", "id": "x", "path": "recorte.png", "after": "não", "mark": "1/6", "title": "Taco", "needs": ["Pernil"], "steps": ["Desfie."]}
+        doc["scenes"][0]["elements"].append(card)
+        with self.assertRaisesRegex(reel.StoryError, "dar tempo de pausar"):
+            self.build({**doc, "scenes": [{**doc["scenes"][0], "elements": [{**card, "after": "decoração"}]}, doc["scenes"][1]]})
+        with self.assertRaisesRegex(reel.StoryError, "até 6 ingredientes"):
+            self.build({**doc, "scenes": [{**doc["scenes"][0], "say": "Conceito não é decoração. " * 4, "elements": [{**card, "needs": ["a"] * 7}]}, doc["scenes"][1]]})
+        doc["scenes"][0]["say"] = "Conceito não é decoração, é a verdade que organiza a casa inteira."
+        _, page = self.build(doc)
+        self.assertIn("Pausa e printa", page)
+        self.assertIn("<li>Desfie.</li>", page)
+
     def test_rules(self):
         photo = {"type": "photo", "id": "x", "box": [0, 0, 10, 10]}
         cases = {
