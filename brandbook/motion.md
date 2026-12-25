@@ -18,6 +18,36 @@ Três originais RGB de 4928 × 3712, cada um com 9 × 5 rostos. Total 135 posiç
 ## Carrossel + Reel
 Um argumento, duas peças. Gancho, contexto, desenvolvimento, argumento, conclusão e CTA de compartilhar. O Reel é adaptado a 1080 × 1920, não um vídeo estático de seis PNGs. Animar texto e fotografia separadamente, cortes com propósito, alternar fotos reais de origens diferentes por cena, ritmo poético/editorial, preservar assinatura, @lierson, site e crédito. Usar Rethink Sans e laranja oficial. Narração pode expandir a ideia; não precisa ler cada slide. Legendas curtas em português, sincronizadas, legíveis; sem áudio, entregar roteiro para Lierson gravar, nunca simular entrega final.
 
+## Toda fala tem imagem
+Tudo que é dito ou escrito na tela ganha um insert ou b-roll que ilustra a ideia. `scripts/reel.py` recusa o vídeo com voz quando:
+
+- uma cena não tem imagem, ou a mesma imagem segura a fala por mais de 6 segundos;
+- as imagens em cor e em preto e branco não se equilibram (meta: metade e metade);
+- falta vídeo de verdade: pelo menos um b-roll a cada 20 segundos completos.
+
+Nenhuma foto fica parada: ela aproxima e desliza. No Reel, gente e lugar também podem aparecer em cor, para manter o equilíbrio.
+
+A imagem comenta, não decora. Se a fala diz “conceito”, a imagem mostra o conceito errado, o exagero ou a consequência.
+
+### Humor
+Sarcasmo, malandragem e cultura pop brasileira dos anos 90, com a sabedoria de quem já viu a moda passar. Meme, novela, televisão de auditório e videolocadora valem quando ajudam a entender. A piada ilustra a lição, nunca a substitui. Não inventar história pessoal para parecer vivido.
+
+Meme e trecho de programa são de terceiros: ficam na biblioteca particular, nunca neste repositório, e Lierson decide caso a caso se vão ao ar. Banco gratuito só com licença comercial conferida na página do arquivo.
+
+## Storyboard
+`python scripts/reel.py storyboard.json output/<tema>-reel --audio narracao.wav --render` monta o Reel narrado. Sem `--audio`, sai a prévia muda, com tempos supostos, que nunca é entrega final.
+
+Na raiz: `topic`, `scenes` e, opcional, `audio` (sons e trilha). Cada cena leva `id`, `theme` (`paper`, `ink`, `warm`), `say` (a fala), `emotion`, `host` (lugar do personagem: `spot`, `enter`, `moves`, `beats`), `reactions` e `elements`. Todo elemento entra na palavra falada: `"on": "preço"`; `"on": "preço#2"` é a segunda vez.
+
+| Elemento | Para quê |
+|---|---|
+| `title`, `text`, `tag`, `strike`, `echo`, `number`, `diagram`, `rule`, `signature` | Texto e desenho em movimento. `number` exige `source` |
+| `photo` | Foto do acervo pelo `id`, com `box`, `focus`, `zoom`, `mode` e `color` |
+| `insert` | Recorte ou meme, com `path`, `source`, `x`, `y`, `w`, `rot`, `cut` e `color` |
+| `broll` | Vídeo mudo, com `path`, `source`, `box`, `from`, `cut`, `mode`, `light` e `color` |
+
+`scripts/lipsync.py` tira da voz real a hora de cada palavra. Os sons dentro da palavra são estimados pela escrita em português; por isso a sincronia sempre passa pelo olho e pelo ouvido de Lierson. `scripts/inserts.py` procura na biblioteca antes de pedir algo novo ao Midjourney.
+
 ## Uso local
 1. Sincronizar Git. Produzir carrossel aprovado via scripts/render.py.
 2. Gravar áudio original. Marcar os intervalos das cenas e legendas a partir do áudio; mapear visemas por escuta/alinhamento e escolher IDs no motion/character-catalog.json. Usar HyperFrames local para transcrição quando disponível (verificar suporte pt-BR; revisar). Não chamar serviços pagos ou externos sem autorização.

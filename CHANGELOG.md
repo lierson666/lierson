@@ -1,5 +1,12 @@
 # Histórico da marca
 
+## 0.7.0 — 2026-12-25
+- Motor de Reel narrado (`scripts/reel.py`): storyboard por palavra falada, personagem com emoções e reações, legendas, inserts e b-roll em vídeo.
+- Fala em português (`scripts/lipsync.py`) com a voz real de Lierson, sem serviço pago.
+- Toda fala tem imagem que a ilustra. Cor e preto e branco se equilibram e todo vídeo tem movimento de verdade. O gerador recusa o que fugir disso.
+- Humor da marca: sarcástico, malandro, anos 90 e sábio.
+- Busca, fila e ficha de inserts (`scripts/inserts.py`).
+
 ## 0.6.1 — 2026-12-25
 - Calendário 2027 com motions, fila de gravação, roteiros de janeiro e testes A/B referenciado no KV.
 - Fluxo editorial, métricas reais e promoção aprovada de Reels de teste.

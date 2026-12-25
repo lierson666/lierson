@@ -152,6 +152,27 @@ class Reel(unittest.TestCase):
                 self.build(doc)
 
 
+class Images(unittest.TestCase):
+    """Toda fala tem imagem, cor e preto e branco se equilibram e há vídeo de verdade."""
+
+    def scenes(self, *kinds, end=12.0):
+        step = end / len(kinds)
+        return [{"id": str(i), "say": "x", "words": [], "start": i * step, "end": (i + 1) * step,
+                 "elements": [{"type": k, "color": c}] if k else []} for i, (k, c) in enumerate(kinds)]
+
+    def why(self, *kinds, end=12.0):
+        return " ".join(b["why"] for b in reel.uncovered(self.scenes(*kinds, end=end), end))
+
+    def test_covered_and_balanced(self):
+        self.assertEqual("", self.why(("photo", True), ("insert", False), ("broll", True), ("photo", False)))
+
+    def test_each_rule(self):
+        self.assertIn("sem insert", self.why(("photo", True), (None, False), ("photo", False)))
+        self.assertIn("mesma imagem", self.why(("photo", True), ("photo", False), end=16.0))
+        self.assertIn("equilíbrio", self.why(*[("photo", False)] * 4))
+        self.assertIn("b-roll em vídeo", self.why(*[("photo", i % 2 == 0) for i in range(8)], end=40.0))
+
+
 class Library(unittest.TestCase):
     card = {"nome": "Luminária", "categoria": "humor", "descricao": "Luminária com coroa", "origem": "Midjourney", "licenca": "Assinatura do Lierson",
             "etiquetas": ["luminaria"], "aplicacoes": ["reel"], "aprovado": True, "prompt": "a lamp"}

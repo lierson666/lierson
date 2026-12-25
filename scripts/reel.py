@@ -28,7 +28,10 @@ STUDIO = Path.home() / "RAIZ-STUDIO/engine/node_modules"
 # O queixo para em 1410, logo acima da legenda; o texto do alto termina antes de topo + 7% do lado.
 SPOTS = {"canto": [-40, 874, 620], "direita": [330, 874, 620], "centro": [190, 805, 700], "medio": [125, 695, 830],
          "grande": [30, 511, 1045], "gigante": [-90, 360, 1220], "pequeno": [-30, 1045, 420]}
-KINDS = ("title", "text", "rule", "photo", "strike", "diagram", "tag", "echo", "insert", "number", "signature")
+KINDS = ("title", "text", "rule", "photo", "strike", "diagram", "tag", "echo", "insert", "broll", "number", "signature")
+IMAGES = ("photo", "insert", "broll")   # o que conta como ilustração
+HOLD = 6.0                              # segundos que a mesma imagem sustenta a fala
+FOOTAGE = 20.0                          # um b-roll em vídeo, no mínimo, a cada tantos segundos
 
 
 class StoryError(ValueError):
@@ -216,12 +219,13 @@ class Stage:
         self.show(f"#{ident}", at, s)
         if "slide" in e:            # entra deslizando de fora: [dx, dy]
             self.go(f"#{ident}", at, 0.33, {"x": e["slide"][0], "y": e["slide"][1]}, {"x": 0, "y": 0})
-        zoom = e.get("zoom", [1.0, 1.08])
-        start = {"scale": zoom[0]}
+        zoom = e.get("zoom", [1.06, 1.2])
+        pan = e.get("pan", 34 if self.n % 2 else -34)      # nenhuma foto fica parada
+        start = {"scale": zoom[0], "x": 0}
         self.set(f"#{ident} img", s["start"], **start)
         begin = when(s, {"on": e["zoomOn"]}) if "zoomOn" in e else at
         span = max(TICK, min(e.get("zoomFor", 99), s["end"] - begin))
-        self.go(f"#{ident} img", begin, span, start, {"scale": zoom[1]})
+        self.go(f"#{ident} img", begin, span, start, {"scale": zoom[1], "x": pan if zoom[1] > 1.05 else 0})
         blend = "sky" if e.get("mode") == "sky" else ""
         return (f'<div class="el photo {blend}{" dots" if e.get("dots") else ""}" id="{ident}" data-layout-allow-overflow style="left:{x}px;top:{y}px;width:{w}px;height:{h}px;{cut}{mask}">'
                 f'<img src="{name}" alt="" style="object-position:{fx}% {fy}%;transform-origin:{fx}% {fy}%"></div>')
@@ -281,6 +285,8 @@ class Stage:
         ident, at = self.uid("insert"), when(s, e)
         with Image.open(path) as img:
             img = img.convert("RGBA")
+            if not e.get("color"):      # meme e foto de fora entram na paleta da marca
+                img = Image.merge("RGBA", [ImageOps.autocontrast(ImageOps.grayscale(img.convert("RGB")), 1)] * 3 + [img.getchannel("A")])
             img.thumbnail((1600, 1600))
             name = f"assets/{ident}.png"
             img.save(self.out / name)
@@ -293,7 +299,31 @@ class Stage:
             k += 1
             self.set(f"#{ident}", snap(t), rotation=rot + (1.5 if k % 2 else -1.5))
             t += 0.5
-        return f'<img class="el" id="{ident}" src="{name}" alt="" style="left:{e["x"]}px;top:{e["y"]}px;width:{e["w"]}px">'
+        cut = "clip-path:polygon(" + ",".join(f"{a}% {b}%" for a, b in e["cut"]) + ")" if "cut" in e else ""
+        return f'<img class="el" id="{ident}" src="{name}" alt="" style="left:{e["x"]}px;top:{e["y"]}px;width:{e["w"]}px;{cut}">'
+
+    def broll(self, s, e):
+        """Vídeo de apoio: mudo, em preto e branco, a 12 quadros por segundo como o personagem."""
+        path = Path(e["path"]).expanduser()
+        path = path if path.is_absolute() else self.base / path
+        if not path.is_file():
+            raise StoryError(f"B-roll não encontrado: {path}")
+        if not e.get("source"):
+            raise StoryError(f"B-roll {path.name}: informe a origem em “source”.")
+        ident, (x, y, w, h), at = self.uid("broll"), e["box"], when(s, e)
+        length, name = round(s["end"] - at, 4), f"assets/{ident}.mp4"
+        tone = "" if e.get("color") else "hue=s=0,eq=contrast=1.12,"
+        if e.get("light", 1) != 1:
+            tone += f"colorchannelmixer=rr={e['light']}:gg={e['light']}:bb={e['light']},"
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-stream_loop", "-1", "-ss", str(e.get("from", 0)), "-i", str(path), "-t", str(length), "-an",
+                        "-vf", f"{tone}scale={w}:{h}:force_original_aspect_ratio=increase,crop={w}:{h},fps=12,fps=30,format=yuv420p",
+                        "-c:v", "libx264", "-crf", "18", "-g", "15", str(self.out / name)], check=True, env={**os.environ, "PATH": lipsync.PATH})
+        self.used.setdefault("inserts", []).append({"file": path.name, "source": e["source"], "generated": bool(e.get("generated"))})
+        cut = "clip-path:polygon(" + ",".join(f"{a}% {b}%" for a, b in e["cut"]) + ")" if "cut" in e else ""
+        if e.get("mode") == "fade":
+            cut += ";mask-image:linear-gradient(to bottom,transparent,#000 24%,#000 78%,transparent)"
+        return (f'<video id="{ident}" class="clip el" src="{name}" muted playsinline data-start="{at:.4f}" data-duration="{length:.4f}" data-track-index="0" '
+                f'style="left:{x}px;top:{y}px;width:{w}px;height:{h}px;object-fit:cover;{cut}"></video>')
 
     def number(self, s, e):
         if not e.get("source"):
@@ -307,6 +337,27 @@ class Stage:
         ident, tone = self.uid("sig"), "white" if s.get("theme", "ink") == "ink" else "black"
         self.wipe(f"#{ident}", when(s, e), 0.75)
         return f'<img class="el" id="{ident}" src="assets/signature-{tone}.png" alt="Assinatura de Lierson" style="left:{e.get("x", 56)}px;top:{e["y"]}px;width:{e.get("w", 620)}px">'
+
+
+def uncovered(scenes, total):
+    """Fala sem imagem, imagem parada por tempo demais, cor e preto e branco sem equilíbrio, pouco vídeo de verdade."""
+    out, marks = [], []
+    for s in scenes:
+        entries = sorted(when(s, e) for e in s.get("elements", []) if e["type"] in IMAGES)
+        if not entries:
+            out.append({"scene": s["id"], "say": s["say"], "why": "sem insert ou b-roll"})
+        marks += [(t, s["id"]) for t in entries]
+    for (a, scene), (b, _) in zip(marks, marks[1:] + [(total, "")]):
+        if b - a > HOLD:
+            out.append({"scene": scene, "from": a, "to": b, "why": f"a mesma imagem por {b - a:.1f} s"})
+    used = [e for s in scenes for e in s.get("elements", []) if e["type"] in IMAGES]
+    color = sum(bool(e.get("color")) for e in used)
+    if used and abs(2 * color - len(used)) > max(1, 0.2 * len(used)):
+        out.append({"scene": "vídeo todo", "why": f"{color} imagens em cor e {len(used) - color} em preto e branco, falta equilíbrio"})
+    footage = sum(e["type"] == "broll" for e in used)
+    if footage < int(total // FOOTAGE):
+        out.append({"scene": "vídeo todo", "why": f"{footage} b-roll em vídeo, precisa de {int(total // FOOTAGE)}"})
+    return out
 
 
 def host_moves(stage, scenes):
@@ -370,6 +421,9 @@ def build(story_file, out, audio=None, sprites=None, gsap=None):
     script = " ".join(s["say"] for s in story["scenes"])
     timing = lipsync.analyse(audio, script, story_file.parent / ".transcricoes")
     scenes = schedule(story, timing)
+    bare = uncovered(scenes, timing["duration"])
+    if audio and bare and not story.get("test"):
+        raise StoryError("Imagens fora da regra: " + "; ".join(f"{b['scene']} ({b['why']})" for b in bare))
 
     if ((out / "index.html").exists() or (out / "assets").exists()) and not (out / "motion-report.json").exists():
         raise StoryError(f"{out} tem outro projeto. Escolha outra pasta.")
@@ -448,7 +502,7 @@ def build(story_file, out, audio=None, sprites=None, gsap=None):
     (out / "timing.json").write_text(json.dumps(timing, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     report = {"topic": story["topic"], "duration": total, "voice": bool(audio), "lipSync": timing["method"], "scriptAgreement": timing["scriptAgreement"],
               "finalApproved": False, "scenes": [{k: s[k] for k in ("id", "start", "end")} for s in scenes], "poses": len(order),
-              "mouthChanges": sum(a != b for a, b in zip(frames, frames[1:])), "captions": len(timing["captions"]), "used": stage.used,
+              "mouthChanges": sum(a != b for a, b in zip(frames, frames[1:])), "captions": len(timing["captions"]), "used": stage.used, "withoutImage": bare,
               "review": ["sincronia", "expressões", "legendas", "áreas seguras", "português", "aprovação de Lierson"]}
     (out / "motion-report.json").write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     return report
@@ -472,5 +526,7 @@ if __name__ == "__main__":
     except StoryError as err:
         raise SystemExit(f"Storyboard reprovado: {err}")
     print(f"{r['duration']} s, {len(r['scenes'])} cenas, {r['poses']} poses, {r['mouthChanges']} trocas. " + ("" if r["voice"] else "PRÉVIA SEM VOZ: não é entrega final."))
+    for b in json.loads((a.output / "motion-report.json").read_text(encoding="utf-8"))["withoutImage"]:
+        print(f"IMAGENS  {b['scene']}: {b['why']}")
     if a.render:
         raise SystemExit(hyperframes("render", a.output, "--fps", "30", "-o", a.output / ("reel.mp4" if r["voice"] else "previa-sem-voz.mp4")).returncode)

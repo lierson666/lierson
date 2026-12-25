@@ -62,6 +62,8 @@ Em `monument`, cada foto aceita também:
 `--scale 2` exporta em 2160 px de largura.
 
 ## Reels animados e narrador oficial
+Reel narrado: escreva `storyboard.json` e rode `scripts/reel.py`. Toda fala leva insert ou b-roll, cor e preto e branco em equilíbrio, vídeo de verdade e humor sarcástico (formato e regras em brandbook/motion.md). Antes de pedir imagem nova, `scripts/inserts.py buscar`.
+
 Ao pedir vídeo, motion, ou converter carrossel em Reel, leia brandbook/motion.md. Todo motion com off de Lierson exige o rosto oficial falando. Gere roteiro da voz, marque as cenas e legendas e use scripts/motion.py com o áudio real, sprites e timing.json. Sem voz, não invente: entregue roteiro e marque vídeo pendente. RMS é prévia, não lip-sync fonético. Se pedir carrossel, entregue também roteiro de adaptação para Reel, salvo instrução contrária. Use HyperFrames local e FFmpeg, revise o MP4.
 
 ## Inserts conceituais
