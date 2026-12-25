@@ -33,3 +33,9 @@ Português brasileiro, adulto, autoral e direto. Sem linguagem de coach, sem emo
 
 ## Mudanças na marca
 Só com aprovação de Lierson. Edite `brand.json`, rode `scripts/tokens.py`, atualize brandbook, este arquivo, a skill e os templates afetados, rode os testes, registre no `CHANGELOG.md`, suba a versão, faça commit e publique. Nunca force push. Nunca criar uma versão paralela do KV.
+
+## Motion — obrigatório
+Todo vídeo de motion da marca Lierson com narração em off tem o personagem oficial falando durante a narração. Ler brandbook/motion.md; usar os sprites do Drive, não inventar outro rosto. Exceção de cor: personagem oficial colorido. Para cada carrossel, oferecer roteiro e versão Reel 1080 × 1920 a partir do mesmo briefing; sem voz gravada, entregar roteiro e marcar vídeo pendente. Lip-sync RMS é só prévia; revisar visemas, legendas e áreas seguras antes de entregar.
+
+## Inserts gerados
+Para inserts opcionais, siga brandbook/midjourney.md. Priorize acervo real/licenciado; não gerar assinatura ou personagem. Use scripts/midjourney.py para preparar prompts, geração no Chrome pelo operador, importação local. Não burlar controles nem gastar sem aprovação.

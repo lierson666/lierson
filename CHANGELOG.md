@@ -1,5 +1,11 @@
 # Histórico da marca
 
+## 0.6.0 — 2026-12-25
+- Midjourney: presets de prompts, fluxo manual pelo Chrome e conexão autorizada opcional.
+- Personagem Lierson obrigatório em motion com off; 135 sprites do acervo oficial, catálogo e extrator.
+- Fluxo carrossel → Reel com voz original, HyperFrames e FFmpeg; RMS apenas prévia, visemas revisados para final.
+- Exceção cromática para o personagem oficial colorido.
+
 ## 0.5.5 — 2026-12-24
 - Stories e Reels aceitam `cta`: a chamada da aula, à esquerda, com a direita livre para a figurinha de link do Instagram.
 

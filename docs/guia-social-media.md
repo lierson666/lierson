@@ -32,3 +32,11 @@ Outros pedidos que funcionam:
 - Quem aprova é Lierson.
 
 As peças ficam em `output/`: um PNG e um HTML por slide, a prévia e o relatório de QA.
+
+## Transformar carrossel em Reel
+> /kv-lierson Transforme o carrossel em Reel animado e use minha narração anexada.
+
+O personagem oficial fala sempre que existe voz em off. O roteiro e o áudio seguem [o guia de motion](../brandbook/motion.md). Solicite acesso à pasta CHARACTER SHEET no Drive. Sem áudio, o sistema entrega roteiro para gravação.
+
+## Inserts conceituais
+Peça /kv-lierson Prepare os prompts Midjourney para os inserts deste Reel. Gere no Chrome e entregue os arquivos baixados ao Claude. Veja [o guia](../brandbook/midjourney.md).

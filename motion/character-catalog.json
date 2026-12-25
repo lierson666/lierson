@@ -1,0 +1,3107 @@
+[
+  {
+    "id": "f1_r01_c01",
+    "expression": "neutro_serio",
+    "file": "f1_r01_c01_neutro_serio.png",
+    "sheet": 1,
+    "row": 1,
+    "column": 1,
+    "anchor": [
+      320,
+      50
+    ],
+    "canvas": [
+      640,
+      640
+    ],
+    "sourceBox": [
+      0,
+      0,
+      564,
+      742
+    ],
+    "mode": "reaction"
+  },
+  {
+    "id": "f1_r01_c02",
+    "expression": "fala_dentes_lingua",
+    "file": "f1_r01_c02_fala_dentes_lingua.png",
+    "sheet": 1,
+    "row": 1,
+    "column": 2,
+    "anchor": [
+      320,
+      50
+    ],
+    "canvas": [
+      640,
+      640
+    ],
+    "sourceBox": [
+      564,
+      0,
+      1097,
+      742
+    ],
+    "mode": "speech"
+  },
+  {
+    "id": "f1_r01_c03",
+    "expression": "neutro_desconfiado",
+    "file": "f1_r01_c03_neutro_desconfiado.png",
+    "sheet": 1,
+    "row": 1,
+    "column": 3,
+    "anchor": [
+      320,
+      50
+    ],
+    "canvas": [
+      640,
+      640
+    ],
+    "sourceBox": [
+      1097,
+      0,
+      1622,
+      742
+    ],
+    "mode": "reaction"
+  },
+  {
+    "id": "f1_r01_c04",
+    "expression": "fala_o_pequeno",
+    "file": "f1_r01_c04_fala_o_pequeno.png",
+    "sheet": 1,
+    "row": 1,
+    "column": 4,
+    "anchor": [
+      320,
+      50
+    ],
+    "canvas": [
+      640,
+      640
+    ],
+    "sourceBox": [
+      1622,
+      0,
+      2149,
+      742
+    ],
+    "mode": "speech"
+  },
+  {
+    "id": "f1_r01_c05",
+    "expression": "olhar_lateral",
+    "file": "f1_r01_c05_olhar_lateral.png",
+    "sheet": 1,
+    "row": 1,
+    "column": 5,
+    "anchor": [
+      320,
+      50
+    ],
+    "canvas": [
+      640,
+      640
+    ],
+    "sourceBox": [
+      2149,
+      0,
+      2676,
+      742
+    ],
+    "mode": "reaction"
+  },
+  {
+    "id": "f1_r01_c06",
+    "expression": "sorriso_ironico",
+    "file": "f1_r01_c06_sorriso_ironico.png",
+    "sheet": 1,
+    "row": 1,
+    "column": 6,
+    "anchor": [
+      320,
+      50
+    ],
+    "canvas": [
+      640,
+      640
+    ],
+    "sourceBox": [
+      2676,
+      0,
+      3199,
+      742
+    ],
+    "mode": "reaction"
+  },
+  {
+    "id": "f1_r01_c07",
+    "expression": "fala_e_dentes",
+    "file": "f1_r01_c07_fala_e_dentes.png",
+    "sheet": 1,
+    "row": 1,
+    "column": 7,
+    "anchor": [
+      320,
+      50
+    ],
+    "canvas": [
+      640,
+      640
+    ],
+    "sourceBox": [
+      3199,
+      0,
+      3738,
+      742
+    ],
+    "mode": "speech"
+  },
+  {
+    "id": "f1_r01_c08",
+    "expression": "fala_o_medio",
+    "file": "f1_r01_c08_fala_o_medio.png",
+    "sheet": 1,
+    "row": 1,
+    "column": 8,
+    "anchor": [
+      320,
+      50
+    ],
+    "canvas": [
+      640,
+      640
+    ],
+    "sourceBox": [
+      3738,
+      0,
+      4269,
+      742
+    ],
+    "mode": "speech"
+  },
+  {
+    "id": "f1_r01_c09",
+    "expression": "surpresa_boca_aberta",
+    "file": "f1_r01_c09_surpresa_boca_aberta.png",
+    "sheet": 1,
+    "row": 1,
+    "column": 9,
+    "anchor": [
+      320,
+      50
+    ],
+    "canvas": [
+      640,
+      640
+    ],
+    "sourceBox": [
+      4269,
+      0,
+      4928,
+      742
+    ],
+    "mode": "reaction"
+  },
+  {
+    "id": "f1_r02_c01",
+    "expression": "serio",
+    "file": "f1_r02_c01_serio.png",
+    "sheet": 1,
+    "row": 2,
+    "column": 1,
+    "anchor": [
+      320,
+      50
+    ],
+    "canvas": [
+      640,
+      640
+    ],
+    "sourceBox": [
+      0,
+      742,
+      566,
+      1462
+    ],
+    "mode": "reaction"
+  },
+  {
+    "id": "f1_r02_c02",
+    "expression": "neutro_firme",
+    "file": "f1_r02_c02_neutro_firme.png",
+    "sheet": 1,
+    "row": 2,
+    "column": 2,
+    "anchor": [
+      320,
+      50
+    ],
+    "canvas": [
+      640,
+      640
+    ],
+    "sourceBox": [
+      566,
+      742,
+      1101,
+      1462
+    ],
+    "mode": "reaction"
+  },
+  {
+    "id": "f1_r02_c03",
+    "expression": "neutro_olhar_fixo",
+    "file": "f1_r02_c03_neutro_olhar_fixo.png",
+    "sheet": 1,
+    "row": 2,
+    "column": 3,
+    "anchor": [
+      320,
+      50
+    ],
+    "canvas": [
+      640,
+      640
+    ],
+    "sourceBox": [
+      1101,
+      742,
+      1624,
+      1462
+    ],
+    "mode": "reaction"
+  },
+  {
+    "id": "f1_r02_c04",
+    "expression": "sorriso_discreto",
+    "file": "f1_r02_c04_sorriso_discreto.png",
+    "sheet": 1,
+    "row": 2,
+    "column": 4,
+    "anchor": [
+      320,
+      50
+    ],
+    "canvas": [
+      640,
+      640
+    ],
+    "sourceBox": [
+      1624,
+      742,
+      2146,
+      1462
+    ],
+    "mode": "reaction"
+  },
+  {
+    "id": "f1_r02_c05",
+    "expression": "sorriso_cumplice",
+    "file": "f1_r02_c05_sorriso_cumplice.png",
+    "sheet": 1,
+    "row": 2,
+    "column": 5,
+    "anchor": [
+      320,
+      50
+    ],
+    "canvas": [
+      640,
+      640
+    ],
+    "sourceBox": [
+      2146,
+      742,
+      2676,
+      1462
+    ],
+    "mode": "reaction"
+  },
+  {
+    "id": "f1_r02_c06",
+    "expression": "fala_a_medio",
+    "file": "f1_r02_c06_fala_a_medio.png",
+    "sheet": 1,
+    "row": 2,
+    "column": 6,
+    "anchor": [
+      320,
+      50
+    ],
+    "canvas": [
+      640,
+      640
+    ],
+    "sourceBox": [
+      2676,
+      742,
+      3200,
+      1462
+    ],
+    "mode": "speech"
+  },
+  {
+    "id": "f1_r02_c07",
+    "expression": "sobrancelha_tensa",
+    "file": "f1_r02_c07_sobrancelha_tensa.png",
+    "sheet": 1,
+    "row": 2,
+    "column": 7,
+    "anchor": [
+      320,
+      50
+    ],
+    "canvas": [
+      640,
+      640
+    ],
+    "sourceBox": [
+      3200,
+      742,
+      3734,
+      1462
+    ],
+    "mode": "reaction"
+  },
+  {
+    "id": "f1_r02_c08",
+    "expression": "fala_a_aberto",
+    "file": "f1_r02_c08_fala_a_aberto.png",
+    "sheet": 1,
+    "row": 2,
+    "column": 8,
+    "anchor": [
+      320,
+      50
+    ],
+    "canvas": [
+      640,
+      640
+    ],
+    "sourceBox": [
+      3734,
+      742,
+      4266,
+      1462
+    ],
+    "mode": "speech"
+  },
+  {
+    "id": "f1_r02_c09",
+    "expression": "fala_e_medio",
+    "file": "f1_r02_c09_fala_e_medio.png",
+    "sheet": 1,
+    "row": 2,
+    "column": 9,
+    "anchor": [
+      320,
+      50
+    ],
+    "canvas": [
+      640,
+      640
+    ],
+    "sourceBox": [
+      4266,
+      742,
+      4928,
+      1462
+    ],
+    "mode": "speech"
+  },
+  {
+    "id": "f1_r03_c01",
+    "expression": "desconfiado",
+    "file": "f1_r03_c01_desconfiado.png",
+    "sheet": 1,
+    "row": 3,
+    "column": 1,
+    "anchor": [
+      320,
+      50
+    ],
+    "canvas": [
+      640,
+      640
+    ],
+    "sourceBox": [
+      0,
+      1462,
+      569,
+      2202
+    ],
+    "mode": "reaction"
+  },
+  {
+    "id": "f1_r03_c02",
+    "expression": "fala_e_sorrindo",
+    "file": "f1_r03_c02_fala_e_sorrindo.png",
+    "sheet": 1,
+    "row": 3,
+    "column": 2,
+    "anchor": [
+      320,
+      50
+    ],
+    "canvas": [
+      640,
+      640
+    ],
+    "sourceBox": [
+      569,
+      1462,
+      1092,
+      2202
+    ],
+    "mode": "speech"
+  },
+  {
+    "id": "f1_r03_c03",
+    "expression": "grito",
+    "file": "f1_r03_c03_grito.png",
+    "sheet": 1,
+    "row": 3,
+    "column": 3,
+    "anchor": [
+      320,
+      50
+    ],
+    "canvas": [
+      640,
+      640
+    ],
+    "sourceBox": [
+      1092,
+      1462,
+      1618,
+      2202
+    ],
+    "mode": "reaction"
+  },
+  {
+    "id": "f1_r03_c04",
+    "expression": "sorriso_de_canto",
+    "file": "f1_r03_c04_sorriso_de_canto.png",
+    "sheet": 1,
+    "row": 3,
+    "column": 4,
+    "anchor": [
+      320,
+      50
+    ],
+    "canvas": [
+      640,
+      640
+    ],
+    "sourceBox": [
+      1618,
+      1462,
+      2146,
+      2202
+    ],
+    "mode": "reaction"
+  },
+  {
+    "id": "f1_r03_c05",
+    "expression": "surpresa_fala",
+    "file": "f1_r03_c05_surpresa_fala.png",
+    "sheet": 1,
+    "row": 3,
+    "column": 5,
+    "anchor": [
+      320,
+      50
+    ],
+    "canvas": [
+      640,
+      640
+    ],
+    "sourceBox": [
+      2146,
+      1462,
+      2675,
+      2202
+    ],
+    "mode": "reaction"
+  },
+  {
+    "id": "f1_r03_c06",
+    "expression": "gargalhada_olhos_fechados",
+    "file": "f1_r03_c06_gargalhada_olhos_fechados.png",
+    "sheet": 1,
+    "row": 3,
+    "column": 6,
+    "anchor": [
+      320,
+      50
+    ],
+    "canvas": [
+      640,
+      640
+    ],
+    "sourceBox": [
+      2675,
+      1462,
+      3212,
+      2202
+    ],
+    "mode": "reaction"
+  },
+  {
+    "id": "f1_r03_c07",
+    "expression": "grito_surpreso",
+    "file": "f1_r03_c07_grito_surpreso.png",
+    "sheet": 1,
+    "row": 3,
+    "column": 7,
+    "anchor": [
+      320,
+      50
+    ],
+    "canvas": [
+      640,
+      640
+    ],
+    "sourceBox": [
+      3212,
+      1462,
+      3742,
+      2202
+    ],
+    "mode": "reaction"
+  },
+  {
+    "id": "f1_r03_c08",
+    "expression": "fala_dentes",
+    "file": "f1_r03_c08_fala_dentes.png",
+    "sheet": 1,
+    "row": 3,
+    "column": 8,
+    "anchor": [
+      320,
+      50
+    ],
+    "canvas": [
+      640,
+      640
+    ],
+    "sourceBox": [
+      3742,
+      1462,
+      4269,
+      2202
+    ],
+    "mode": "speech"
+  },
+  {
+    "id": "f1_r03_c09",
+    "expression": "espanto_sorrindo",
+    "file": "f1_r03_c09_espanto_sorrindo.png",
+    "sheet": 1,
+    "row": 3,
+    "column": 9,
+    "anchor": [
+      320,
+      50
+    ],
+    "canvas": [
+      640,
+      640
+    ],
+    "sourceBox": [
+      4269,
+      1462,
+      4928,
+      2202
+    ],
+    "mode": "reaction"
+  },
+  {
+    "id": "f1_r04_c01",
+    "expression": "irritado",
+    "file": "f1_r04_c01_irritado.png",
+    "sheet": 1,
+    "row": 4,
+    "column": 1,
+    "anchor": [
+      320,
+      50
+    ],
+    "canvas": [
+      640,
+      640
+    ],
+    "sourceBox": [
+      0,
+      2202,
+      564,
+      2941
+    ],
+    "mode": "reaction"
+  },
+  {
+    "id": "f1_r04_c02",
+    "expression": "grito_raiva",
+    "file": "f1_r04_c02_grito_raiva.png",
+    "sheet": 1,
+    "row": 4,
+    "column": 2,
+    "anchor": [
+      320,
+      50
+    ],
+    "canvas": [
+      640,
+      640
+    ],
+    "sourceBox": [
+      564,
+      2202,
+      1091,
+      2941
+    ],
+    "mode": "reaction"
+  },
+  {
+    "id": "f1_r04_c03",
+    "expression": "fala_piscando",
+    "file": "f1_r04_c03_fala_piscando.png",
+    "sheet": 1,
+    "row": 4,
+    "column": 3,
+    "anchor": [
+      320,
+      50
+    ],
+    "canvas": [
+      640,
+      640
+    ],
+    "sourceBox": [
+      1091,
+      2202,
+      1629,
+      2941
+    ],
+    "mode": "speech"
+  },
+  {
+    "id": "f1_r04_c04",
+    "expression": "olhar_de_canto",
+    "file": "f1_r04_c04_olhar_de_canto.png",
+    "sheet": 1,
+    "row": 4,
+    "column": 4,
+    "anchor": [
+      320,
+      50
+    ],
+    "canvas": [
+      640,
+      640
+    ],
+    "sourceBox": [
+      1629,
+      2202,
+      2168,
+      2941
+    ],
+    "mode": "reaction"
+  },
+  {
+    "id": "f1_r04_c05",
+    "expression": "fala_o_piscando",
+    "file": "f1_r04_c05_fala_o_piscando.png",
+    "sheet": 1,
+    "row": 4,
+    "column": 5,
+    "anchor": [
+      320,
+      50
+    ],
+    "canvas": [
+      640,
+      640
+    ],
+    "sourceBox": [
+      2168,
+      2202,
+      2679,
+      2941
+    ],
+    "mode": "speech"
+  },
+  {
+    "id": "f1_r04_c06",
+    "expression": "sorriso_dentes_olhos_fechados",
+    "file": "f1_r04_c06_sorriso_dentes_olhos_fechados.png",
+    "sheet": 1,
+    "row": 4,
+    "column": 6,
+    "anchor": [
+      320,
+      50
+    ],
+    "canvas": [
+      640,
+      640
+    ],
+    "sourceBox": [
+      2679,
+      2202,
+      3209,
+      2941
+    ],
+    "mode": "reaction"
+  },
+  {
+    "id": "f1_r04_c07",
+    "expression": "risada",
+    "file": "f1_r04_c07_risada.png",
+    "sheet": 1,
+    "row": 4,
+    "column": 7,
+    "anchor": [
+      320,
+      50
+    ],
+    "canvas": [
+      640,
+      640
+    ],
+    "sourceBox": [
+      3209,
+      2202,
+      3747,
+      2941
+    ],
+    "mode": "reaction"
+  },
+  {
+    "id": "f1_r04_c08",
+    "expression": "espanto_o",
+    "file": "f1_r04_c08_espanto_o.png",
+    "sheet": 1,
+    "row": 4,
+    "column": 8,
+    "anchor": [
+      320,
+      50
+    ],
+    "canvas": [
+      640,
+      640
+    ],
+    "sourceBox": [
+      3747,
+      2202,
+      4271,
+      2941
+    ],
+    "mode": "reaction"
+  },
+  {
+    "id": "f1_r04_c09",
+    "expression": "espanto_o_piscando",
+    "file": "f1_r04_c09_espanto_o_piscando.png",
+    "sheet": 1,
+    "row": 4,
+    "column": 9,
+    "anchor": [
+      320,
+      50
+    ],
+    "canvas": [
+      640,
+      640
+    ],
+    "sourceBox": [
+      4271,
+      2202,
+      4928,
+      2941
+    ],
+    "mode": "reaction"
+  },
+  {
+    "id": "f1_r05_c01",
+    "expression": "cumplice",
+    "file": "f1_r05_c01_cumplice.png",
+    "sheet": 1,
+    "row": 5,
+    "column": 1,
+    "anchor": [
+      320,
+      50
+    ],
+    "canvas": [
+      640,
+      640
+    ],
+    "sourceBox": [
+      0,
+      2941,
+      568,
+      3712
+    ],
+    "mode": "reaction"
+  },
+  {
+    "id": "f1_r05_c02",
+    "expression": "neutro_reflexivo",
+    "file": "f1_r05_c02_neutro_reflexivo.png",
+    "sheet": 1,
+    "row": 5,
+    "column": 2,
+    "anchor": [
+      320,
+      50
+    ],
+    "canvas": [
+      640,
+      640
+    ],
+    "sourceBox": [
+      568,
+      2941,
+      1101,
+      3712
+    ],
+    "mode": "reaction"
+  },
+  {
+    "id": "f1_r05_c03",
+    "expression": "surpresa_alegre",
+    "file": "f1_r05_c03_surpresa_alegre.png",
+    "sheet": 1,
+    "row": 5,
+    "column": 3,
+    "anchor": [
+      320,
+      50
+    ],
+    "canvas": [
+      640,
+      640
+    ],
+    "sourceBox": [
+      1101,
+      2941,
+      1619,
+      3712
+    ],
+    "mode": "reaction"
+  },
+  {
+    "id": "f1_r05_c04",
+    "expression": "sorriso_satisfeito",
+    "file": "f1_r05_c04_sorriso_satisfeito.png",
+    "sheet": 1,
+    "row": 5,
+    "column": 4,
+    "anchor": [
+      320,
+      50
+    ],
+    "canvas": [
+      640,
+      640
+    ],
+    "sourceBox": [
+      1619,
+      2941,
+      2152,
+      3712
+    ],
+    "mode": "reaction"
+  },
+  {
+    "id": "f1_r05_c05",
+    "expression": "fala_o_lateral",
+    "file": "f1_r05_c05_fala_o_lateral.png",
+    "sheet": 1,
+    "row": 5,
+    "column": 5,
+    "anchor": [
+      320,
+      50
+    ],
+    "canvas": [
+      640,
+      640
+    ],
+    "sourceBox": [
+      2152,
+      2941,
+      2677,
+      3712
+    ],
+    "mode": "speech"
+  },
+  {
+    "id": "f1_r05_c06",
+    "expression": "risada_dentes",
+    "file": "f1_r05_c06_risada_dentes.png",
+    "sheet": 1,
+    "row": 5,
+    "column": 6,
+    "anchor": [
+      320,
+      50
+    ],
+    "canvas": [
+      640,
+      640
+    ],
+    "sourceBox": [
+      2677,
+      2941,
+      3206,
+      3712
+    ],
+    "mode": "reaction"
+  },
+  {
+    "id": "f1_r05_c07",
+    "expression": "gargalhada",
+    "file": "f1_r05_c07_gargalhada.png",
+    "sheet": 1,
+    "row": 5,
+    "column": 7,
+    "anchor": [
+      320,
+      50
+    ],
+    "canvas": [
+      640,
+      640
+    ],
+    "sourceBox": [
+      3206,
+      2941,
+      3748,
+      3712
+    ],
+    "mode": "reaction"
+  },
+  {
+    "id": "f1_r05_c08",
+    "expression": "irritado_fala_o",
+    "file": "f1_r05_c08_irritado_fala_o.png",
+    "sheet": 1,
+    "row": 5,
+    "column": 8,
+    "anchor": [
+      320,
+      50
+    ],
+    "canvas": [
+      640,
+      640
+    ],
+    "sourceBox": [
+      3748,
+      2941,
+      4268,
+      3712
+    ],
+    "mode": "reaction"
+  },
+  {
+    "id": "f1_r05_c09",
+    "expression": "choque_o",
+    "file": "f1_r05_c09_choque_o.png",
+    "sheet": 1,
+    "row": 5,
+    "column": 9,
+    "anchor": [
+      320,
+      50
+    ],
+    "canvas": [
+      640,
+      640
+    ],
+    "sourceBox": [
+      4268,
+      2941,
+      4928,
+      3712
+    ],
+    "mode": "reaction"
+  },
+  {
+    "id": "f2_r01_c01",
+    "expression": "neutro",
+    "file": "f2_r01_c01_neutro.png",
+    "sheet": 2,
+    "row": 1,
+    "column": 1,
+    "anchor": [
+      320,
+      50
+    ],
+    "canvas": [
+      640,
+      640
+    ],
+    "sourceBox": [
+      0,
+      0,
+      556,
+      733
+    ],
+    "mode": "reaction"
+  },
+  {
+    "id": "f2_r01_c02",
+    "expression": "piscar",
+    "file": "f2_r01_c02_piscar.png",
+    "sheet": 2,
+    "row": 1,
+    "column": 2,
+    "anchor": [
+      320,
+      50
+    ],
+    "canvas": [
+      640,
+      640
+    ],
+    "sourceBox": [
+      556,
+      0,
+      1091,
+      733
+    ],
+    "mode": "reaction"
+  },
+  {
+    "id": "f2_r01_c03",
+    "expression": "fala_u",
+    "file": "f2_r01_c03_fala_u.png",
+    "sheet": 2,
+    "row": 1,
+    "column": 3,
+    "anchor": [
+      320,
+      50
+    ],
+    "canvas": [
+      640,
+      640
+    ],
+    "sourceBox": [
+      1091,
+      0,
+      1631,
+      733
+    ],
+    "mode": "speech"
+  },
+  {
+    "id": "f2_r01_c04",
+    "expression": "serio",
+    "file": "f2_r01_c04_serio.png",
+    "sheet": 2,
+    "row": 1,
+    "column": 4,
+    "anchor": [
+      320,
+      50
+    ],
+    "canvas": [
+      640,
+      640
+    ],
+    "sourceBox": [
+      1631,
+      0,
+      2154,
+      733
+    ],
+    "mode": "reaction"
+  },
+  {
+    "id": "f2_r01_c05",
+    "expression": "sorriso",
+    "file": "f2_r01_c05_sorriso.png",
+    "sheet": 2,
+    "row": 1,
+    "column": 5,
+    "anchor": [
+      320,
+      50
+    ],
+    "canvas": [
+      640,
+      640
+    ],
+    "sourceBox": [
+      2154,
+      0,
+      2688,
+      733
+    ],
+    "mode": "reaction"
+  },
+  {
+    "id": "f2_r01_c06",
+    "expression": "irritado",
+    "file": "f2_r01_c06_irritado.png",
+    "sheet": 2,
+    "row": 1,
+    "column": 6,
+    "anchor": [
+      320,
+      50
+    ],
+    "canvas": [
+      640,
+      640
+    ],
+    "sourceBox": [
+      2688,
+      0,
+      3219,
+      733
+    ],
+    "mode": "reaction"
+  },
+  {
+    "id": "f2_r01_c07",
+    "expression": "sorriso_contido",
+    "file": "f2_r01_c07_sorriso_contido.png",
+    "sheet": 2,
+    "row": 1,
+    "column": 7,
+    "anchor": [
+      320,
+      50
+    ],
+    "canvas": [
+      640,
+      640
+    ],
+    "sourceBox": [
+      3219,
+      0,
+      3752,
+      733
+    ],
+    "mode": "reaction"
+  },
+  {
+    "id": "f2_r01_c08",
+    "expression": "fala_ch",
+    "file": "f2_r01_c08_fala_ch.png",
+    "sheet": 2,
+    "row": 1,
+    "column": 8,
+    "anchor": [
+      320,
+      50
+    ],
+    "canvas": [
+      640,
+      640
+    ],
+    "sourceBox": [
+      3752,
+      0,
+      4288,
+      733
+    ],
+    "mode": "speech"
+  },
+  {
+    "id": "f2_r01_c09",
+    "expression": "fala_e",
+    "file": "f2_r01_c09_fala_e.png",
+    "sheet": 2,
+    "row": 1,
+    "column": 9,
+    "anchor": [
+      320,
+      50
+    ],
+    "canvas": [
+      640,
+      640
+    ],
+    "sourceBox": [
+      4288,
+      0,
+      4928,
+      733
+    ],
+    "mode": "speech"
+  },
+  {
+    "id": "f2_r02_c01",
+    "expression": "neutro_firme",
+    "file": "f2_r02_c01_neutro_firme.png",
+    "sheet": 2,
+    "row": 2,
+    "column": 1,
+    "anchor": [
+      320,
+      50
+    ],
+    "canvas": [
+      640,
+      640
+    ],
+    "sourceBox": [
+      0,
+      733,
+      558,
+      1468
+    ],
+    "mode": "reaction"
+  },
+  {
+    "id": "f2_r02_c02",
+    "expression": "desconfiado",
+    "file": "f2_r02_c02_desconfiado.png",
+    "sheet": 2,
+    "row": 2,
+    "column": 2,
+    "anchor": [
+      320,
+      50
+    ],
+    "canvas": [
+      640,
+      640
+    ],
+    "sourceBox": [
+      558,
+      733,
+      1096,
+      1468
+    ],
+    "mode": "reaction"
+  },
+  {
+    "id": "f2_r02_c03",
+    "expression": "sorriso_piscando",
+    "file": "f2_r02_c03_sorriso_piscando.png",
+    "sheet": 2,
+    "row": 2,
+    "column": 3,
+    "anchor": [
+      320,
+      50
+    ],
+    "canvas": [
+      640,
+      640
+    ],
+    "sourceBox": [
+      1096,
+      733,
+      1626,
+      1468
+    ],
+    "mode": "reaction"
+  },
+  {
+    "id": "f2_r02_c04",
+    "expression": "tenso",
+    "file": "f2_r02_c04_tenso.png",
+    "sheet": 2,
+    "row": 2,
+    "column": 4,
+    "anchor": [
+      320,
+      50
+    ],
+    "canvas": [
+      640,
+      640
+    ],
+    "sourceBox": [
+      1626,
+      733,
+      2148,
+      1468
+    ],
+    "mode": "reaction"
+  },
+  {
+    "id": "f2_r02_c05",
+    "expression": "fala_o",
+    "file": "f2_r02_c05_fala_o.png",
+    "sheet": 2,
+    "row": 2,
+    "column": 5,
+    "anchor": [
+      320,
+      50
+    ],
+    "canvas": [
+      640,
+      640
+    ],
+    "sourceBox": [
+      2148,
+      733,
+      2686,
+      1468
+    ],
+    "mode": "speech"
+  },
+  {
+    "id": "f2_r02_c06",
+    "expression": "fala_a",
+    "file": "f2_r02_c06_fala_a.png",
+    "sheet": 2,
+    "row": 2,
+    "column": 6,
+    "anchor": [
+      320,
+      50
+    ],
+    "canvas": [
+      640,
+      640
+    ],
+    "sourceBox": [
+      2686,
+      733,
+      3215,
+      1468
+    ],
+    "mode": "speech"
+  },
+  {
+    "id": "f2_r02_c07",
+    "expression": "sorriso_cumplice",
+    "file": "f2_r02_c07_sorriso_cumplice.png",
+    "sheet": 2,
+    "row": 2,
+    "column": 7,
+    "anchor": [
+      320,
+      50
+    ],
+    "canvas": [
+      640,
+      640
+    ],
+    "sourceBox": [
+      3215,
+      733,
+      3753,
+      1468
+    ],
+    "mode": "reaction"
+  },
+  {
+    "id": "f2_r02_c08",
+    "expression": "sorriso_lateral",
+    "file": "f2_r02_c08_sorriso_lateral.png",
+    "sheet": 2,
+    "row": 2,
+    "column": 8,
+    "anchor": [
+      320,
+      50
+    ],
+    "canvas": [
+      640,
+      640
+    ],
+    "sourceBox": [
+      3753,
+      733,
+      4286,
+      1468
+    ],
+    "mode": "reaction"
+  },
+  {
+    "id": "f2_r02_c09",
+    "expression": "irritado_fechado",
+    "file": "f2_r02_c09_irritado_fechado.png",
+    "sheet": 2,
+    "row": 2,
+    "column": 9,
+    "anchor": [
+      320,
+      50
+    ],
+    "canvas": [
+      640,
+      640
+    ],
+    "sourceBox": [
+      4286,
+      733,
+      4928,
+      1468
+    ],
+    "mode": "reaction"
+  },
+  {
+    "id": "f2_r03_c01",
+    "expression": "fala_o_irritado",
+    "file": "f2_r03_c01_fala_o_irritado.png",
+    "sheet": 2,
+    "row": 3,
+    "column": 1,
+    "anchor": [
+      320,
+      50
+    ],
+    "canvas": [
+      640,
+      640
+    ],
+    "sourceBox": [
+      0,
+      1468,
+      558,
+      2198
+    ],
+    "mode": "speech"
+  },
+  {
+    "id": "f2_r03_c02",
+    "expression": "sorriso_ironico",
+    "file": "f2_r03_c02_sorriso_ironico.png",
+    "sheet": 2,
+    "row": 3,
+    "column": 2,
+    "anchor": [
+      320,
+      50
+    ],
+    "canvas": [
+      640,
+      640
+    ],
+    "sourceBox": [
+      558,
+      1468,
+      1092,
+      2198
+    ],
+    "mode": "reaction"
+  },
+  {
+    "id": "f2_r03_c03",
+    "expression": "fala_a_olhos_fechados",
+    "file": "f2_r03_c03_fala_a_olhos_fechados.png",
+    "sheet": 2,
+    "row": 3,
+    "column": 3,
+    "anchor": [
+      320,
+      50
+    ],
+    "canvas": [
+      640,
+      640
+    ],
+    "sourceBox": [
+      1092,
+      1468,
+      1629,
+      2198
+    ],
+    "mode": "speech"
+  },
+  {
+    "id": "f2_r03_c04",
+    "expression": "fala_a_dentes",
+    "file": "f2_r03_c04_fala_a_dentes.png",
+    "sheet": 2,
+    "row": 3,
+    "column": 4,
+    "anchor": [
+      320,
+      50
+    ],
+    "canvas": [
+      640,
+      640
+    ],
+    "sourceBox": [
+      1629,
+      1468,
+      2151,
+      2198
+    ],
+    "mode": "speech"
+  },
+  {
+    "id": "f2_r03_c05",
+    "expression": "fala_e_aberto",
+    "file": "f2_r03_c05_fala_e_aberto.png",
+    "sheet": 2,
+    "row": 3,
+    "column": 5,
+    "anchor": [
+      320,
+      50
+    ],
+    "canvas": [
+      640,
+      640
+    ],
+    "sourceBox": [
+      2151,
+      1468,
+      2685,
+      2198
+    ],
+    "mode": "speech"
+  },
+  {
+    "id": "f2_r03_c06",
+    "expression": "fala_o_estreito",
+    "file": "f2_r03_c06_fala_o_estreito.png",
+    "sheet": 2,
+    "row": 3,
+    "column": 6,
+    "anchor": [
+      320,
+      50
+    ],
+    "canvas": [
+      640,
+      640
+    ],
+    "sourceBox": [
+      2685,
+      1468,
+      3212,
+      2198
+    ],
+    "mode": "speech"
+  },
+  {
+    "id": "f2_r03_c07",
+    "expression": "sorriso_de_canto",
+    "file": "f2_r03_c07_sorriso_de_canto.png",
+    "sheet": 2,
+    "row": 3,
+    "column": 7,
+    "anchor": [
+      320,
+      50
+    ],
+    "canvas": [
+      640,
+      640
+    ],
+    "sourceBox": [
+      3212,
+      1468,
+      3751,
+      2198
+    ],
+    "mode": "reaction"
+  },
+  {
+    "id": "f2_r03_c08",
+    "expression": "espanto_a",
+    "file": "f2_r03_c08_espanto_a.png",
+    "sheet": 2,
+    "row": 3,
+    "column": 8,
+    "anchor": [
+      320,
+      50
+    ],
+    "canvas": [
+      640,
+      640
+    ],
+    "sourceBox": [
+      3751,
+      1468,
+      4291,
+      2198
+    ],
+    "mode": "reaction"
+  },
+  {
+    "id": "f2_r03_c09",
+    "expression": "risada_olhos_fechados",
+    "file": "f2_r03_c09_risada_olhos_fechados.png",
+    "sheet": 2,
+    "row": 3,
+    "column": 9,
+    "anchor": [
+      320,
+      50
+    ],
+    "canvas": [
+      640,
+      640
+    ],
+    "sourceBox": [
+      4291,
+      1468,
+      4928,
+      2198
+    ],
+    "mode": "reaction"
+  },
+  {
+    "id": "f2_r04_c01",
+    "expression": "risada_piscando",
+    "file": "f2_r04_c01_risada_piscando.png",
+    "sheet": 2,
+    "row": 4,
+    "column": 1,
+    "anchor": [
+      320,
+      50
+    ],
+    "canvas": [
+      640,
+      640
+    ],
+    "sourceBox": [
+      0,
+      2198,
+      560,
+      2931
+    ],
+    "mode": "reaction"
+  },
+  {
+    "id": "f2_r04_c02",
+    "expression": "serio_lateral",
+    "file": "f2_r04_c02_serio_lateral.png",
+    "sheet": 2,
+    "row": 4,
+    "column": 2,
+    "anchor": [
+      320,
+      50
+    ],
+    "canvas": [
+      640,
+      640
+    ],
+    "sourceBox": [
+      560,
+      2198,
+      1091,
+      2931
+    ],
+    "mode": "reaction"
+  },
+  {
+    "id": "f2_r04_c03",
+    "expression": "grito_piscando",
+    "file": "f2_r04_c03_grito_piscando.png",
+    "sheet": 2,
+    "row": 4,
+    "column": 3,
+    "anchor": [
+      320,
+      50
+    ],
+    "canvas": [
+      640,
+      640
+    ],
+    "sourceBox": [
+      1091,
+      2198,
+      1624,
+      2931
+    ],
+    "mode": "reaction"
+  },
+  {
+    "id": "f2_r04_c04",
+    "expression": "piscar_firme",
+    "file": "f2_r04_c04_piscar_firme.png",
+    "sheet": 2,
+    "row": 4,
+    "column": 4,
+    "anchor": [
+      320,
+      50
+    ],
+    "canvas": [
+      640,
+      640
+    ],
+    "sourceBox": [
+      1624,
+      2198,
+      2164,
+      2931
+    ],
+    "mode": "reaction"
+  },
+  {
+    "id": "f2_r04_c05",
+    "expression": "fala_a_forte",
+    "file": "f2_r04_c05_fala_a_forte.png",
+    "sheet": 2,
+    "row": 4,
+    "column": 5,
+    "anchor": [
+      320,
+      50
+    ],
+    "canvas": [
+      640,
+      640
+    ],
+    "sourceBox": [
+      2164,
+      2198,
+      2686,
+      2931
+    ],
+    "mode": "speech"
+  },
+  {
+    "id": "f2_r04_c06",
+    "expression": "gargalhada",
+    "file": "f2_r04_c06_gargalhada.png",
+    "sheet": 2,
+    "row": 4,
+    "column": 6,
+    "anchor": [
+      320,
+      50
+    ],
+    "canvas": [
+      640,
+      640
+    ],
+    "sourceBox": [
+      2686,
+      2198,
+      3228,
+      2931
+    ],
+    "mode": "reaction"
+  },
+  {
+    "id": "f2_r04_c07",
+    "expression": "fala_a_piscando",
+    "file": "f2_r04_c07_fala_a_piscando.png",
+    "sheet": 2,
+    "row": 4,
+    "column": 7,
+    "anchor": [
+      320,
+      50
+    ],
+    "canvas": [
+      640,
+      640
+    ],
+    "sourceBox": [
+      3228,
+      2198,
+      3755,
+      2931
+    ],
+    "mode": "speech"
+  },
+  {
+    "id": "f2_r04_c08",
+    "expression": "espanto_a_aberto",
+    "file": "f2_r04_c08_espanto_a_aberto.png",
+    "sheet": 2,
+    "row": 4,
+    "column": 8,
+    "anchor": [
+      320,
+      50
+    ],
+    "canvas": [
+      640,
+      640
+    ],
+    "sourceBox": [
+      3755,
+      2198,
+      4288,
+      2931
+    ],
+    "mode": "reaction"
+  },
+  {
+    "id": "f2_r04_c09",
+    "expression": "grito",
+    "file": "f2_r04_c09_grito.png",
+    "sheet": 2,
+    "row": 4,
+    "column": 9,
+    "anchor": [
+      320,
+      50
+    ],
+    "canvas": [
+      640,
+      640
+    ],
+    "sourceBox": [
+      4288,
+      2198,
+      4928,
+      2931
+    ],
+    "mode": "reaction"
+  },
+  {
+    "id": "f2_r05_c01",
+    "expression": "fala_u_lateral",
+    "file": "f2_r05_c01_fala_u_lateral.png",
+    "sheet": 2,
+    "row": 5,
+    "column": 1,
+    "anchor": [
+      320,
+      50
+    ],
+    "canvas": [
+      640,
+      640
+    ],
+    "sourceBox": [
+      0,
+      2931,
+      557,
+      3712
+    ],
+    "mode": "speech"
+  },
+  {
+    "id": "f2_r05_c02",
+    "expression": "fala_a_irritado",
+    "file": "f2_r05_c02_fala_a_irritado.png",
+    "sheet": 2,
+    "row": 5,
+    "column": 2,
+    "anchor": [
+      320,
+      50
+    ],
+    "canvas": [
+      640,
+      640
+    ],
+    "sourceBox": [
+      557,
+      2931,
+      1091,
+      3712
+    ],
+    "mode": "speech"
+  },
+  {
+    "id": "f2_r05_c03",
+    "expression": "grito_lateral",
+    "file": "f2_r05_c03_grito_lateral.png",
+    "sheet": 2,
+    "row": 5,
+    "column": 3,
+    "anchor": [
+      320,
+      50
+    ],
+    "canvas": [
+      640,
+      640
+    ],
+    "sourceBox": [
+      1091,
+      2931,
+      1630,
+      3712
+    ],
+    "mode": "reaction"
+  },
+  {
+    "id": "f2_r05_c04",
+    "expression": "grito_surpreso",
+    "file": "f2_r05_c04_grito_surpreso.png",
+    "sheet": 2,
+    "row": 5,
+    "column": 4,
+    "anchor": [
+      320,
+      50
+    ],
+    "canvas": [
+      640,
+      640
+    ],
+    "sourceBox": [
+      1630,
+      2931,
+      2154,
+      3712
+    ],
+    "mode": "reaction"
+  },
+  {
+    "id": "f2_r05_c05",
+    "expression": "fala_a_piscando",
+    "file": "f2_r05_c05_fala_a_piscando.png",
+    "sheet": 2,
+    "row": 5,
+    "column": 5,
+    "anchor": [
+      320,
+      50
+    ],
+    "canvas": [
+      640,
+      640
+    ],
+    "sourceBox": [
+      2154,
+      2931,
+      2688,
+      3712
+    ],
+    "mode": "speech"
+  },
+  {
+    "id": "f2_r05_c06",
+    "expression": "sorriso_dentes",
+    "file": "f2_r05_c06_sorriso_dentes.png",
+    "sheet": 2,
+    "row": 5,
+    "column": 6,
+    "anchor": [
+      320,
+      50
+    ],
+    "canvas": [
+      640,
+      640
+    ],
+    "sourceBox": [
+      2688,
+      2931,
+      3230,
+      3712
+    ],
+    "mode": "reaction"
+  },
+  {
+    "id": "f2_r05_c07",
+    "expression": "risada",
+    "file": "f2_r05_c07_risada.png",
+    "sheet": 2,
+    "row": 5,
+    "column": 7,
+    "anchor": [
+      320,
+      50
+    ],
+    "canvas": [
+      640,
+      640
+    ],
+    "sourceBox": [
+      3230,
+      2931,
+      3758,
+      3712
+    ],
+    "mode": "reaction"
+  },
+  {
+    "id": "f2_r05_c08",
+    "expression": "grito_dentes",
+    "file": "f2_r05_c08_grito_dentes.png",
+    "sheet": 2,
+    "row": 5,
+    "column": 8,
+    "anchor": [
+      320,
+      50
+    ],
+    "canvas": [
+      640,
+      640
+    ],
+    "sourceBox": [
+      3758,
+      2931,
+      4284,
+      3712
+    ],
+    "mode": "reaction"
+  },
+  {
+    "id": "f2_r05_c09",
+    "expression": "fala_a_aberto",
+    "file": "f2_r05_c09_fala_a_aberto.png",
+    "sheet": 2,
+    "row": 5,
+    "column": 9,
+    "anchor": [
+      320,
+      50
+    ],
+    "canvas": [
+      640,
+      640
+    ],
+    "sourceBox": [
+      4284,
+      2931,
+      4928,
+      3712
+    ],
+    "mode": "speech"
+  },
+  {
+    "id": "f3_r01_c01",
+    "expression": "fala_e_sorrindo",
+    "file": "f3_r01_c01_fala_e_sorrindo.png",
+    "sheet": 3,
+    "row": 1,
+    "column": 1,
+    "anchor": [
+      320,
+      50
+    ],
+    "canvas": [
+      640,
+      640
+    ],
+    "sourceBox": [
+      0,
+      0,
+      551,
+      731
+    ],
+    "mode": "speech"
+  },
+  {
+    "id": "f3_r01_c02",
+    "expression": "neutro_firme",
+    "file": "f3_r01_c02_neutro_firme.png",
+    "sheet": 3,
+    "row": 1,
+    "column": 2,
+    "anchor": [
+      320,
+      50
+    ],
+    "canvas": [
+      640,
+      640
+    ],
+    "sourceBox": [
+      551,
+      0,
+      1079,
+      731
+    ],
+    "mode": "reaction"
+  },
+  {
+    "id": "f3_r01_c03",
+    "expression": "neutro",
+    "file": "f3_r01_c03_neutro.png",
+    "sheet": 3,
+    "row": 1,
+    "column": 3,
+    "anchor": [
+      320,
+      50
+    ],
+    "canvas": [
+      640,
+      640
+    ],
+    "sourceBox": [
+      1079,
+      0,
+      1619,
+      731
+    ],
+    "mode": "reaction"
+  },
+  {
+    "id": "f3_r01_c04",
+    "expression": "sorriso_contido",
+    "file": "f3_r01_c04_sorriso_contido.png",
+    "sheet": 3,
+    "row": 1,
+    "column": 4,
+    "anchor": [
+      320,
+      50
+    ],
+    "canvas": [
+      640,
+      640
+    ],
+    "sourceBox": [
+      1619,
+      0,
+      2152,
+      731
+    ],
+    "mode": "reaction"
+  },
+  {
+    "id": "f3_r01_c05",
+    "expression": "sorriso_cumplice",
+    "file": "f3_r01_c05_sorriso_cumplice.png",
+    "sheet": 3,
+    "row": 1,
+    "column": 5,
+    "anchor": [
+      320,
+      50
+    ],
+    "canvas": [
+      640,
+      640
+    ],
+    "sourceBox": [
+      2152,
+      0,
+      2690,
+      731
+    ],
+    "mode": "reaction"
+  },
+  {
+    "id": "f3_r01_c06",
+    "expression": "fala_o_medio",
+    "file": "f3_r01_c06_fala_o_medio.png",
+    "sheet": 3,
+    "row": 1,
+    "column": 6,
+    "anchor": [
+      320,
+      50
+    ],
+    "canvas": [
+      640,
+      640
+    ],
+    "sourceBox": [
+      2690,
+      0,
+      3230,
+      731
+    ],
+    "mode": "speech"
+  },
+  {
+    "id": "f3_r01_c07",
+    "expression": "olhar_lateral",
+    "file": "f3_r01_c07_olhar_lateral.png",
+    "sheet": 3,
+    "row": 1,
+    "column": 7,
+    "anchor": [
+      320,
+      50
+    ],
+    "canvas": [
+      640,
+      640
+    ],
+    "sourceBox": [
+      3230,
+      0,
+      3768,
+      731
+    ],
+    "mode": "reaction"
+  },
+  {
+    "id": "f3_r01_c08",
+    "expression": "sorriso",
+    "file": "f3_r01_c08_sorriso.png",
+    "sheet": 3,
+    "row": 1,
+    "column": 8,
+    "anchor": [
+      320,
+      50
+    ],
+    "canvas": [
+      640,
+      640
+    ],
+    "sourceBox": [
+      3768,
+      0,
+      4305,
+      731
+    ],
+    "mode": "reaction"
+  },
+  {
+    "id": "f3_r01_c09",
+    "expression": "fala_a",
+    "file": "f3_r01_c09_fala_a.png",
+    "sheet": 3,
+    "row": 1,
+    "column": 9,
+    "anchor": [
+      320,
+      50
+    ],
+    "canvas": [
+      640,
+      640
+    ],
+    "sourceBox": [
+      4305,
+      0,
+      4928,
+      731
+    ],
+    "mode": "speech"
+  },
+  {
+    "id": "f3_r02_c01",
+    "expression": "neutro_serio",
+    "file": "f3_r02_c01_neutro_serio.png",
+    "sheet": 3,
+    "row": 2,
+    "column": 1,
+    "anchor": [
+      320,
+      50
+    ],
+    "canvas": [
+      640,
+      640
+    ],
+    "sourceBox": [
+      0,
+      731,
+      546,
+      1449
+    ],
+    "mode": "reaction"
+  },
+  {
+    "id": "f3_r02_c02",
+    "expression": "irritado",
+    "file": "f3_r02_c02_irritado.png",
+    "sheet": 3,
+    "row": 2,
+    "column": 2,
+    "anchor": [
+      320,
+      50
+    ],
+    "canvas": [
+      640,
+      640
+    ],
+    "sourceBox": [
+      546,
+      731,
+      1076,
+      1449
+    ],
+    "mode": "reaction"
+  },
+  {
+    "id": "f3_r02_c03",
+    "expression": "sorriso_piscando",
+    "file": "f3_r02_c03_sorriso_piscando.png",
+    "sheet": 3,
+    "row": 2,
+    "column": 3,
+    "anchor": [
+      320,
+      50
+    ],
+    "canvas": [
+      640,
+      640
+    ],
+    "sourceBox": [
+      1076,
+      731,
+      1618,
+      1449
+    ],
+    "mode": "reaction"
+  },
+  {
+    "id": "f3_r02_c04",
+    "expression": "sorriso_lateral",
+    "file": "f3_r02_c04_sorriso_lateral.png",
+    "sheet": 3,
+    "row": 2,
+    "column": 4,
+    "anchor": [
+      320,
+      50
+    ],
+    "canvas": [
+      640,
+      640
+    ],
+    "sourceBox": [
+      1618,
+      731,
+      2153,
+      1449
+    ],
+    "mode": "reaction"
+  },
+  {
+    "id": "f3_r02_c05",
+    "expression": "olhar_para_cima",
+    "file": "f3_r02_c05_olhar_para_cima.png",
+    "sheet": 3,
+    "row": 2,
+    "column": 5,
+    "anchor": [
+      320,
+      50
+    ],
+    "canvas": [
+      640,
+      640
+    ],
+    "sourceBox": [
+      2153,
+      731,
+      2690,
+      1449
+    ],
+    "mode": "reaction"
+  },
+  {
+    "id": "f3_r02_c06",
+    "expression": "fala_u",
+    "file": "f3_r02_c06_fala_u.png",
+    "sheet": 3,
+    "row": 2,
+    "column": 6,
+    "anchor": [
+      320,
+      50
+    ],
+    "canvas": [
+      640,
+      640
+    ],
+    "sourceBox": [
+      2690,
+      731,
+      3229,
+      1449
+    ],
+    "mode": "speech"
+  },
+  {
+    "id": "f3_r02_c07",
+    "expression": "serio_lateral",
+    "file": "f3_r02_c07_serio_lateral.png",
+    "sheet": 3,
+    "row": 2,
+    "column": 7,
+    "anchor": [
+      320,
+      50
+    ],
+    "canvas": [
+      640,
+      640
+    ],
+    "sourceBox": [
+      3229,
+      731,
+      3767,
+      1449
+    ],
+    "mode": "reaction"
+  },
+  {
+    "id": "f3_r02_c08",
+    "expression": "sorriso_dentes",
+    "file": "f3_r02_c08_sorriso_dentes.png",
+    "sheet": 3,
+    "row": 2,
+    "column": 8,
+    "anchor": [
+      320,
+      50
+    ],
+    "canvas": [
+      640,
+      640
+    ],
+    "sourceBox": [
+      3767,
+      731,
+      4310,
+      1449
+    ],
+    "mode": "reaction"
+  },
+  {
+    "id": "f3_r02_c09",
+    "expression": "sorriso_discreto",
+    "file": "f3_r02_c09_sorriso_discreto.png",
+    "sheet": 3,
+    "row": 2,
+    "column": 9,
+    "anchor": [
+      320,
+      50
+    ],
+    "canvas": [
+      640,
+      640
+    ],
+    "sourceBox": [
+      4310,
+      731,
+      4928,
+      1449
+    ],
+    "mode": "reaction"
+  },
+  {
+    "id": "f3_r03_c01",
+    "expression": "fala_a_medio",
+    "file": "f3_r03_c01_fala_a_medio.png",
+    "sheet": 3,
+    "row": 3,
+    "column": 1,
+    "anchor": [
+      320,
+      50
+    ],
+    "canvas": [
+      640,
+      640
+    ],
+    "sourceBox": [
+      0,
+      1449,
+      553,
+      2174
+    ],
+    "mode": "speech"
+  },
+  {
+    "id": "f3_r03_c02",
+    "expression": "fala_a_aberto",
+    "file": "f3_r03_c02_fala_a_aberto.png",
+    "sheet": 3,
+    "row": 3,
+    "column": 2,
+    "anchor": [
+      320,
+      50
+    ],
+    "canvas": [
+      640,
+      640
+    ],
+    "sourceBox": [
+      553,
+      1449,
+      1083,
+      2174
+    ],
+    "mode": "speech"
+  },
+  {
+    "id": "f3_r03_c03",
+    "expression": "fala_a_surpreso",
+    "file": "f3_r03_c03_fala_a_surpreso.png",
+    "sheet": 3,
+    "row": 3,
+    "column": 3,
+    "anchor": [
+      320,
+      50
+    ],
+    "canvas": [
+      640,
+      640
+    ],
+    "sourceBox": [
+      1083,
+      1449,
+      1616,
+      2174
+    ],
+    "mode": "speech"
+  },
+  {
+    "id": "f3_r03_c04",
+    "expression": "fala_a_sorrindo",
+    "file": "f3_r03_c04_fala_a_sorrindo.png",
+    "sheet": 3,
+    "row": 3,
+    "column": 4,
+    "anchor": [
+      320,
+      50
+    ],
+    "canvas": [
+      640,
+      640
+    ],
+    "sourceBox": [
+      1616,
+      1449,
+      2156,
+      2174
+    ],
+    "mode": "speech"
+  },
+  {
+    "id": "f3_r03_c05",
+    "expression": "fala_e_dentes",
+    "file": "f3_r03_c05_fala_e_dentes.png",
+    "sheet": 3,
+    "row": 3,
+    "column": 5,
+    "anchor": [
+      320,
+      50
+    ],
+    "canvas": [
+      640,
+      640
+    ],
+    "sourceBox": [
+      2156,
+      1449,
+      2690,
+      2174
+    ],
+    "mode": "speech"
+  },
+  {
+    "id": "f3_r03_c06",
+    "expression": "fala_o_pequeno",
+    "file": "f3_r03_c06_fala_o_pequeno.png",
+    "sheet": 3,
+    "row": 3,
+    "column": 6,
+    "anchor": [
+      320,
+      50
+    ],
+    "canvas": [
+      640,
+      640
+    ],
+    "sourceBox": [
+      2690,
+      1449,
+      3232,
+      2174
+    ],
+    "mode": "speech"
+  },
+  {
+    "id": "f3_r03_c07",
+    "expression": "fala_a_lateral",
+    "file": "f3_r03_c07_fala_a_lateral.png",
+    "sheet": 3,
+    "row": 3,
+    "column": 7,
+    "anchor": [
+      320,
+      50
+    ],
+    "canvas": [
+      640,
+      640
+    ],
+    "sourceBox": [
+      3232,
+      1449,
+      3763,
+      2174
+    ],
+    "mode": "speech"
+  },
+  {
+    "id": "f3_r03_c08",
+    "expression": "fala_o_irritado",
+    "file": "f3_r03_c08_fala_o_irritado.png",
+    "sheet": 3,
+    "row": 3,
+    "column": 8,
+    "anchor": [
+      320,
+      50
+    ],
+    "canvas": [
+      640,
+      640
+    ],
+    "sourceBox": [
+      3763,
+      1449,
+      4308,
+      2174
+    ],
+    "mode": "speech"
+  },
+  {
+    "id": "f3_r03_c09",
+    "expression": "risada",
+    "file": "f3_r03_c09_risada.png",
+    "sheet": 3,
+    "row": 3,
+    "column": 9,
+    "anchor": [
+      320,
+      50
+    ],
+    "canvas": [
+      640,
+      640
+    ],
+    "sourceBox": [
+      4308,
+      1449,
+      4928,
+      2174
+    ],
+    "mode": "reaction"
+  },
+  {
+    "id": "f3_r04_c01",
+    "expression": "desconfiado",
+    "file": "f3_r04_c01_desconfiado.png",
+    "sheet": 3,
+    "row": 4,
+    "column": 1,
+    "anchor": [
+      320,
+      50
+    ],
+    "canvas": [
+      640,
+      640
+    ],
+    "sourceBox": [
+      0,
+      2174,
+      549,
+      2915
+    ],
+    "mode": "reaction"
+  },
+  {
+    "id": "f3_r04_c02",
+    "expression": "fala_e_piscando",
+    "file": "f3_r04_c02_fala_e_piscando.png",
+    "sheet": 3,
+    "row": 4,
+    "column": 2,
+    "anchor": [
+      320,
+      50
+    ],
+    "canvas": [
+      640,
+      640
+    ],
+    "sourceBox": [
+      549,
+      2174,
+      1082,
+      2915
+    ],
+    "mode": "speech"
+  },
+  {
+    "id": "f3_r04_c03",
+    "expression": "olhar_para_cima",
+    "file": "f3_r04_c03_olhar_para_cima.png",
+    "sheet": 3,
+    "row": 4,
+    "column": 3,
+    "anchor": [
+      320,
+      50
+    ],
+    "canvas": [
+      640,
+      640
+    ],
+    "sourceBox": [
+      1082,
+      2174,
+      1618,
+      2915
+    ],
+    "mode": "reaction"
+  },
+  {
+    "id": "f3_r04_c04",
+    "expression": "fala_o",
+    "file": "f3_r04_c04_fala_o.png",
+    "sheet": 3,
+    "row": 4,
+    "column": 4,
+    "anchor": [
+      320,
+      50
+    ],
+    "canvas": [
+      640,
+      640
+    ],
+    "sourceBox": [
+      1618,
+      2174,
+      2158,
+      2915
+    ],
+    "mode": "speech"
+  },
+  {
+    "id": "f3_r04_c05",
+    "expression": "espanto_o",
+    "file": "f3_r04_c05_espanto_o.png",
+    "sheet": 3,
+    "row": 4,
+    "column": 5,
+    "anchor": [
+      320,
+      50
+    ],
+    "canvas": [
+      640,
+      640
+    ],
+    "sourceBox": [
+      2158,
+      2174,
+      2692,
+      2915
+    ],
+    "mode": "reaction"
+  },
+  {
+    "id": "f3_r04_c06",
+    "expression": "fala_a_piscando",
+    "file": "f3_r04_c06_fala_a_piscando.png",
+    "sheet": 3,
+    "row": 4,
+    "column": 6,
+    "anchor": [
+      320,
+      50
+    ],
+    "canvas": [
+      640,
+      640
+    ],
+    "sourceBox": [
+      2692,
+      2174,
+      3233,
+      2915
+    ],
+    "mode": "speech"
+  },
+  {
+    "id": "f3_r04_c07",
+    "expression": "gargalhada",
+    "file": "f3_r04_c07_gargalhada.png",
+    "sheet": 3,
+    "row": 4,
+    "column": 7,
+    "anchor": [
+      320,
+      50
+    ],
+    "canvas": [
+      640,
+      640
+    ],
+    "sourceBox": [
+      3233,
+      2174,
+      3780,
+      2915
+    ],
+    "mode": "reaction"
+  },
+  {
+    "id": "f3_r04_c08",
+    "expression": "fala_e_lateral",
+    "file": "f3_r04_c08_fala_e_lateral.png",
+    "sheet": 3,
+    "row": 4,
+    "column": 8,
+    "anchor": [
+      320,
+      50
+    ],
+    "canvas": [
+      640,
+      640
+    ],
+    "sourceBox": [
+      3780,
+      2174,
+      4310,
+      2915
+    ],
+    "mode": "speech"
+  },
+  {
+    "id": "f3_r04_c09",
+    "expression": "choque_o",
+    "file": "f3_r04_c09_choque_o.png",
+    "sheet": 3,
+    "row": 4,
+    "column": 9,
+    "anchor": [
+      320,
+      50
+    ],
+    "canvas": [
+      640,
+      640
+    ],
+    "sourceBox": [
+      4310,
+      2174,
+      4928,
+      2915
+    ],
+    "mode": "reaction"
+  },
+  {
+    "id": "f3_r05_c01",
+    "expression": "fala_o_forte",
+    "file": "f3_r05_c01_fala_o_forte.png",
+    "sheet": 3,
+    "row": 5,
+    "column": 1,
+    "anchor": [
+      320,
+      50
+    ],
+    "canvas": [
+      640,
+      640
+    ],
+    "sourceBox": [
+      0,
+      2915,
+      549,
+      3712
+    ],
+    "mode": "speech"
+  },
+  {
+    "id": "f3_r05_c02",
+    "expression": "grito",
+    "file": "f3_r05_c02_grito.png",
+    "sheet": 3,
+    "row": 5,
+    "column": 2,
+    "anchor": [
+      320,
+      50
+    ],
+    "canvas": [
+      640,
+      640
+    ],
+    "sourceBox": [
+      549,
+      2915,
+      1087,
+      3712
+    ],
+    "mode": "reaction"
+  },
+  {
+    "id": "f3_r05_c03",
+    "expression": "grito_piscando",
+    "file": "f3_r05_c03_grito_piscando.png",
+    "sheet": 3,
+    "row": 5,
+    "column": 3,
+    "anchor": [
+      320,
+      50
+    ],
+    "canvas": [
+      640,
+      640
+    ],
+    "sourceBox": [
+      1087,
+      2915,
+      1622,
+      3712
+    ],
+    "mode": "reaction"
+  },
+  {
+    "id": "f3_r05_c04",
+    "expression": "grito_irritado",
+    "file": "f3_r05_c04_grito_irritado.png",
+    "sheet": 3,
+    "row": 5,
+    "column": 4,
+    "anchor": [
+      320,
+      50
+    ],
+    "canvas": [
+      640,
+      640
+    ],
+    "sourceBox": [
+      1622,
+      2915,
+      2155,
+      3712
+    ],
+    "mode": "reaction"
+  },
+  {
+    "id": "f3_r05_c05",
+    "expression": "surpresa_dentes",
+    "file": "f3_r05_c05_surpresa_dentes.png",
+    "sheet": 3,
+    "row": 5,
+    "column": 5,
+    "anchor": [
+      320,
+      50
+    ],
+    "canvas": [
+      640,
+      640
+    ],
+    "sourceBox": [
+      2155,
+      2915,
+      2692,
+      3712
+    ],
+    "mode": "reaction"
+  },
+  {
+    "id": "f3_r05_c06",
+    "expression": "fala_a_forte",
+    "file": "f3_r05_c06_fala_a_forte.png",
+    "sheet": 3,
+    "row": 5,
+    "column": 6,
+    "anchor": [
+      320,
+      50
+    ],
+    "canvas": [
+      640,
+      640
+    ],
+    "sourceBox": [
+      2692,
+      2915,
+      3233,
+      3712
+    ],
+    "mode": "speech"
+  },
+  {
+    "id": "f3_r05_c07",
+    "expression": "gargalhada_olhos_fechados",
+    "file": "f3_r05_c07_gargalhada_olhos_fechados.png",
+    "sheet": 3,
+    "row": 5,
+    "column": 7,
+    "anchor": [
+      320,
+      50
+    ],
+    "canvas": [
+      640,
+      640
+    ],
+    "sourceBox": [
+      3233,
+      2915,
+      3779,
+      3712
+    ],
+    "mode": "reaction"
+  },
+  {
+    "id": "f3_r05_c08",
+    "expression": "risada_aberta",
+    "file": "f3_r05_c08_risada_aberta.png",
+    "sheet": 3,
+    "row": 5,
+    "column": 8,
+    "anchor": [
+      320,
+      50
+    ],
+    "canvas": [
+      640,
+      640
+    ],
+    "sourceBox": [
+      3779,
+      2915,
+      4317,
+      3712
+    ],
+    "mode": "reaction"
+  },
+  {
+    "id": "f3_r05_c09",
+    "expression": "surpresa_alegre",
+    "file": "f3_r05_c09_surpresa_alegre.png",
+    "sheet": 3,
+    "row": 5,
+    "column": 9,
+    "anchor": [
+      320,
+      50
+    ],
+    "canvas": [
+      640,
+      640
+    ],
+    "sourceBox": [
+      4317,
+      2915,
+      4928,
+      3712
+    ],
+    "mode": "reaction"
+  }
+]

@@ -71,3 +71,6 @@ Cards de SaaS, degradês decorativos, sombras, emojis, ícones sem função, for
 
 ## Revisão
 O gancho interrompe? O argumento avança a cada slide? As fotos são todas diferentes? Há respiro? O laranja tem motivo? Lê bem no celular? O português está correto? O último slide pede compartilhamento a alguém específico? Cada slide se sustenta sozinho?
+
+## Motion e personagem
+As diretrizes obrigatórias de animação, personagem e conversão carrossel → Reel estão em [motion.md](motion.md). A cor do personagem original é exceção autorizada à base monocromática.

@@ -1,5 +1,5 @@
 {
-  "version": "0.5.5",
+  "version": "0.6.0",
   "status": "em aprovação",
   "brand": "Lierson",
   "territory": [
@@ -91,5 +91,37 @@
       87,
       46
     ]
+  },
+  "motion": {
+    "narratorRequiredOnVoiceover": true,
+    "scope": "motion da marca Lierson com narração em off",
+    "originalVoiceOnly": true,
+    "sourceFolder": "https://drive.google.com/drive/folders/165bgirvsAEsOfqUJACFwfn6mzAAd_BvS",
+    "sheetIds": [
+      "1GX616HrIcKSglkhx03xBkSonezz2Jysd",
+      "1e-tOpQgUWfpqEznXlzh7CQ10jGNXzt6y",
+      "1KDk0JCfIihX7FgrHVRnswY_-Ki9r4Wm4"
+    ],
+    "spriteCount": 135,
+    "spriteCanvas": [
+      640,
+      640
+    ],
+    "spriteFolder": "SPRITES PNG",
+    "catalog": "motion/character-catalog.json",
+    "style": "cabeça flutuante colorida, contorno branco, recorte propositalmente tosco",
+    "engine": "HyperFrames local + FFmpeg",
+    "reelFromCarousel": true,
+    "audioMissingPolicy": "entregar roteiro; bloquear final",
+    "rmsPolicy": "apenas prévia; revisão e visemas obrigatórios para entrega",
+    "guidelines": "brandbook/motion.md"
+  },
+  "imageGeneration": {
+    "provider": "Midjourney",
+    "role": "inserts conceituais opcionais",
+    "connection": "Chrome manual; MCP autorizado pendente",
+    "noUnapprovedPaidCalls": true,
+    "guidelines": "brandbook/midjourney.md",
+    "promptBuilder": "scripts/midjourney.py"
   }
 }

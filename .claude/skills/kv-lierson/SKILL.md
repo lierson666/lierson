@@ -1,6 +1,6 @@
 ---
 name: kv-lierson
-description: Cria carrosséis, posts, Stories e capas de Reels da marca pessoal Lierson a partir de um tema ou texto bruto. Use sempre que pedirem uma peça de Lierson ou do KV Lierson.
+description: Cria carrosséis, posts, Stories, Reels animados e capas de Reels da marca pessoal Lierson a partir de um tema ou texto bruto. Use sempre que pedirem uma peça de Lierson ou do KV Lierson.
 ---
 # KV Lierson
 
@@ -60,3 +60,9 @@ Em `monument`, cada foto aceita também:
 - `cut`: polígono de corte, em porcentagem da caixa
 
 `--scale 2` exporta em 2160 px de largura.
+
+## Reels animados e narrador oficial
+Ao pedir vídeo, motion, ou converter carrossel em Reel, leia brandbook/motion.md. Todo motion com off de Lierson exige o rosto oficial falando. Gere roteiro da voz, marque as cenas e legendas e use scripts/motion.py com o áudio real, sprites e timing.json. Sem voz, não invente: entregue roteiro e marque vídeo pendente. RMS é prévia, não lip-sync fonético. Se pedir carrossel, entregue também roteiro de adaptação para Reel, salvo instrução contrária. Use HyperFrames local e FFmpeg, revise o MP4.
+
+## Inserts conceituais
+Leia brandbook/midjourney.md. Prepare prompts via scripts/midjourney.py, gere manualmente no Chrome ou via conector oficialmente autorizado, importe e anime no HyperFrames.

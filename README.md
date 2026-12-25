@@ -2,7 +2,7 @@
 
 **São Paulo. Sofisticação. Provocação.**
 
-Sistema de marca e produção editorial de Lierson Mattenhauer Jr. Versão 0.5.5.
+Sistema de marca e produção editorial de Lierson Mattenhauer Jr. Versão 0.6.0.
 
 ![Primeiro carrossel](previews/conceito.png)
 
@@ -71,3 +71,9 @@ Edite `brand.json`, rode `scripts/tokens.py`, atualize os documentos afetados, r
 
 ## Direitos
 Marca, assinatura e fotografias pertencem a Lierson Mattenhauer Jr e aos respectivos fotógrafos. As fontes têm licença SIL OFL 1.1. As fotos de arquitetura são CC BY 2.0, com créditos em `photography/licensed/credits.json`.
+
+## Motion: carrossel → Reel
+Todo motion narrado da marca usa o personagem oficial. [Guia de motion](brandbook/motion.md) · [Catálogo de expressões](motion/character-catalog.json). O gerador local cria projeto editável HyperFrames com voz e sprites. Os originais ficam no Drive.
+
+## Midjourney
+[Guia de prompts e integração](brandbook/midjourney.md). Geração no Chrome pelo operador; importação e animação locais.
