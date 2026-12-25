@@ -179,6 +179,9 @@ class Images(unittest.TestCase):
     def test_each_rule(self):
         self.assertIn("sem insert", self.why(("photo", True), (None, False), ("photo", False)))
         self.assertIn("mesma imagem", self.why(("photo", True), ("photo", False), end=16.0))
+        late = self.scenes(("photo", True), ("photo", False))
+        late[1]["elements"][0]["at"] = 3
+        self.assertIn("antes da primeira imagem", " ".join(b["why"] for b in reel.uncovered(late, 12.0)))
         self.assertIn("equilíbrio", self.why(*[("photo", False)] * 4))
         self.assertIn("b-roll em vídeo", self.why(*[("photo", i % 2 == 0) for i in range(8)], end=40.0))
 

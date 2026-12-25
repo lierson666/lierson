@@ -346,6 +346,8 @@ def uncovered(scenes, total):
         entries = sorted(when(s, e) for e in s.get("elements", []) if e["type"] in IMAGES)
         if not entries:
             out.append({"scene": s["id"], "say": s["say"], "why": "sem insert ou b-roll"})
+        elif entries[0] - s["start"] > 2.5:
+            out.append({"scene": s["id"], "why": f"{entries[0] - s['start']:.1f} s de fala antes da primeira imagem"})
         marks += [(t, s["id"]) for t in entries]
     for (a, scene), (b, _) in zip(marks, marks[1:] + [(total, "")]):
         if b - a > HOLD:

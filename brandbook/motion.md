@@ -21,7 +21,7 @@ Um argumento, duas peças. Gancho, contexto, desenvolvimento, argumento, conclus
 ## Toda fala tem imagem
 Tudo que é dito ou escrito na tela ganha um insert ou b-roll que ilustra a ideia. `scripts/reel.py` recusa o vídeo com voz quando:
 
-- uma cena não tem imagem, ou a mesma imagem segura a fala por mais de 6 segundos;
+- uma cena não tem imagem, demora mais de 2,5 segundos para mostrar a primeira, ou a mesma imagem segura a fala por mais de 6 segundos;
 - as imagens em cor e em preto e branco não se equilibram (meta: metade e metade);
 - falta vídeo de verdade: pelo menos um b-roll a cada 20 segundos completos.
 
