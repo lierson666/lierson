@@ -18,6 +18,19 @@ Três originais RGB de 4928 × 3712, cada um com 9 × 5 rostos. Total 135 posiç
 ## Carrossel + Reel
 Um argumento, duas peças. Gancho, contexto, desenvolvimento, argumento, conclusão e CTA de compartilhar. O Reel é adaptado a 1080 × 1920, não um vídeo estático de seis PNGs. Animar texto e fotografia separadamente, cortes com propósito, alternar fotos reais de origens diferentes por cena, ritmo poético/editorial, preservar assinatura, @lierson, site e crédito. Usar Rethink Sans e laranja oficial. Narração pode expandir a ideia; não precisa ler cada slide. Legendas curtas em português, sincronizadas, legíveis; sem áudio, entregar roteiro para Lierson gravar, nunca simular entrega final.
 
+## Todo vídeo com fala termina com legenda
+A legenda na tela é a última etapa da edição, depois da voz e dos cortes. Vídeo com fala e sem legenda não vai para aprovação. Vídeo só com música e som ambiente não precisa.
+
+- Transcreva a voz gravada, não o roteiro: vale o que Lierson disse. Revise o português e os nomes antes de renderizar.
+- Trechos curtos, de até 26 caracteres quando der, quebrados na pontuação. Cada um entra e sai com a fala (`captions` em `scripts/lipsync.py`).
+- Rethink Sans, alinhada à esquerda, com a base em torno de 1430 px. Nunca sobre rosto, comida, assinatura ou a coluna de botões do Instagram.
+- **Motion:** a tarja pequena de `templates/reel.css`.
+- **Imagem filmada:** sem tarja. Peso 800, 64 px, cor papel, com sombra preta suave para ler sobre fundo claro.
+- Fala de meme também ganha legenda quando a piada depende das palavras.
+
+## Texto para gravar
+Todo vídeo enviado para aprovação sem a voz leva junto a narração escrita, com o começo e o fim de cada frase. Lierson grava vendo o vídeo. No máximo 3,2 palavras por segundo, e nunca em cima de um meme falado.
+
 ## Toda fala tem imagem
 Tudo que é dito ou escrito na tela ganha um insert ou b-roll que ilustra a ideia. `scripts/reel.py` recusa o vídeo com voz quando:
 

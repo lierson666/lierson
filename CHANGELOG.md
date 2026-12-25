@@ -1,5 +1,10 @@
 # Histórico da marca
 
+## 0.7.1 — 2026-12-25
+- Todo vídeo com fala termina com legenda na tela. É a última etapa da edição e virou padrão.
+- Em imagem filmada, a legenda não leva tarja. Em motion, continua a tarja do template.
+- Todo vídeo enviado para aprovação leva junto o texto da narração, com a hora de cada frase, para Lierson gravar.
+
 ## 0.7.0 — 2026-12-25
 - Motor de Reel narrado (`scripts/reel.py`): storyboard por palavra falada, personagem com emoções e reações, legendas, inserts e b-roll em vídeo.
 - Fala em português (`scripts/lipsync.py`) com a voz real de Lierson, sem serviço pago.

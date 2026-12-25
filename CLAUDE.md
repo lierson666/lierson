@@ -29,6 +29,7 @@ Português brasileiro, adulto, autoral e direto. Sem linguagem de coach, sem emo
 ## Entrega
 - Renderize com `scripts/render.py`. Reprovado no QA não se entrega.
 - O QA automático não julga gosto: abra `preview.png` e cada PNG e revise narrativa, recorte, ritmo e português.
+- Todo vídeo com fala termina com legenda na tela. Sem ela, não está pronto. Regras em brandbook/motion.md.
 - Não declare teste ou renderização que não aconteceu. Não publique em redes sociais.
 
 ## Mudanças na marca
