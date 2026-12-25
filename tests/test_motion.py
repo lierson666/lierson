@@ -2,6 +2,7 @@
 import json
 import os
 import re
+import shutil
 import sys
 import tempfile
 import unittest
@@ -133,6 +134,15 @@ class Reel(unittest.TestCase):
         report, page = self.build(doc)
         self.assertEqual("recorte.png", report["used"]["inserts"][0]["file"])
         self.assertIn('src="assets/insert', page)
+
+    @unittest.skipUnless(shutil.which("ffmpeg", path=reel.lipsync.PATH), "sem ffmpeg")
+    def test_footage_is_never_inside_a_timed_scene(self):
+        doc = story()
+        doc["scenes"][0]["elements"].append({"type": "broll", "path": "recorte.png", "source": "teste", "box": [0, 600, 200, 200]})
+        _, page = self.build(doc)
+        self.assertRegex(page, r'<section id="um" class="scene paper" >')
+        self.assertRegex(page, r'<video id="broll\d+" class="clip el"')
+        self.assertIn('class="clip scene ink" data-start', page)
 
     def test_rules(self):
         photo = {"type": "photo", "id": "x", "box": [0, 0, 10, 10]}

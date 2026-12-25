@@ -449,7 +449,15 @@ def build(story_file, out, audio=None, sprites=None, gsap=None):
         footer = (f'<div class="foot"{" style=--base:var(--paper)" if base == "claro" else ""}><p><strong>{esc(who["name"])}</strong>{esc(who["descriptor"])}</p>'
                   f'<img src="assets/signature-{tone}.png" alt="Assinatura"></div>')
         ground = '<div class="ground" data-layout-allow-overflow></div>' if theme == "paper" else ""
-        sections.append(f'<section id="{esc(s["id"])}" class="clip scene {theme}" data-start="{s["start"]:.4f}" data-duration="{s["end"] - s["start"]:.4f}" data-track-index="1">{ground}{inner}{header}{footer}</section>')
+        timed = f'data-start="{s["start"]:.4f}" data-duration="{s["end"] - s["start"]:.4f}" data-track-index="1"'
+        if any(e["type"] == "broll" for e in s.get("elements", [])):    # vídeo não pode ficar dentro de cena com tempo próprio
+            timed = ""
+            stage.set(f"#{s['id']}", 0, autoAlpha=int(s["start"] == 0))
+            if s["start"]:
+                stage.set(f"#{s['id']}", s["start"], autoAlpha=1)
+            if s["end"] < total:
+                stage.set(f"#{s['id']}", s["end"], autoAlpha=0)
+        sections.append(f'<section id="{esc(s["id"])}" class="{"clip " if timed else ""}scene {theme}" {timed}>{ground}{inner}{header}{footer}</section>')
 
     # personagem: todas as poses empilhadas, uma visível por vez
     frames, offsets = face(timing, story)
