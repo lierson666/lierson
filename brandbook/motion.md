@@ -18,6 +18,22 @@ Três originais RGB de 4928 × 3712, cada um com 9 × 5 rostos. Total 135 posiç
 ## Carrossel + Reel
 Um argumento, duas peças. Gancho, contexto, desenvolvimento, argumento, conclusão e CTA de compartilhar. O Reel é adaptado a 1080 × 1920, não um vídeo estático de seis PNGs. Animar texto e fotografia separadamente, cortes com propósito, alternar fotos reais de origens diferentes por cena, ritmo poético/editorial, preservar assinatura, @lierson, site e crédito. Usar Rethink Sans e laranja oficial. Narração pode expandir a ideia; não precisa ler cada slide. Legendas curtas em português, sincronizadas, legíveis; sem áudio, entregar roteiro para Lierson gravar, nunca simular entrega final.
 
+### Profundidade
+O Reel que nasce de carrossel entrega o assunto inteiro, em 60 a 90 segundos. Frase bonita sem conteúdo não passa. Ele precisa ter:
+
+1. a tese e o porquê dela;
+2. a definição em palavras simples;
+3. dois exemplos reais, ou a receita com pesos;
+4. uma prova conferida na publicação original, com a fonte escrita na tela (`source`);
+5. um teste ou passo que a pessoa aplica hoje.
+
+Não achou prova confiável? Corte a afirmação. Desenho que explica um estudo é identificado como ilustração.
+
+### Cadência
+O conteúdo é o protagonista; o personagem apresenta. Fora do gancho e do fechamento, ele fica pequeno, no canto de baixo, e a tela é de molduras, pontos e diagramas. A cada 2 a 4 segundos entra uma informação nova.
+
+A boca acompanha a sílaba, não a letra: cada pose dura pelo menos um quarto de segundo, e só M, B e P fecham no meio (`calm` em `scripts/lipsync.py`).
+
 ## Todo vídeo com fala termina com legenda
 A legenda na tela é a última etapa da edição, depois da voz e dos cortes. Vídeo com fala e sem legenda não vai para aprovação. Vídeo só com música e som ambiente não precisa.
 
@@ -57,7 +73,15 @@ Na raiz: `topic`, `scenes` e, opcional, `audio` (sons e trilha). Cada cena leva 
 | `title`, `text`, `tag`, `strike`, `echo`, `number`, `diagram`, `rule`, `signature` | Texto e desenho em movimento. `number` exige `source` |
 | `photo` | Foto do acervo pelo `id`, com `box`, `focus`, `zoom`, `mode` e `color` |
 | `insert` | Recorte ou meme, com `path`, `source`, `x`, `y`, `w`, `rot`, `cut` e `color` |
+| `frame` | **Moldura do KV, o padrão para foto, meme e vídeo.** `id` ou `path` com `source`, `box`, `label`, `hot`, `enter` (`baixo`, `cima`, `lado`, `direita`), `focus`, `zoom`, `color` |
+| `points` | Lista numerada; cada item entra na palavra em que é dito |
+| `source` | Fonte do dado, sempre legível |
 | `broll` | Vídeo mudo, com `path`, `source`, `box`, `from`, `cut`, `mode`, `light` e `color` |
+
+### Molduras
+Imagem não flutua solta: entra em moldura com passe-partout papel sobre fundo escuro, ou tinta sobre fundo claro, e etiqueta em itálico na borda de cima. Laranja só na etiqueta que importa. A moldura abre como cortina em 0,6 s, a imagem assenta por dentro e continua deslizando devagar. Molduras, pontos e textos são fluidos; só o personagem anda em degraus.
+
+Alinhe à grade: margem de 56 px, 24 px entre molduras. A moldura nova que cobre a antiga usa a mesma `box`. Não corte rosto, prato inteiro nem texto da imagem.
 
 `scripts/lipsync.py` tira da voz real a hora de cada palavra. Os sons dentro da palavra são estimados pela escrita em português; por isso a sincronia sempre passa pelo olho e pelo ouvido de Lierson. `scripts/inserts.py` procura na biblioteca antes de pedir algo novo ao Midjourney.
 

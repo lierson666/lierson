@@ -28,8 +28,9 @@ STUDIO = Path.home() / "RAIZ-STUDIO/engine/node_modules"
 # O queixo para em 1410, logo acima da legenda; o texto do alto termina antes de topo + 7% do lado.
 SPOTS = {"canto": [-40, 874, 620], "direita": [330, 874, 620], "centro": [190, 805, 700], "medio": [125, 695, 830],
          "grande": [30, 511, 1045], "gigante": [-90, 360, 1220], "pequeno": [-30, 1045, 420]}
-KINDS = ("title", "text", "rule", "photo", "strike", "diagram", "tag", "echo", "insert", "broll", "number", "signature")
-IMAGES = ("photo", "insert", "broll")   # o que conta como ilustração
+VIDEO = (".mp4", ".mov", ".webm", ".gif")
+KINDS = ("title", "text", "rule", "photo", "strike", "diagram", "tag", "echo", "insert", "broll", "frame", "points", "source", "number", "signature")
+IMAGES = ("photo", "insert", "broll", "frame")   # o que conta como ilustração
 HOLD = 6.0                              # segundos que a mesma imagem sustenta a fala
 FOOTAGE = 20.0                          # um b-roll em vídeo, no mínimo, a cada tantos segundos
 
@@ -132,7 +133,7 @@ class Stage:
     """Junta o HTML e os movimentos de todas as cenas."""
 
     def __init__(self, out, base):
-        self.out, self.base, self.moves, self.assets, self.n, self.used = out, base, [], [], 0, {}
+        self.out, self.base, self.moves, self.assets, self.n, self.used, self.slots = out, base, [], [], 0, {}, {}
 
     def uid(self, kind):
         self.n += 1
@@ -145,6 +146,10 @@ class Stage:
         """Movimento em degraus de 1/12 s."""
         steps = max(1, round(dur * 12))
         self.moves.append(f"tl.fromTo({json.dumps(sel)},{json.dumps(start)},{json.dumps({**end, 'duration': round(dur, 4), 'ease': f'steps({steps})'})},{at:.4f});")
+
+    def flow(self, sel, at, dur, start, end, ease="power3.out"):
+        """Movimento contínuo: molduras, pontos e textos deslizam; só o personagem anda em degraus."""
+        self.moves.append(f"tl.fromTo({json.dumps(sel)},{json.dumps(start)},{json.dumps({**end, 'duration': round(dur, 4), 'ease': ease})},{at:.4f});")
 
     def show(self, sel, at, scene):
         if at > scene["start"] + 0.001:
@@ -302,6 +307,22 @@ class Stage:
         cut = "clip-path:polygon(" + ",".join(f"{a}% {b}%" for a, b in e["cut"]) + ")" if "cut" in e else ""
         return f'<img class="el" id="{ident}" src="{name}" alt="" style="left:{e["x"]}px;top:{e["y"]}px;width:{e["w"]}px;{cut}">'
 
+    def footage(self, e, path, ident, w, h, length):
+        """Prepara o vídeo de apoio: recorte, tom, 12 quadros por segundo no broll e quadros cheios na moldura."""
+        if not path.is_file():
+            raise StoryError(f"Vídeo não encontrado: {path}")
+        if not e.get("source"):
+            raise StoryError(f"Vídeo {path.name}: informe a origem em “source”.")
+        name = f"assets/{ident}.mp4"
+        tone = "" if e.get("color") else "hue=s=0,eq=contrast=1.12,"
+        if e.get("light", 1) != 1:
+            tone += f"colorchannelmixer=rr={e['light']}:gg={e['light']}:bb={e['light']},"
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-stream_loop", "-1", "-ss", str(e.get("from", 0)), "-i", str(path), "-t", f"{length:.4f}", "-an",
+                        "-vf", f"{tone}scale={w}:{h}:force_original_aspect_ratio=increase,crop={w}:{h},{"" if e["type"] == "frame" else "fps=12,"}fps=30,format=yuv420p",
+                        "-c:v", "libx264", "-crf", "18", "-g", "15", str(self.out / name)], check=True, env={**os.environ, "PATH": lipsync.PATH})
+        self.used.setdefault("inserts", []).append({"file": path.name, "source": e["source"], "generated": bool(e.get("generated"))})
+        return name
+
     def broll(self, s, e):
         """Vídeo de apoio: mudo, em preto e branco, a 12 quadros por segundo como o personagem."""
         path = Path(e["path"]).expanduser()
@@ -311,19 +332,57 @@ class Stage:
         if not e.get("source"):
             raise StoryError(f"B-roll {path.name}: informe a origem em “source”.")
         ident, (x, y, w, h), at = self.uid("broll"), e["box"], when(s, e)
-        length, name = round(s["end"] - at, 4), f"assets/{ident}.mp4"
-        tone = "" if e.get("color") else "hue=s=0,eq=contrast=1.12,"
-        if e.get("light", 1) != 1:
-            tone += f"colorchannelmixer=rr={e['light']}:gg={e['light']}:bb={e['light']},"
-        subprocess.run(["ffmpeg", "-v", "error", "-y", "-stream_loop", "-1", "-ss", str(e.get("from", 0)), "-i", str(path), "-t", str(length), "-an",
-                        "-vf", f"{tone}scale={w}:{h}:force_original_aspect_ratio=increase,crop={w}:{h},fps=12,fps=30,format=yuv420p",
-                        "-c:v", "libx264", "-crf", "18", "-g", "15", str(self.out / name)], check=True, env={**os.environ, "PATH": lipsync.PATH})
-        self.used.setdefault("inserts", []).append({"file": path.name, "source": e["source"], "generated": bool(e.get("generated"))})
+        name = self.footage(e, path, ident, w, h, s["end"] - at)
+        length = round(s["end"] - at, 4)
         cut = "clip-path:polygon(" + ",".join(f"{a}% {b}%" for a, b in e["cut"]) + ")" if "cut" in e else ""
         if e.get("mode") == "fade":
             cut += ";mask-image:linear-gradient(to bottom,transparent,#000 24%,#000 78%,transparent)"
         return (f'<video id="{ident}" class="clip el" src="{name}" muted playsinline data-start="{at:.4f}" data-duration="{length:.4f}" data-track-index="0" '
                 f'style="left:{x}px;top:{y}px;width:{w}px;height:{h}px;object-fit:cover;{cut}"></video>')
+
+    def frame(self, s, e):
+        """Moldura do KV: imagem ou vídeo em passe-partout, com etiqueta. Abre como cortina e a imagem assenta dentro."""
+        ident, (x, y, w, h), at = self.uid("frame"), e["box"], when(s, e)
+        fx, fy = e.get("focus", [50, 50])
+        source = Path(e["path"]).expanduser() if e.get("path") else None
+        if source and source.suffix.lower() in VIDEO:
+            length, name = round(s["end"] - at, 4), self.footage(e, source, ident, w, h, s["end"] - at)
+            media = f'<video id="{ident}m" class="clip" src="{name}" muted playsinline data-start="{at:.4f}" data-duration="{length:.4f}" data-track-index="0"></video>'
+        else:
+            if source and not e.get("source"):
+                raise StoryError(f"Moldura {source.name}: informe a origem em “source”.")
+            name = self.picture({**e, "id": e.get("id") or f"arquivo:{source.name if source else ''}"})
+            media = f'<img id="{ident}m" src="{name}" alt="" style="object-fit:{e.get("fit", "cover")};object-position:{fx}% {fy}%">'
+        closed = {"baixo": "inset(100% 0 0 0)", "cima": "inset(0 0 100% 0)", "lado": "inset(0 100% 0 0)", "direita": "inset(0 0 0 100%)"}[e.get("enter", "baixo")]
+        self.flow(f"#{ident} .mat", at, 0.6, {"clipPath": closed}, {"clipPath": "inset(0% 0% 0% 0%)"})
+        zoom = e.get("zoom", [1.22, 1.06])
+        self.flow(f"#{ident} .win", at, 0.95, {"scale": zoom[0]}, {"scale": zoom[1]}, "power2.out")
+        drift = max(0.1, s["end"] - at)
+        self.flow(f"#{ident} .drift", at, drift, {"x": 0, "scale": 1}, {"x": e.get("pan", 18 if self.n % 2 else -18), "scale": 1.07}, "sine.inOut")
+        slot = (s["id"], x, y)
+        if self.slots.get(slot):      # a moldura nova cobre a antiga: a etiqueta de baixo sai junto
+            self.flow(f"#{self.slots[slot]} .tab", at, 0.2, {"opacity": 1}, {"opacity": 0})
+        self.slots[slot] = ident if e.get("label") else None
+        tab = ""
+        if e.get("label"):
+            self.flow(f"#{ident} .tab", at + 0.28, 0.42, {"clipPath": "inset(0 100% 0 0)"}, {"clipPath": "inset(0 0% 0 0)"})
+            tab = f'<div class="tab{" hot" if e.get("hot") else ""}">{esc(e["label"])}</div>'
+        return (f'<div class="el frame" id="{ident}" style="left:{x}px;top:{y}px;width:{w}px;height:{h}px"><div class="mat"><div class="glass">'
+                f'<div class="win"><div class="drift">{media}</div></div></div></div>{tab}</div>')
+
+    def points(self, s, e):
+        """Lista numerada: cada ponto desliza para o lugar na palavra em que é dito."""
+        ident, rows = self.uid("points"), []
+        for k, item in enumerate(e["items"], 1):
+            row = self.uid("point")
+            self.flow(f"#{row}", when(s, item), 0.5, {"x": -46, "opacity": 0}, {"x": 0, "opacity": 1})
+            rows.append(f'<li id="{row}"><b>{esc(item.get("mark", k))}</b><span>{esc(item["text"])}</span></li>')
+        return f'<ol class="el points" id="{ident}" style="left:{e.get("x", 56)}px;top:{e["y"]}px;width:{e.get("w", 968)}px;--size:{e.get("size", 50)}px;--gap:{e.get("gap", 26)}px">{"".join(rows)}</ol>'
+
+    def source(self, s, e):
+        ident = self.uid("source")
+        self.flow(f"#{ident}", when(s, e), 0.4, {"opacity": 0}, {"opacity": 1})
+        return f'<p class="el source" id="{ident}" style="left:{e.get("x", 56)}px;top:{e["y"]}px;width:{e.get("w", 900)}px">{esc(e["text"])}</p>'
 
     def number(self, s, e):
         if not e.get("source"):
@@ -337,6 +396,10 @@ class Stage:
         ident, tone = self.uid("sig"), "white" if s.get("theme", "ink") == "ink" else "black"
         self.wipe(f"#{ident}", when(s, e), 0.75)
         return f'<img class="el" id="{ident}" src="assets/signature-{tone}.png" alt="Assinatura de Lierson" style="left:{e.get("x", 56)}px;top:{e["y"]}px;width:{e.get("w", 620)}px">'
+
+
+def is_footage(e):
+    return e["type"] == "broll" or e["type"] == "frame" and Path(e.get("path") or "").suffix.lower() in VIDEO
 
 
 def uncovered(scenes, total):
@@ -356,7 +419,7 @@ def uncovered(scenes, total):
     color = sum(bool(e.get("color")) for e in used)
     if used and abs(2 * color - len(used)) > max(1, 0.2 * len(used)):
         out.append({"scene": "vídeo todo", "why": f"{color} imagens em cor e {len(used) - color} em preto e branco, falta equilíbrio"})
-    footage = sum(e["type"] == "broll" for e in used)
+    footage = sum(is_footage(e) for e in used)
     if footage < int(total // FOOTAGE):
         out.append({"scene": "vídeo todo", "why": f"{footage} b-roll em vídeo, precisa de {int(total // FOOTAGE)}"})
     return out
@@ -452,7 +515,7 @@ def build(story_file, out, audio=None, sprites=None, gsap=None):
                   f'<img src="assets/signature-{tone}.png" alt="Assinatura"></div>')
         ground = '<div class="ground" data-layout-allow-overflow></div>' if theme == "paper" else ""
         timed = f'data-start="{s["start"]:.4f}" data-duration="{s["end"] - s["start"]:.4f}" data-track-index="1"'
-        if any(e["type"] == "broll" for e in s.get("elements", [])):    # vídeo não pode ficar dentro de cena com tempo próprio
+        if any(is_footage(e) for e in s.get("elements", [])):    # vídeo não pode ficar dentro de cena com tempo próprio
             timed = ""
             stage.set(f"#{s['id']}", 0, autoAlpha=int(s["start"] == 0))
             if s["start"]:

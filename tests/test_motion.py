@@ -144,6 +144,19 @@ class Reel(unittest.TestCase):
         self.assertRegex(page, r'<video id="broll\d+" class="clip el"')
         self.assertIn('class="clip scene ink" data-start', page)
 
+    def test_frame_and_points_flow(self):
+        doc = story()
+        doc["scenes"][0]["elements"] += [{"type": "frame", "path": "recorte.png", "source": "teste", "box": [56, 600, 400, 300], "label": "um"},
+                                         {"type": "frame", "path": "recorte.png", "source": "teste", "box": [56, 600, 400, 300], "label": "dois", "on": "decoração"},
+                                         {"type": "points", "y": 900, "items": [{"text": "Ideia", "on": "conceito"}]}]
+        _, page = self.build(doc)
+        self.assertEqual(2, page.count('class="mat"'))
+        self.assertIn("power3.out", page)
+        self.assertRegex(page, r'#frame\d+ \.tab",\{"opacity": 1\}')
+        doc["scenes"][0]["elements"][-3].pop("source")
+        with self.assertRaisesRegex(reel.StoryError, "origem"):
+            self.build(doc)
+
     def test_rules(self):
         photo = {"type": "photo", "id": "x", "box": [0, 0, 10, 10]}
         cases = {
@@ -184,6 +197,19 @@ class Images(unittest.TestCase):
         self.assertIn("antes da primeira imagem", " ".join(b["why"] for b in reel.uncovered(late, 12.0)))
         self.assertIn("equilíbrio", self.why(*[("photo", False)] * 4))
         self.assertIn("b-roll em vídeo", self.why(*[("photo", i % 2 == 0) for i in range(8)], end=40.0))
+
+
+class Calm(unittest.TestCase):
+    def test_mouth_holds_and_still_closes(self):
+        ticks = ["A", "C", "E", "I", "O", "MBP", "A", "MBP", "A", "E", "E", "E", "REST", "REST"]
+        out = lipsync.calm(ticks)
+        self.assertLess(sum(a != b for a, b in zip(out, out[1:])), sum(a != b for a, b in zip(ticks, ticks[1:])))
+        self.assertEqual("MBP", out[5])
+        self.assertEqual(["REST", "REST"], out[-2:])
+
+    def test_mouth_never_chatters(self):
+        doc = lipsync.analyse(script="Conceito é uma verdade central que organiza nome, cardápio, linguagem, atendimento, ambiente e preço.")
+        self.assertLess(len(doc["visemes"]) / doc["duration"], 5.5)
 
 
 class Library(unittest.TestCase):

@@ -1,5 +1,11 @@
 # Histórico da marca
 
+## 0.8.0 — 2026-12-25
+- Molduras do KV (`frame`) para foto, meme e vídeo: passe-partout, etiqueta e entrada fluida.
+- Pontos numerados (`points`) e fonte na tela (`source`).
+- Reel que nasce de carrossel fica completo: tese, definição, exemplos reais, prova conferida e teste prático.
+- Boca mais calma e personagem menor durante o conteúdo.
+
 ## 0.7.1 — 2026-12-25
 - Todo vídeo com fala termina com legenda na tela. É a última etapa da edição e virou padrão.
 - Em imagem filmada, a legenda não leva tarja. Em motion, continua a tarja do template.

@@ -181,9 +181,9 @@ def estimate(script):
     t, out = 0.25, []
     for k, token in enumerate([x for x in script.split() if plain(x)]):
         syllables = max(1, sum(s in ("A", "AS", "E", "EH", "I", "O", "OH", "U") for s, _ in visemes(token)))
-        length = 0.09 + 0.135 * syllables
+        length = 0.08 + 0.118 * syllables
         out.append({"word": token, "start": round(t, 3), "end": round(t + length, 3), "ref": k})
-        t += length + (0.5 if token[-1] in ".?!" else 0.22 if token[-1] in ",:;" else 0.015)
+        t += length + (0.42 if token[-1] in ".?!" else 0.2 if token[-1] in ",:;" else 0.015)
     return out, t + 0.6
 
 
@@ -232,7 +232,28 @@ def timeline(words, duration, smooth=None, voice=None):
     for at in closures:
         i = min(len(ticks) - 1, int(at * FPS))
         ticks[i] = "MBP"
-    return ticks
+    return calm(ticks)
+
+
+def calm(ticks):
+    """Boca de recorte, não de metralhadora: vale a vogal da sílaba, cada pose dura ao menos 1/4 s e só o M/B/P corta."""
+    out = list(ticks)
+    for i in range(len(out) - 1, -1, -1):           # consoante de passagem assume a boca da vogal seguinte
+        if out[i] in ("C", "L") and i + 1 < len(out) and out[i + 1] not in ("REST", "MBP"):
+            out[i] = out[i + 1]
+    held = 0
+    for i in range(1, len(out)):
+        held = held + 1 if out[i - 1] == (out[i - 2] if i > 1 else out[i - 1]) else 1
+        if out[i] != out[i - 1] and held < 3 and "REST" not in (out[i], out[i - 1]) and "MBP" not in (out[i], out[i - 1]):
+            out[i] = out[i - 1]
+    last = -9
+    for i, v in enumerate(out):                     # dois fechamentos colados viram um
+        if v == "MBP":
+            if i - last < 4 and i:
+                out[i] = out[i - 1]
+            else:
+                last = i
+    return out
 
 
 def captions(words, limit=26):
