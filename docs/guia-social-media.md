@@ -40,3 +40,6 @@ O personagem oficial fala sempre que existe voz em off. O roteiro e o áudio seg
 
 ## Inserts conceituais
 Peça /kv-lierson Prepare os prompts Midjourney para os inserts deste Reel. Gere no Chrome e entregue os arquivos baixados ao Claude. Veja [o guia](../brandbook/midjourney.md).
+
+## Produção e testes em escala
+Use /kv-lierson Organize meu próximo lote de gravações. Consulte o [guia de produção](../brandbook/content-production.md) e a planilha oficial referenciada em brand.json.

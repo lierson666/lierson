@@ -1,5 +1,5 @@
 {
-  "version": "0.6.0",
+  "version": "0.6.1",
   "status": "em aprovação",
   "brand": "Lierson",
   "territory": [
@@ -123,5 +123,35 @@
     "noUnapprovedPaidCalls": true,
     "guidelines": "brandbook/midjourney.md",
     "promptBuilder": "scripts/midjourney.py"
+  },
+  "contentProduction": {
+    "calendar": {
+      "url": "https://docs.google.com/spreadsheets/d/1oES_GEuISScm0G3O9zc3i6PAk2goDGdj/edit",
+      "driveFileId": "1oES_GEuISScm0G3O9zc3i6PAk2goDGdj",
+      "filename": "calendario-conteudo-lierson-2027-motion.xlsx",
+      "format": "xlsx",
+      "folderId": "1D7GOPm6J52abDcslMAAcDoX9cye9st9e",
+      "year": 2027,
+      "tabs": {
+        "calendar": "Calendario 2027",
+        "instructions": "Como usar",
+        "sources": "Fontes",
+        "recordingQueue": "Fila gravação",
+        "januaryScripts": "Roteiros janeiro",
+        "trialReels": "Testes Reels",
+        "productionDashboard": "Máquina de conteúdo"
+      },
+      "initialPlan": {
+        "topics": 365,
+        "originalReels": 182,
+        "newMotions": 183,
+        "trialSlots": 730,
+        "fullyScriptedMonth": "2027-01",
+        "fullyScriptedTopics": 31
+      },
+      "policy": "Fonte operacional única. Consultar arquivo atualizado antes de planejar. Não sobrescrever status, fontes ou resultados reais. O arquivo anterior é histórico."
+    },
+    "workflow": "uma tese -> carrossel e/ou Reel -> roteiro -> gravação original -> motion -> teste -> avaliação -> promoção aprovada",
+    "guide": "brandbook/content-production.md"
   }
 }

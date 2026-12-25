@@ -39,3 +39,6 @@ Todo vídeo de motion da marca Lierson com narração em off tem o personagem of
 
 ## Inserts gerados
 Para inserts opcionais, siga brandbook/midjourney.md. Priorize acervo real/licenciado; não gerar assinatura ou personagem. Use scripts/midjourney.py para preparar prompts, geração no Chrome pelo operador, importação local. Não burlar controles nem gastar sem aprovação.
+
+## Calendário e produção de audiência
+Antes de planejar, ler contentProduction em brand.json e brandbook/content-production.md. Consultar o calendário oficial de 2027 no Drive e usar seus IDs e status. Não duplicar fila; registrar gravações, produção e métricas reais. Promoção de Reels de teste exige aprovação.

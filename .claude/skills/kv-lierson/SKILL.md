@@ -66,3 +66,6 @@ Ao pedir vídeo, motion, ou converter carrossel em Reel, leia brandbook/motion.m
 
 ## Inserts conceituais
 Leia brandbook/midjourney.md. Prepare prompts via scripts/midjourney.py, gere manualmente no Chrome ou via conector oficialmente autorizado, importe e anime no HyperFrames.
+
+## Máquina de conteúdo 2027
+Para lotes de gravação, roteiros, carrosséis, motions e testes, ler brandbook/content-production.md e consultar contentProduction.calendar em brand.json. Trabalhar na fila oficial do Drive, preservar fontes e status, usar a narração original e registrar resultados reais; nenhum post automático.
