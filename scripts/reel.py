@@ -344,7 +344,8 @@ class Stage:
                 f'style="left:{x}px;top:{y}px;width:{w}px;height:{h}px;object-fit:cover;{cut}"></video>')
 
     def frame(self, s, e):
-        """Moldura do KV: imagem ou vídeo em passe-partout, com etiqueta. Abre como cortina e a imagem assenta dentro."""
+        """Moldura do KV: imagem ou vídeo em passe-partout, com etiqueta. Em "full" vira cartaz: ponta a ponta, com letra grande."""
+        full = bool(e.get("full"))
         ident, (x, y, w, h), at = self.uid("frame"), e["box"], when(s, e)
         fx, fy = e.get("focus", [50, 50])
         source = Path(e["path"]).expanduser() if e.get("path") else None
@@ -357,7 +358,7 @@ class Stage:
             name = self.picture({**e, "id": e.get("id") or f"arquivo:{source.name if source else ''}"})
             media = f'<img id="{ident}m" src="{name}" alt="" style="object-fit:{e.get("fit", "cover")};object-position:{fx}% {fy}%">'
         closed = {"baixo": "inset(100% 0 0 0)", "cima": "inset(0 0 100% 0)", "lado": "inset(0 100% 0 0)", "direita": "inset(0 0 0 100%)"}[e.get("enter", "baixo")]
-        self.flow(f"#{ident} .mat", at, 0.6, {"clipPath": closed}, {"clipPath": "inset(0% 0% 0% 0%)"})
+        self.flow(f"#{ident} .mat", at, 0.4 if full else 0.6, {"clipPath": closed}, {"clipPath": "inset(0% 0% 0% 0%)"})
         zoom = e.get("zoom", [1.22, 1.06])
         self.flow(f"#{ident} .win", at, 0.95, {"scale": zoom[0]}, {"scale": zoom[1]}, "power2.out")
         drift = max(0.1, s["end"] - at)
@@ -368,9 +369,10 @@ class Stage:
         self.slots[slot] = ident if e.get("label") else None
         tab = ""
         if e.get("label"):
-            self.flow(f"#{ident} .tab", at + 0.28, 0.42, {"clipPath": "inset(0 100% 0 0)"}, {"clipPath": "inset(0 0% 0 0)"})
-            tab = f'<div class="tab{" hot" if e.get("hot") else ""}">{esc(e["label"])}</div>'
-        return (f'<div class="el frame" id="{ident}" style="left:{x}px;top:{y}px;width:{w}px;height:{h}px"><div class="mat"><div class="glass">'
+            self.flow(f"#{ident} .tab", at + (0.12 if full else 0.28), 0.3 if full else 0.42, {"clipPath": "inset(0 100% 0 0)"}, {"clipPath": "inset(0 0% 0 0)"})
+            text = "".join(f"<span>{esc(line)}</span>" for line in e["label"].split("\n")) if full else esc(e["label"])
+            tab = f'<div class="tab{" hot" if e.get("hot") else ""}"{f" style=--size:{e['size']}px" if e.get("size") else ""}>{text}</div>'
+        return (f'<div class="el frame{" full" if full else ""}" id="{ident}" style="left:{x}px;top:{y}px;width:{w}px;height:{h}px"><div class="mat"><div class="glass">'
                 f'<div class="win"><div class="drift">{media}</div></div></div></div>{tab}</div>')
 
     def points(self, s, e):
@@ -399,7 +401,7 @@ class Stage:
     def source(self, s, e):
         ident = self.uid("source")
         self.flow(f"#{ident}", when(s, e), 0.4, {"opacity": 0}, {"opacity": 1})
-        return f'<p class="el source" id="{ident}" style="left:{e.get("x", 56)}px;top:{e["y"]}px;width:{e.get("w", 900)}px">{esc(e["text"])}</p>'
+        return f'<p class="el source{" tarja" if e.get("bar") else ""}" id="{ident}" style="left:{e.get("x", 56)}px;top:{e["y"]}px;width:{e.get("w", 900)}px">{esc(e["text"])}</p>'
 
     def number(self, s, e):
         if not e.get("source"):

@@ -1,5 +1,9 @@
 # Histórico da marca
 
+## 0.8.8 — 2026-12-25
+- Cartaz (`full` em `frame`): foto de ponta a ponta com letra grande por cima. Vira o padrão; a moldura pequena fica para comparar imagens.
+- `bar` em `source`: fonte de estudo legível sobre foto.
+
 ## 0.8.7 — 2026-12-25
 - Ritmo em camadas: voz, som, imagem e texto ao mesmo tempo, sem buraco entre as frases. Substitui a regra da vírgula sonora só no silêncio.
 - A ficha de receita não abre mais pausa na narração e pode ficar 1,4 segundo na tela.

@@ -133,6 +133,8 @@ Na raiz: `topic`, `scenes` e, opcional, `audio` (sons e trilha). Cada cena leva 
 ### Molduras
 Imagem não flutua solta: entra em moldura com passe-partout papel sobre fundo escuro, ou tinta sobre fundo claro, e etiqueta em itálico na borda de cima. Laranja só na etiqueta que importa. A moldura abre como cortina em 0,6 s, a imagem assenta por dentro e continua deslizando devagar. Molduras, pontos e textos são fluidos; só o personagem anda em degraus.
 
+**Cartaz é o padrão da foto grande.** Com `full: true` e `box: [0, 330, 1080, 1180]`, a imagem vai de ponta a ponta, do cabeçalho ao rodapé, e a etiqueta vira letra grande por cima (`\n` quebra a linha, `size` muda o corpo). Cada palavra forte troca a foto inteira. A moldura pequena serve só para comparar imagens lado a lado. A letra e o personagem não cobrem rosto nem o texto do meme; se cobrirem, desça o título com `x: 370, y: 1190` ou mova o personagem com `moves`. Fonte de estudo sobre foto leva `bar: true`.
+
 Alinhe à grade: margem de 56 px, 24 px entre molduras. A moldura nova que cobre a antiga usa a mesma `box`. Não corte rosto, prato inteiro nem texto da imagem.
 
 `scripts/lipsync.py` tira da voz real a hora de cada palavra. Os sons dentro da palavra são estimados pela escrita em português; por isso a sincronia sempre passa pelo olho e pelo ouvido de Lierson. `scripts/inserts.py` procura na biblioteca antes de pedir algo novo ao Midjourney.

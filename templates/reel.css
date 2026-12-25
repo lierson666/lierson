@@ -73,3 +73,9 @@ p.body{font-weight:500;font-size:var(--size,42px);line-height:1.18;letter-spacin
 .points li{display:flex;align-items:flex-start;gap:26px;font-weight:700;font-size:var(--size);line-height:1.08;letter-spacing:-.018em;padding-top:calc(var(--gap)*.7);border-top:3px solid currentColor}
 .points b{flex:none;min-width:1.45em;font-weight:800;font-style:italic;text-align:center;background:var(--fg);color:var(--ink);padding:.04em .28em .1em}
 .paper .points b,.warm .points b{color:var(--paper)}
+/* cartaz: a foto vai de ponta a ponta e a etiqueta vira letra grande por cima */
+.frame.full .mat{padding:0}
+.frame.full .tab,.paper .frame.full .tab,.warm .frame.full .tab{top:40px;background:none;font-size:var(--size,112px);line-height:1;letter-spacing:-.03em;text-transform:uppercase;padding:0}
+.frame.full .tab span{display:table;background:var(--ink);color:var(--paper);padding:.06em .22em .12em .5em}
+.frame.full .tab.hot span{background:var(--accent);color:var(--ink)}
+.source.tarja{background:var(--ink);color:var(--paper);padding:.5em .7em}
