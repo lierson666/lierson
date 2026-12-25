@@ -1,0 +1,352 @@
+{
+ "visemes": {
+  "REST": "f1_r01_c01",
+  "MBP": "f1_r02_c03",
+  "A": "f1_r02_c08",
+  "AH": "f3_r05_c06",
+  "E": "f1_r01_c07",
+  "EH": "f2_r03_c05",
+  "I": "f3_r01_c01",
+  "O": "f2_r02_c05",
+  "OH": "f3_r04_c04",
+  "U": "f2_r05_c01",
+  "AS": "f1_r05_c05",
+  "FV": "f1_r02_c09",
+  "L": "f1_r01_c02",
+  "SZ": "f1_r03_c08",
+  "CHJ": "f3_r03_c06",
+  "C": "f3_r05_c01"
+ },
+ "emotions": {
+  "neutro": {},
+  "serio": {
+   "REST": "f2_r01_c04",
+   "MBP": "f2_r02_c01"
+  },
+  "reflexivo": {
+   "REST": "f1_r05_c02",
+   "MBP": "f3_r02_c05"
+  },
+  "ironico": {
+   "REST": "f1_r01_c06",
+   "MBP": "f1_r02_c05",
+   "I": "f1_r05_c04",
+   "SZ": "f3_r03_c05"
+  },
+  "desconfiado": {
+   "REST": "f1_r04_c04",
+   "MBP": "f1_r03_c01",
+   "O": "f1_r04_c05",
+   "A": "f3_r03_c07"
+  },
+  "provocativo": {
+   "REST": "f3_r01_c05",
+   "MBP": "f1_r05_c01",
+   "A": "f3_r03_c02",
+   "E": "f1_r03_c02",
+   "I": "f1_r05_c04"
+  },
+  "irritado": {
+   "REST": "f2_r01_c06",
+   "MBP": "f2_r02_c09",
+   "A": "f2_r05_c02",
+   "AH": "f3_r05_c04",
+   "E": "f2_r05_c08",
+   "O": "f1_r05_c08",
+   "OH": "f1_r05_c08",
+   "U": "f2_r03_c01"
+  },
+  "feliz": {
+   "REST": "f1_r02_c04",
+   "MBP": "f2_r01_c05",
+   "A": "f3_r03_c04",
+   "AH": "f1_r05_c06",
+   "I": "f3_r02_c08",
+   "SZ": "f3_r03_c05"
+  },
+  "surpreso": {
+   "REST": "f3_r05_c05",
+   "MBP": "f3_r05_c05",
+   "A": "f1_r03_c05",
+   "AH": "f1_r01_c09",
+   "E": "f1_r03_c09",
+   "EH": "f1_r03_c09",
+   "I": "f1_r03_c09",
+   "O": "f3_r04_c09",
+   "OH": "f3_r04_c05",
+   "U": "f1_r04_c08",
+   "C": "f1_r03_c05",
+   "AS": "f1_r03_c05",
+   "L": "f1_r03_c05",
+   "FV": "f3_r05_c05",
+   "CHJ": "f3_r05_c05",
+   "SZ": "f1_r03_c09"
+  }
+ },
+ "reactions": {
+  "gargalhada": "f1_r05_c07",
+  "risada": "f1_r04_c07",
+  "sorriso": "f1_r05_c04",
+  "piscadela": "f2_r04_c04",
+  "piscar": "f2_r01_c02",
+  "espanto": "f3_r04_c05",
+  "choque": "f1_r05_c09",
+  "indignado": "f3_r05_c04",
+  "olhar_cima": "f3_r04_c03",
+  "olhar_canto": "f1_r04_c04",
+  "confuso": "f3_r04_c08",
+  "surpresa_alegre": "f3_r05_c09"
+ },
+ "limits": [
+  "F e V: não há dentes sobre o lábio inferior; usa a fresta com dentes de cima.",
+  "S e Z: usa dentes à mostra, sem distinguir os dois sons.",
+  "CH e J: usa a abertura pequena arredondada.",
+  "Surpreso: não existe boca fechada com olho arregalado; a mais contida é uma abertura média."
+ ],
+ "readings": {
+  "f3_r05_c01": "abertura pequena com dentes, não O",
+  "f3_r05_c05": "abertura média sem dentes",
+  "f1_r05_c05": "A médio com língua, não O",
+  "f3_r04_c08": "língua para fora, expressão confusa",
+  "f2_r02_c03": "sorriso contido, olhos abertos",
+  "f3_r02_c05": "neutro, olhar para a frente"
+ },
+ "offsets": {
+  "f1_r01_c01": [
+   0,
+   0
+  ],
+  "f1_r01_c02": [
+   -2,
+   0
+  ],
+  "f1_r01_c06": [
+   -1,
+   0
+  ],
+  "f1_r01_c07": [
+   4,
+   8
+  ],
+  "f1_r01_c09": [
+   1,
+   8
+  ],
+  "f1_r02_c03": [
+   -1,
+   -2
+  ],
+  "f1_r02_c04": [
+   -1,
+   -3
+  ],
+  "f1_r02_c05": [
+   0,
+   -1
+  ],
+  "f1_r02_c08": [
+   -2,
+   6
+  ],
+  "f1_r02_c09": [
+   -3,
+   4
+  ],
+  "f1_r03_c01": [
+   2,
+   -3
+  ],
+  "f1_r03_c02": [
+   -2,
+   -2
+  ],
+  "f1_r03_c05": [
+   0,
+   0
+  ],
+  "f1_r03_c08": [
+   2,
+   5
+  ],
+  "f1_r03_c09": [
+   4,
+   9
+  ],
+  "f1_r04_c04": [
+   4,
+   -2
+  ],
+  "f1_r04_c05": [
+   0,
+   -2
+  ],
+  "f1_r04_c07": [
+   6,
+   10
+  ],
+  "f1_r04_c08": [
+   0,
+   14
+  ],
+  "f1_r05_c01": [
+   -2,
+   0
+  ],
+  "f1_r05_c02": [
+   -1,
+   -2
+  ],
+  "f1_r05_c04": [
+   1,
+   1
+  ],
+  "f1_r05_c05": [
+   1,
+   -2
+  ],
+  "f1_r05_c06": [
+   2,
+   6
+  ],
+  "f1_r05_c07": [
+   7,
+   11
+  ],
+  "f1_r05_c08": [
+   -2,
+   4
+  ],
+  "f1_r05_c09": [
+   0,
+   9
+  ],
+  "f2_r01_c02": [
+   -2,
+   3
+  ],
+  "f2_r01_c04": [
+   -2,
+   2
+  ],
+  "f2_r01_c05": [
+   -3,
+   3
+  ],
+  "f2_r01_c06": [
+   4,
+   7
+  ],
+  "f2_r02_c01": [
+   1,
+   1
+  ],
+  "f2_r02_c05": [
+   -1,
+   2
+  ],
+  "f2_r02_c09": [
+   -1,
+   0
+  ],
+  "f2_r03_c01": [
+   -1,
+   3
+  ],
+  "f2_r03_c05": [
+   0,
+   2
+  ],
+  "f2_r04_c04": [
+   -1,
+   -3
+  ],
+  "f2_r05_c01": [
+   -1,
+   2
+  ],
+  "f2_r05_c02": [
+   -2,
+   5
+  ],
+  "f2_r05_c08": [
+   1,
+   6
+  ],
+  "f3_r01_c01": [
+   1,
+   -3
+  ],
+  "f3_r01_c05": [
+   -1,
+   -3
+  ],
+  "f3_r02_c05": [
+   0,
+   1
+  ],
+  "f3_r02_c08": [
+   0,
+   3
+  ],
+  "f3_r03_c02": [
+   -5,
+   -2
+  ],
+  "f3_r03_c04": [
+   -2,
+   4
+  ],
+  "f3_r03_c05": [
+   -1,
+   -2
+  ],
+  "f3_r03_c06": [
+   0,
+   1
+  ],
+  "f3_r03_c07": [
+   -1,
+   2
+  ],
+  "f3_r04_c03": [
+   -4,
+   1
+  ],
+  "f3_r04_c04": [
+   1,
+   -3
+  ],
+  "f3_r04_c05": [
+   3,
+   8
+  ],
+  "f3_r04_c08": [
+   4,
+   2
+  ],
+  "f3_r04_c09": [
+   2,
+   5
+  ],
+  "f3_r05_c01": [
+   -3,
+   -2
+  ],
+  "f3_r05_c04": [
+   -4,
+   2
+  ],
+  "f3_r05_c05": [
+   -3,
+   -7
+  ],
+  "f3_r05_c06": [
+   4,
+   -8
+  ],
+  "f3_r05_c09": [
+   3,
+   7
+  ]
+ }
+}

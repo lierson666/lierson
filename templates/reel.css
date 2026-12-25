@@ -1,0 +1,49 @@
+/* Reel narrado: palco 1080 × 1920. Todo movimento anda em degraus de 1/12 s, como recorte de papel. */
+@font-face{font-family:"Rethink Sans";src:url("assets/fonts/rethink-sans-latin-wght-normal.woff2") format("woff2");font-weight:400 800}
+@font-face{font-family:"Rethink Sans";src:url("assets/fonts/rethink-sans-latin-wght-italic.woff2") format("woff2");font-weight:400 800;font-style:italic}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:var(--ink)}
+#root{position:relative;width:1080px;height:1920px;overflow:hidden;font-family:"Rethink Sans",Helvetica,Arial,sans-serif;font-kerning:normal;-webkit-font-smoothing:antialiased}
+.scene{position:absolute;inset:0;overflow:hidden;background:var(--bg);color:var(--fg);z-index:1}
+.ink{--bg:var(--ink);--fg:var(--paper)}
+.paper{--bg:var(--paper);--fg:var(--ink)}
+.warm{--bg:var(--warm-gray);--fg:var(--ink)}
+.paper>.ground{position:absolute;inset:-40px;background:url("assets/concreto.jpg") center/cover}
+.el{position:absolute}
+.top{position:absolute;left:56px;right:56px;top:252px;z-index:6;display:flex;align-items:baseline;gap:28px;padding-bottom:18px;border-bottom:2px solid currentColor;color:var(--top,var(--fg))}
+.top b{font-weight:800;font-size:31px;letter-spacing:-.01em}
+.top span{font-weight:500;font-size:22px}
+.top i{font-style:normal;font-weight:500;font-size:19px;letter-spacing:.12em;text-transform:uppercase;margin-left:auto}
+.foot{position:absolute;left:56px;top:1522px;width:824px;z-index:6;display:flex;justify-content:space-between;align-items:flex-end;color:var(--base,var(--fg))}
+.foot p{font-size:15.5px;line-height:1.4;letter-spacing:.08em;font-weight:500}
+.foot strong{display:block;font-weight:800;font-size:19px}
+.foot img{width:200px;height:auto;display:block}
+h2{font-weight:800;font-size:var(--size);line-height:.99;letter-spacing:-.022em;text-transform:uppercase;white-space:nowrap}
+h2 .w{display:inline-block}
+p.body{font-weight:500;font-size:var(--size,42px);line-height:1.18;letter-spacing:-.015em}
+.bar{display:table;font-style:italic;line-height:1.06;padding:.04em .15em .085em .11em;margin:.08em 0 0 -.05em;background:var(--fg);color:var(--ink)}
+.paper .bar,.warm .bar{color:var(--paper)}
+.scene .bar.hot{background:var(--accent);color:var(--ink)}
+.rule{height:4px;background:currentColor;transform-origin:0 50%}
+.rule.hot{background:var(--accent)}
+.photo{overflow:hidden}
+.photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.photo.sky{mix-blend-mode:multiply}
+.photo.dots::after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 50% 50%,var(--ink) 0 28%,transparent 32%) 0 0/9px 9px;mix-blend-mode:soft-light}
+.strike{font-weight:800;font-size:var(--size);line-height:1.16;letter-spacing:-.02em;text-transform:uppercase;white-space:nowrap}
+.strike div{position:relative;display:table}
+.strike u{position:absolute;left:-.12em;right:-.12em;top:.53em;height:.13em;background:var(--accent);transform-origin:0 50%;text-decoration:none}
+.node{position:absolute;font-weight:800;text-transform:uppercase;letter-spacing:-.015em;white-space:nowrap;padding:.1em .3em .16em;border:3px solid currentColor;background:var(--bg)}
+.node.core{font-style:italic;background:var(--fg);color:var(--bg);border-color:var(--fg)}
+.tag{background:var(--fg);color:var(--bg);font-weight:800;text-transform:uppercase;letter-spacing:-.02em;padding:.32em .5em .4em 1.1em;clip-path:polygon(0 50%,.62em 0,100% 0,100% 100%,.62em 100%);white-space:nowrap}
+.tag::before{content:"";position:absolute;left:.52em;top:50%;width:.26em;height:.26em;margin-top:-.13em;border-radius:50%;background:var(--bg)}
+.paper .tag,.warm .tag{color:var(--paper)}
+.echo{font-weight:800;font-style:italic;text-transform:uppercase;letter-spacing:-.03em;line-height:.9;font-size:var(--size);white-space:nowrap}
+.number{font-weight:800;font-size:var(--size,380px);line-height:.76;letter-spacing:-.05em}
+.source{font-size:22px;line-height:1.35}
+.half{position:absolute;top:0;bottom:0;overflow:hidden}
+#host{position:absolute;inset:0;z-index:20}
+#hostmove{position:absolute;left:0;top:0;width:640px;height:640px;transform-origin:50% 80%}
+#hostmove img{position:absolute;width:640px;height:640px;opacity:0}
+.cap{position:absolute;left:56px;top:1428px;width:824px;z-index:21;display:flex;justify-content:flex-start}
+.cap span{background:var(--ink);color:var(--paper);font-weight:700;font-size:44px;line-height:1.12;letter-spacing:-.015em;padding:.16em .34em .24em;max-width:100%}
