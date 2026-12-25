@@ -62,7 +62,15 @@ Todo vídeo tem uma capa feita para ele. Ela precisa parar o dedo de quem não s
 | `grade` | A mesma coisa repetida, com uma diferente |
 | `corte-seco` | Foto cortada em faixas deslocadas |
 
-- De 2 a 4 palavras, que provocam. Não repetir o título do primeiro segundo do vídeo.
+**A mensagem vem antes da arte.** Quem nunca viu Lierson entende em um segundo, só pela capa:
+
+1. **Assunto:** do que se trata, dito com o nome da coisa e mostrado na imagem.
+2. **Provocação:** uma opinião, um erro ou uma acusação que mexe com a pessoa.
+3. **Recompensa:** o que ela ganha ao assistir, em uma linha menor. Número só se o vídeo cumprir.
+
+Teste: tire a legenda, o tema do alto e o contexto. Se sobrar a pergunta "não requenta o quê?", refaça. Exemplo reprovado: "Não requenta.", com o rosto do personagem. Exemplo certo: "Requentar peru é crime.", com o peru fichado e "6 receitas pra salvar a sobra".
+
+- Título de 2 a 5 palavras. Não repetir o título do primeiro segundo do vídeo.
 - Tem que ler com 130 px de largura. Confira nesse tamanho.
 - 1080 × 1920, com tudo que importa entre y 240 e 1680, que é o recorte do feed.
 - A comida da capa é a comida do vídeo, em cor. A capa não promete o que o vídeo não entrega.

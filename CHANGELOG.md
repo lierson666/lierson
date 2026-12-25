@@ -1,5 +1,8 @@
 # Histórico da marca
 
+## 0.8.4 — 2026-12-25
+- A capa de vídeo precisa se explicar sozinha: assunto, provocação e recompensa, com teste de um segundo.
+
 ## 0.8.3 — 2026-12-25
 - Todo vídeo ganha uma capa própria, de impacto, dentro do KV.
 - A composição e a escala mudam a cada capa, para o feed não ficar igual.
