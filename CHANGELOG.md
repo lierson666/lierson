@@ -1,5 +1,8 @@
 # Histórico da marca
 
+## 0.8.9 — 2026-12-26
+- Voz reserva: a gravação de Lierson continua sendo o padrão; a voz gerada dele só entra quando ele não puder gravar, com aprovação em cada vídeo.
+
 ## 0.8.8 — 2026-12-25
 - Cartaz (`full` em `frame`): foto de ponta a ponta com letra grande por cima. Vira o padrão; a moldura pequena fica para comparar imagens.
 - `bar` em `source`: fonte de estudo legível sobre foto.

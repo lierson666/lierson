@@ -12,7 +12,7 @@ Três originais RGB de 4928 × 3712, cada um com 9 × 5 rostos. Total 135 posiç
 - Poses fechadas em silêncio e M/B/P; abertura pequena/média/grande conforme a fala; O/U arredondados; E/I mais horizontais; F/V, L, S/Z, CH/J usar a aproximação visual mais adequada. Se não houver uma pose fiel, indicar a limitação.
 - Reações pontuais (ironia, surpresa, riso, irritação, dúvida) orientadas pelo sentido; jamais sortear expressões a cada frame.
 - Trocas secas em cadência de aproximadamente 12 poses/s; manter expressões por tempo suficiente; fechar boca nas pausas.
-- Voz original gravada por Lierson. Não clonar voz.
+- Voz original gravada por Lierson é o padrão. A voz gerada dele, aprovada por ele em 26/12/2026, só entra quando ele disser que não consegue gravar, e ele ouve e aprova cada narração antes da montagem. Nunca gerar a voz de outra pessoa nem publicar o áudio neste repositório.
 - Personagem permanece visível durante toda a narração, com pequenas mudanças de posição, sem cobrir texto, comida, créditos ou legendas. Reservar área segura. Não exportar como aprovado sem revisão humana.
 
 ## Carrossel + Reel
